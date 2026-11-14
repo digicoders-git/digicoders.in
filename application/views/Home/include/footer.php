@@ -1,8 +1,6 @@
 <!-- Site Page Continer End -->
 <!--====================  footer area ====================-->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
-    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
-    crossorigin="anonymous" referrerpolicy="no-referrer" />
+<!-- FontAwesome loaded in header -->
 
 <div class="footer-area-wrapper bg-gray ftbg" style="overflow-x: hidden;">
 
@@ -691,17 +689,22 @@
 
 
 
-<!--Start of Tawk.to Script-->
+<!--Start of Tawk.to Script (Optimized & Deferred without CORS error)-->
 <script type="text/javascript">
     var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
-    (function () {
+    function loadTawkToWidget() {
+        if (window.tawkInitialized) return;
+        window.tawkInitialized = true;
         var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
         s1.async = true;
-        s1.src = 'https://embed.tawk.to/63bfbed047425128790d02ba/1gmig2oet';
-        s1.charset = 'UTF-8';
-        s1.setAttribute('crossorigin', '*');
+        s1.src = "https://embed.tawk.to/63bfbed047425128790d02ba/1gmig2oet";
+        s1.charset = "UTF-8";
         s0.parentNode.insertBefore(s1, s0);
-    })();
+    }
+    ["scroll", "mousemove", "touchstart", "click"].forEach(function(evt) {
+        window.addEventListener(evt, loadTawkToWidget, { once: true, passive: true });
+    });
+    setTimeout(loadTawkToWidget, 3500);
 </script>
 <!--End of Tawk.to Script-->
 <script>

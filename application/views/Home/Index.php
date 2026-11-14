@@ -2098,7 +2098,7 @@
                     ?>
                         <div class="item">
                             <img src="<?= base_url('public') ?>/uploads/sliders/<?= $slider->image ?>"
-                                alt="<?= $img_alt ?>" title="<?= $img_alt ?>" <?php if ($first): ?> fetchpriority="high" loading="eager" <?php else: ?> loading="lazy" <?php endif; ?>>
+                                alt="<?= $img_alt ?>" title="<?= $img_alt ?>" width="1920" height="600" <?php if ($first): ?> fetchpriority="high" loading="eager" <?php else: ?> loading="lazy" <?php endif; ?>>
                         </div>
                         <?php
                         $first = false;
@@ -2128,7 +2128,7 @@
                                                     <div class="client-logo-item"
                                                         title="<?= !empty($c->title) ? htmlspecialchars($c->title) : 'Client' ?>">
                                                         <img src="<?= base_url('public/uploads/client/' . $c->image) ?>"
-                                                            alt="<?= !empty($c->title) ? htmlspecialchars($c->title) : 'Client Logo' ?>" loading="lazy">
+                                                            alt="<?= !empty($c->title) ? htmlspecialchars($c->title) : 'Client Logo' ?>" width="150" height="60" loading="lazy">
                                                     </div>
                                             <?php endif; ?>
                                     <?php endforeach; ?>
@@ -2265,7 +2265,7 @@
                                         <div class="project-image">
                                             <img id="main-img-<?= $sw->id ?>"
                                                 src="<?= base_url('public/uploads/software/' . $main_display_img) ?>"
-                                                alt="<?= htmlspecialchars($sw->title) ?>" loading="lazy">
+                                                alt="<?= htmlspecialchars($sw->title) ?>" width="350" height="220" loading="lazy">
                                         </div>
 
                                         <div class="project-content">
@@ -2564,7 +2564,7 @@
                                         style="background: #ffffff; border-radius: 6px; border: 1px solid #e2e8f0; padding: 14px 12px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.03); transition: all 0.3s ease; height: 100%; width: 100%; min-width: 0; display: flex; flex-direction: column; align-items: center; box-sizing: border-box;">
                                         <div class="expert-img-box">
                                             <img src="<?= base_url('public/uploads/expert/' . $expert->image) ?>"
-                                                alt="<?= htmlspecialchars($expert->name, ENT_QUOTES) ?>"
+                                                alt="<?= htmlspecialchars($expert->name, ENT_QUOTES) ?>" width="130" height="130"
                                                 style="width: 100%; height: 100%; object-fit: cover; object-position: top center;"
                                                 loading="lazy">
                                         </div>
@@ -2632,7 +2632,7 @@
                             <div class="project-card">
                                 <div class="project-image">
                                     <img src="<?= base_url('public/uploads/projects/') . $projects->image ?>"
-                                        alt="<?= htmlspecialchars($projects->title) ?>" loading="lazy">
+                                        alt="<?= htmlspecialchars($projects->title) ?>" width="350" height="220" loading="lazy">
                                 </div>
 
                                 <div class="project-content">
@@ -2769,7 +2769,7 @@
                             <div class="col-12 col-sm-5 col-md-5 text-center text-sm-right mt-3 mt-sm-0">
                                 <div class="cta-banner-image-wrap">
                                     <img src="<?= base_url('public') ?>/assets/images/rocket-laptop.png"
-                                        alt="DigiCoders Rocket Laptop Illustration" class="img-fluid cta-banner-img"
+                                        alt="DigiCoders Rocket Laptop Illustration" class="img-fluid cta-banner-img" width="400" height="400"
                                         loading="lazy">
                                 </div>
                             </div>
@@ -2788,7 +2788,7 @@
                 <div class="col-lg-4 col-md-6 mb-4">
                     <div class="about-info-card h-100">
                         <div class="about-card-image">
-                            <img src="<?= base_url('public') ?>/assets/images/WhoWeAre.jpg" alt="Who We Are"
+                            <img src="<?= base_url('public') ?>/assets/images/WhoWeAre.jpg" alt="Who We Are" width="370" height="250"
                                 loading="lazy">
                         </div>
                         <div class="about-card-body">
@@ -2815,7 +2815,7 @@
                 <div class="col-lg-4 col-md-6 mb-4">
                     <div class="about-info-card h-100">
                         <div class="about-card-image">
-                            <img src="<?= base_url('public') ?>/assets/images/WhatWeDo.jpg" alt="What We Do"
+                            <img src="<?= base_url('public') ?>/assets/images/WhatWeDo.jpg" alt="What We Do" width="370" height="250"
                                 loading="lazy">
                         </div>
                         <div class="about-card-body">
@@ -2841,7 +2841,7 @@
                 <div class="col-lg-4 col-md-6 mb-4">
                     <div class="about-info-card h-100">
                         <div class="about-card-image">
-                            <img src="<?= base_url('public') ?>/assets/images/HowWeDoIT.jpg" alt="How We Do It"
+                            <img src="<?= base_url('public') ?>/assets/images/HowWeDoIT.jpg" alt="How We Do It" width="370" height="250"
                                 loading="lazy">
                         </div>
                         <div class="about-card-body">
@@ -3207,7 +3207,7 @@
                 </div>
                 <h3 class="why-choose-heading mb-0">
                     <span><img class="img-fluid mr-2" src="<?= base_url('public') ?>/assets/images/offer2.gif"
-                            alt="offer" style="height:38px; width:38px; vertical-align: middle;"></span>
+                            alt="Special Maintenance Offer" width="38" height="38" style="height:38px; width:38px; vertical-align: middle; object-fit: contain;"></span>
                     6 Months free maintenance for <span class="text-primary-blue">all IT services.</span>
                 </h3>
                 <div class="pricing-top-right-action mt-3 mt-lg-0">
@@ -3224,7 +3224,7 @@
                         <div>
                             <h6 class="pricing-subtitle text-center">Website Starter</h6>
                             <div class="pricing-icon-avatar">
-                                <img src="<?= base_url('public/assets/images/logo_circle.png') ?>" alt="DigiCoders Logo" loading="lazy">
+                                <img src="<?= base_url('public/assets/images/logo_circle.png') ?>" alt="DigiCoders Logo" width="60" height="60" loading="lazy">
                             </div>
                             <div class="pricing-price-amount">
                                 <span class="currency">₹</span>
@@ -3257,7 +3257,7 @@
                         <div>
                             <h6 class="pricing-subtitle text-center">Mobile App Starter</h6>
                             <div class="pricing-icon-avatar">
-                                <img src="<?= base_url('public/assets/images/logo_circle.png') ?>" alt="DigiCoders Logo" loading="lazy">
+                                <img src="<?= base_url('public/assets/images/logo_circle.png') ?>" alt="DigiCoders Logo" width="60" height="60" loading="lazy">
                             </div>
                             <div class="pricing-price-amount">
                                 <span class="currency">₹</span>
@@ -3288,7 +3288,7 @@
                         <div>
                             <h6 class="pricing-subtitle text-center">Software Starter</h6>
                             <div class="pricing-icon-avatar">
-                                <img src="<?= base_url('public/assets/images/logo_circle.png') ?>" alt="DigiCoders Logo" loading="lazy">
+                                <img src="<?= base_url('public/assets/images/logo_circle.png') ?>" alt="DigiCoders Logo" width="60" height="60" loading="lazy">
                             </div>
                             <div class="pricing-price-amount">
                                 <span class="currency">₹</span>
@@ -3412,7 +3412,7 @@
                                     <div class="dark-tech-slide-item">
                                         <div class="dark-tech-logo-wrap">
                                             <img src="<?= base_url('public') ?>/assets/images/tech_logo/30.jpg"
-                                                alt="Laravel" loading="lazy">
+                                                alt="Laravel" width="60" height="60" loading="lazy">
                                         </div>
                                         <span class="dark-tech-name">Laravel</span>
                                     </div>
@@ -3422,7 +3422,7 @@
                                     <div class="dark-tech-slide-item">
                                         <div class="dark-tech-logo-wrap">
                                             <img src="<?= base_url('public') ?>/assets/images/tech_logo/27.jpg"
-                                                alt="React" loading="lazy">
+                                                alt="React" width="60" height="60" loading="lazy">
                                         </div>
                                         <span class="dark-tech-name">React</span>
                                     </div>
@@ -3432,7 +3432,7 @@
                                     <div class="dark-tech-slide-item">
                                         <div class="dark-tech-logo-wrap">
                                             <img src="<?= base_url('public') ?>/assets/images/tech_logo/25.jpg"
-                                                alt="Flutter" loading="lazy">
+                                                alt="Flutter" width="60" height="60" loading="lazy">
                                         </div>
                                         <span class="dark-tech-name">Flutter</span>
                                     </div>
@@ -3442,7 +3442,7 @@
                                     <div class="dark-tech-slide-item">
                                         <div class="dark-tech-logo-wrap">
                                             <img src="<?= base_url('public') ?>/assets/images/tech_logo/51.jpg"
-                                                alt="Node.js" loading="lazy">
+                                                alt="Node.js" width="60" height="60" loading="lazy">
                                         </div>
                                         <span class="dark-tech-name">Node.js</span>
                                     </div>
@@ -3452,7 +3452,7 @@
                                     <div class="dark-tech-slide-item">
                                         <div class="dark-tech-logo-wrap">
                                             <img src="<?= base_url('public') ?>/assets/images/tech_logo/20.jpg"
-                                                alt="Python" loading="lazy">
+                                                alt="Python" width="60" height="60" loading="lazy">
                                         </div>
                                         <span class="dark-tech-name">Python</span>
                                     </div>
@@ -3462,7 +3462,7 @@
                                     <div class="dark-tech-slide-item">
                                         <div class="dark-tech-logo-wrap">
                                             <img src="<?= base_url('public') ?>/assets/images/tech_logo/35.jpg"
-                                                alt="MySQL" loading="lazy">
+                                                alt="MySQL" width="60" height="60" loading="lazy">
                                         </div>
                                         <span class="dark-tech-name">MySQL</span>
                                     </div>
@@ -3472,7 +3472,7 @@
                                     <div class="dark-tech-slide-item">
                                         <div class="dark-tech-logo-wrap">
                                             <img src="<?= base_url('public') ?>/assets/images/tech_logo/2.jpg"
-                                                alt="ASP.NET" loading="lazy">
+                                                alt="ASP.NET" width="60" height="60" loading="lazy">
                                         </div>
                                         <span class="dark-tech-name">ASP.NET</span>
                                     </div>
@@ -3482,7 +3482,7 @@
                                     <div class="dark-tech-slide-item">
                                         <div class="dark-tech-logo-wrap">
                                             <img src="<?= base_url('public') ?>/assets/images/tech_logo/7.jpg"
-                                                alt="Android" loading="lazy">
+                                                alt="Android" width="60" height="60" loading="lazy">
                                         </div>
                                         <span class="dark-tech-name">Android</span>
                                     </div>
@@ -3492,7 +3492,7 @@
                                     <div class="dark-tech-slide-item">
                                         <div class="dark-tech-logo-wrap">
                                             <img src="<?= base_url('public') ?>/assets/images/tech_logo/28.jpg"
-                                                alt="Java" loading="lazy">
+                                                alt="Java" width="60" height="60" loading="lazy">
                                         </div>
                                         <span class="dark-tech-name">Java</span>
                                     </div>
@@ -3502,7 +3502,7 @@
                                     <div class="dark-tech-slide-item">
                                         <div class="dark-tech-logo-wrap">
                                             <img src="<?= base_url('public') ?>/assets/images/tech_logo/15.jpg"
-                                                alt="CodeIgniter" loading="lazy">
+                                                alt="CodeIgniter" width="60" height="60" loading="lazy">
                                         </div>
                                         <span class="dark-tech-name">CodeIgniter</span>
                                     </div>
@@ -3512,7 +3512,7 @@
                                     <div class="dark-tech-slide-item">
                                         <div class="dark-tech-logo-wrap">
                                             <img src="<?= base_url('public') ?>/assets/images/tech_logo/40.jpg"
-                                                alt="PHP" loading="lazy">
+                                                alt="PHP" width="60" height="60" loading="lazy">
                                         </div>
                                         <span class="dark-tech-name">PHP</span>
                                     </div>
@@ -3522,7 +3522,7 @@
                                     <div class="dark-tech-slide-item">
                                         <div class="dark-tech-logo-wrap">
                                             <img src="<?= base_url('public') ?>/assets/images/tech_logo/31.jpg"
-                                                alt="MERN Stack" loading="lazy">
+                                                alt="MERN Stack" width="60" height="60" loading="lazy">
                                         </div>
                                         <span class="dark-tech-name">MERN Stack</span>
                                     </div>
@@ -3532,7 +3532,7 @@
                                     <div class="dark-tech-slide-item">
                                         <div class="dark-tech-logo-wrap">
                                             <img src="<?= base_url('public') ?>/assets/images/tech_logo/50.jpg"
-                                                alt="UI UX" loading="lazy">
+                                                alt="UI UX" width="60" height="60" loading="lazy">
                                         </div>
                                         <span class="dark-tech-name">UI/UX Design</span>
                                     </div>
@@ -3542,7 +3542,7 @@
                                     <div class="dark-tech-slide-item">
                                         <div class="dark-tech-logo-wrap">
                                             <img src="<?= base_url('public') ?>/assets/images/tech_logo/41.jpg"
-                                                alt="PostgreSQL" loading="lazy">
+                                                alt="PostgreSQL" width="60" height="60" loading="lazy">
                                         </div>
                                         <span class="dark-tech-name">PostgreSQL</span>
                                     </div>
@@ -3552,7 +3552,7 @@
                                     <div class="dark-tech-slide-item">
                                         <div class="dark-tech-logo-wrap">
                                             <img src="<?= base_url('public') ?>/assets/images/tech_logo/22.jpg"
-                                                alt="Express JS" loading="lazy">
+                                                alt="Express JS" width="60" height="60" loading="lazy">
                                         </div>
                                         <span class="dark-tech-name">Express JS</span>
                                     </div>
@@ -3562,7 +3562,7 @@
                                     <div class="dark-tech-slide-item">
                                         <div class="dark-tech-logo-wrap">
                                             <img src="<?= base_url('public') ?>/assets/images/tech_logo/33.jpg"
-                                                alt="MongoDB" loading="lazy">
+                                                alt="MongoDB" width="60" height="60" loading="lazy">
                                         </div>
                                         <span class="dark-tech-name">MongoDB</span>
                                     </div>
@@ -3572,7 +3572,7 @@
                                     <div class="dark-tech-slide-item">
                                         <div class="dark-tech-logo-wrap">
                                             <img src="<?= base_url('public') ?>/assets/images/tech_logo/1.jpg"
-                                                alt="WordPress" loading="lazy">
+                                                alt="WordPress" width="60" height="60" loading="lazy">
                                         </div>
                                         <span class="dark-tech-name">WordPress</span>
                                     </div>
@@ -3582,7 +3582,7 @@
                                     <div class="dark-tech-slide-item">
                                         <div class="dark-tech-logo-wrap">
                                             <img src="<?= base_url('public') ?>/assets/images/tech_logo/46.jpg"
-                                                alt="Shopify" loading="lazy">
+                                                alt="Shopify" width="60" height="60" loading="lazy">
                                         </div>
                                         <span class="dark-tech-name">Shopify</span>
                                     </div>
@@ -3592,7 +3592,7 @@
                                     <div class="dark-tech-slide-item">
                                         <div class="dark-tech-logo-wrap">
                                             <img src="<?= base_url('public') ?>/assets/images/tech_logo/24.jpg"
-                                                alt="Firebase" loading="lazy">
+                                                alt="Firebase" width="60" height="60" loading="lazy">
                                         </div>
                                         <span class="dark-tech-name">Firebase</span>
                                     </div>
@@ -3691,7 +3691,7 @@
                             </div>
 
                             <div class="form-group-custom">
-                                <select name="Enquiry" class="select-control-custom">
+                                <select name="Enquiry" class="select-control-custom" aria-label="Your Enquiry for">
                                     <option value="">Your Enquiry for</option>
                                     <option>For Website Development</option>
                                     <option>For Software Development</option>
@@ -4161,3 +4161,16 @@
 </body>
 
 </html>
+<script>
+$(document).ready(function() {
+    function fixCarouselAccessibility() {
+        $('.owl-prev').attr('aria-label', 'Previous Slide');
+        $('.owl-next').attr('aria-label', 'Next Slide');
+        $('.owl-dot').each(function(i) {
+            $(this).attr('aria-label', 'Go to slide ' + (i + 1));
+        });
+    }
+    fixCarouselAccessibility();
+    setTimeout(fixCarouselAccessibility, 1200);
+});
+</script>

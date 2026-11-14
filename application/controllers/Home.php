@@ -7,39 +7,80 @@ class Home extends CI_Controller
 	public function __construct()
 	{
 		parent::__construct();
-		$this->load->model('Service_model');
-		$states = $this->Service_model->getStates();
 
-		if (!empty($states)) {
-			foreach ($states as $state) {
-				$state->cities = $this->Service_model
-					->getCitiesByState($state->state_name);
+		// Load session ONLY on form submission (POST request)
+		// Normal public browsing / page views execute with ZERO session overhead!
+		if ($this->input->server('REQUEST_METHOD') === 'POST') {
+			$this->load->library('session');
+		}
+
+		// Optimized Footer Nav Cache (Drops 30+ queries down to 0)
+		$cache_file = APPPATH . 'cache/footer_nav_cache.json';
+		$cache_ttl = 86400; // 24 hours
+		$nav_data = null;
+		if (file_exists($cache_file) && (time() - filemtime($cache_file) < $cache_ttl)) {
+			$raw = @file_get_contents($cache_file);
+			if (!empty($raw)) {
+				$nav_data = json_decode($raw);
 			}
 		}
 
-		$this->load->vars([
-			'states' => $states
-		]);
-		$data['cities'] = $this->Service_model->get_active_cities_with_pages();
-		$data['services'] = $this->db->order_by('id', 'desc')->get('seo_pages')->result();
-		$allservice = $this->db
-			->select('service_name, url_slug')
-			->where('status', 'true')
-			->group_by('service_name')
-			->get('seo_pages')
-			->result();
+		if (!$nav_data || empty($nav_data->states)) {
+			$this->load->model('Service_model');
+			// 1 single efficient grouped query for all states & cities
+			$rows = $this->db
+				->select('state_name, city_name')
+				->where('state_name IS NOT NULL', null, false)
+				->where("state_name != ''", null, false)
+				->where('city_name IS NOT NULL', null, false)
+				->where("city_name != ''", null, false)
+				->group_by(array('state_name', 'city_name'))
+				->order_by('state_name', 'ASC')
+				->order_by('city_name', 'ASC')
+				->get('seo_pages')
+				->result();
 
+			$state_map = array();
+			foreach ($rows as $row) {
+				if (!isset($state_map[$row->state_name])) {
+					$st = new stdClass();
+					$st->state_name = $row->state_name;
+					$st->cities = array();
+					$state_map[$row->state_name] = $st;
+				}
+				$c = new stdClass();
+				$c->city_name = $row->city_name;
+				$state_map[$row->state_name]->cities[] = $c;
+			}
+			$states = array_values($state_map);
 
-		// ✅ SERVICES (tooltip ke liye)
-		$services = $this->Service_model->getServices();
+			$services = $this->Service_model->getServices();
 
-		// ✅ FOOTER KE LIYE GLOBAL VARIABLES
-		$this->load->vars([
+			$allservice = $this->db
+				->select('service_name, url_slug')
+				->where('status', 'true')
+				->group_by('service_name')
+				->get('seo_pages')
+				->result();
+
+			$nav_data = (object) array(
+				'states' => $states,
+				'services' => $services,
+				'allservice' => $allservice
+			);
+			@file_put_contents($cache_file, json_encode($nav_data));
+		} else {
+			$states = $nav_data->states;
+			$services = $nav_data->services;
+			$allservice = $nav_data->allservice;
+		}
+
+		// Footers & Global Variables
+		$this->load->vars(array(
 			'states' => $states,
 			'services' => $services,
-			'allservice' => $allservice,
-
-		]);
+			'allservice' => $allservice
+		));
 
 		date_default_timezone_set("Asia/Kolkata");
 
@@ -138,12 +179,16 @@ class Home extends CI_Controller
 			##Call Back Request From
 			if ($this->uri->segment(3) == 'callBackReq' && $this->input->is_ajax_request()) {
 				$this->form_validation->set_rules('Name', 'Name', 'required');
-				$this->form_validation->set_rules('Mobile', 'Mobile', 'required');
+				$this->form_validation->set_rules('Mobile', 'Mobile', 'required|regex_match[/^[6-9]\d{9}$/]', array(
+					'required' => 'Mobile number is required.',
+					'regex_match' => 'Please enter a valid 10-digit Mobile Number starting with 9, 8, 7, or 6.'
+				));
 				$this->form_validation->set_rules('Date1', 'Date', 'required');
 				$this->form_validation->set_rules('Date1', 'Timing', 'required');
 
 				if ($this->form_validation->run() == false) {
-					echo json_encode(array("status" => "error", "msg" => "Validation Error", "title" => "Something went wrong!", "reload" => "false", "redirect" => 'false'));
+					$error_msg = strip_tags(validation_errors(' ', ' '));
+					echo json_encode(array("status" => "error", "msg" => !empty(trim($error_msg)) ? trim($error_msg) : "Validation Error", "title" => "Something went wrong!", "reload" => "false", "redirect" => 'false'));
 				} else {
 					$data_arr = array(
 						"name" => $this->input->post('Name'),
@@ -168,13 +213,17 @@ class Home extends CI_Controller
 			if ($this->uri->segment(3) == 'contactForm' && $this->input->is_ajax_request()) {
 				$this->form_validation->set_rules('Name', 'Name', 'required');
 				$this->form_validation->set_rules('Email', 'Email', 'required');
-				$this->form_validation->set_rules('Mobile', 'Mobile', 'required');
+				$this->form_validation->set_rules('Mobile', 'Mobile', 'required|regex_match[/^[6-9]\d{9}$/]', array(
+					'required' => 'Mobile number is required.',
+					'regex_match' => 'Please enter a valid 10-digit Mobile Number starting with 9, 8, 7, or 6.'
+				));
 				$this->form_validation->set_rules('Enquiry', 'Enquiry', 'required');
 				$this->form_validation->set_rules('Message', 'Message', 'required');
 				$this->form_validation->set_rules('g-recaptcha-response', 'Captcha', 'required');
 
 				if ($this->form_validation->run() == false) {
-					echo json_encode(array("status" => "error", "msg" => "Please check the Captcha!", "title" => "Validation Error", "reload" => "false", "redirect" => 'false'));
+					$error_msg = strip_tags(validation_errors(' ', ' '));
+					echo json_encode(array("status" => "error", "msg" => !empty(trim($error_msg)) ? trim($error_msg) : "Please check the Captcha!", "title" => "Validation Error", "reload" => "false", "redirect" => 'false'));
 				} else {
 					// Verify Google Captcha
 					$recaptchaResponse = $this->input->post('g-recaptcha-response');
@@ -217,13 +266,17 @@ class Home extends CI_Controller
 				$this->form_validation->set_rules('ApplyFor', 'ApplyFor', 'required');
 				$this->form_validation->set_rules('Name', 'Name', 'required');
 				$this->form_validation->set_rules('Email', 'Email', 'required');
-				$this->form_validation->set_rules('Mobile', 'Mobile', 'required|exact_length[10]');
+				$this->form_validation->set_rules('Mobile', 'Mobile', 'required|regex_match[/^[6-9]\d{9}$/]', array(
+					'required' => 'Mobile number is required.',
+					'regex_match' => 'Please enter a valid 10-digit Mobile Number starting with 9, 8, 7, or 6.'
+				));
 				$this->form_validation->set_rules('Message', 'Message', 'required');
 				if (empty($_FILES['UploadFile']['name'])) {
 					$this->form_validation->set_rules('UploadFile', 'Resume', 'required');
 				}
 				if ($this->form_validation->run() == false) {
-					echo json_encode(array("status" => "error", "msg" => "Validation Error", "title" => "Something went wrong!", "reload" => "false", "redirect" => 'false'));
+					$error_msg = strip_tags(validation_errors(' ', ' '));
+					echo json_encode(array("status" => "error", "msg" => !empty(trim($error_msg)) ? trim($error_msg) : "Validation Error", "title" => "Something went wrong!", "reload" => "false", "redirect" => 'false'));
 				} else {
 					$upload_status = 'true';
 					$upload_error = '';
@@ -274,13 +327,17 @@ class Home extends CI_Controller
 			if ($this->uri->segment(3) == 'proposalReq' && $this->input->is_ajax_request()) {
 				$this->form_validation->set_rules('Name', 'Name', 'required');
 				$this->form_validation->set_rules('Email', 'Email', 'required');
-				$this->form_validation->set_rules('Mobile', 'Mobile', 'required|exact_length[10]');
+				$this->form_validation->set_rules('Mobile', 'Mobile', 'required|regex_match[/^[6-9]\d{9}$/]', array(
+					'required' => 'Mobile number is required.',
+					'regex_match' => 'Please enter a valid 10-digit Mobile Number starting with 9, 8, 7, or 6.'
+				));
 				$this->form_validation->set_rules('Company', 'Company', 'required');
 				$this->form_validation->set_rules('Job', 'Job', 'required');
 				$this->form_validation->set_rules('Message', 'Message', 'required');
 
 				if ($this->form_validation->run() == false) {
-					echo json_encode(array("status" => "error", "msg" => "Validation Error", "title" => "Something went wrong!", "reload" => "false", "redirect" => 'false'));
+					$error_msg = strip_tags(validation_errors(' ', ' '));
+					echo json_encode(array("status" => "error", "msg" => !empty(trim($error_msg)) ? trim($error_msg) : "Validation Error", "title" => "Something went wrong!", "reload" => "false", "redirect" => 'false'));
 				} else {
 					$data_arr = array(
 						"name" => $this->input->post('Name'),
@@ -307,10 +364,14 @@ class Home extends CI_Controller
 			##quick Enquiey From submit
 			if ($this->uri->segment(3) == 'quickEnq' && $this->input->is_ajax_request()) {
 				$this->form_validation->set_rules('Name', 'Name', 'required');
-				$this->form_validation->set_rules('Mobile', 'Mobile', 'required|exact_length[10]');
+				$this->form_validation->set_rules('Mobile', 'Mobile', 'required|regex_match[/^[6-9]\d{9}$/]', array(
+					'required' => 'Mobile number is required.',
+					'regex_match' => 'Please enter a valid 10-digit Mobile Number starting with 9, 8, 7, or 6.'
+				));
 
 				if ($this->form_validation->run() == false) {
-					echo json_encode(array("status" => "error", "msg" => "Validation Error", "title" => "Something went wrong!", "reload" => "false", "redirect" => 'false'));
+					$error_msg = strip_tags(validation_errors(' ', ' '));
+					echo json_encode(array("status" => "error", "msg" => !empty(trim($error_msg)) ? trim($error_msg) : "Validation Error", "title" => "Something went wrong!", "reload" => "false", "redirect" => 'false'));
 				} else {
 					$data_arr = array(
 						"name" => $this->input->post('Name'),
@@ -378,8 +439,19 @@ class Home extends CI_Controller
 		$data['userdata'] = $this->db->where('status', 'true')->order_by('id', 'desc')->limit(12)->get('projects')->result();
 		$index_blogs = $this->db->where('status', 'true')->order_by('id', 'desc')->limit(2)->get('blog')->result();
 		if (!empty($index_blogs)) {
+			$blog_ids = array_map(function ($b) { return $b->id; }, $index_blogs);
+			$views_counts = $this->db
+				->select('blog_id, COUNT(*) as total_views')
+				->where_in('blog_id', $blog_ids)
+				->group_by('blog_id')
+				->get('blog_views')
+				->result();
+			$views_map = array();
+			foreach ($views_counts as $vc) {
+				$views_map[$vc->blog_id] = (int) $vc->total_views;
+			}
 			foreach ($index_blogs as &$b) {
-				$b->views = $this->db->where('blog_id', $b->id)->count_all_results('blog_views');
+				$b->views = isset($views_map[$b->id]) ? $views_map[$b->id] : 0;
 			}
 		}
 		$data['blogdata'] = $index_blogs;
@@ -387,10 +459,18 @@ class Home extends CI_Controller
 
 		$data['expertdata'] = $this->db->order_by('sequence', 'asc')->get_where('expert', ['status' => 'true'])->result();
 
-		// Fetch Software Products
+		// Fetch Software Products with single batch query for panels (prevents N+1 query loop)
 		$softwares = $this->db->order_by('id', 'asc')->get_where('software_products', array('status' => 'Active'))->result();
-		foreach ($softwares as &$sw) {
-			$sw->panels = $this->db->get_where('software_panels', array('software_id' => $sw->id))->result();
+		if (!empty($softwares)) {
+			$sw_ids = array_map(function ($s) { return $s->id; }, $softwares);
+			$panels = $this->db->where_in('software_id', $sw_ids)->get('software_panels')->result();
+			$panel_map = array();
+			foreach ($panels as $p) {
+				$panel_map[$p->software_id][] = $p;
+			}
+			foreach ($softwares as &$sw) {
+				$sw->panels = isset($panel_map[$sw->id]) ? $panel_map[$sw->id] : array();
+			}
 		}
 		$data['softwares'] = $softwares;
 
@@ -410,10 +490,15 @@ class Home extends CI_Controller
 			ob_end_clean();
 		}
 		$this->form_validation->set_rules('name', 'Name', 'required');
-		$this->form_validation->set_rules('mobile', 'Mobile', 'required|numeric|exact_length[10]');
+		$this->form_validation->set_rules('mobile', 'Mobile', 'required|regex_match[/^[6-9]\d{9}$/]', array(
+			'required' => 'Mobile number is required.',
+			'regex_match' => 'Please enter a valid 10-digit Mobile Number starting with 9, 8, 7, or 6.'
+		));
 
 		if ($this->form_validation->run() == FALSE) {
-			echo json_encode(array('status' => 'error', 'message' => 'Please fill Name and valid 10-digit Mobile number.', 'msg' => 'Please fill Name and valid 10-digit Mobile number.'));
+			$val_error = strip_tags(validation_errors(' ', ' '));
+			$msg = !empty(trim($val_error)) ? trim($val_error) : 'Please fill Name and valid 10-digit Mobile number starting with 9, 8, 7, or 6.';
+			echo json_encode(array('status' => 'error', 'message' => $msg, 'msg' => $msg));
 			exit;
 		}
 
@@ -872,7 +957,10 @@ class Home extends CI_Controller
 
 		$this->form_validation->set_rules('name', 'Name', 'required');
 		$this->form_validation->set_rules('email', 'Email', 'required|valid_email');
-		$this->form_validation->set_rules('mobile', 'Mobile', 'required|numeric|exact_length[10]');
+		$this->form_validation->set_rules('mobile', 'Mobile', 'required|regex_match[/^[6-9]\d{9}$/]', array(
+			'required' => 'Mobile number is required.',
+			'regex_match' => 'Please enter a valid 10-digit Mobile Number starting with 9, 8, 7, or 6.'
+		));
 		$this->form_validation->set_rules('message', 'Message', 'required');
 
 		if ($this->form_validation->run() == FALSE) {

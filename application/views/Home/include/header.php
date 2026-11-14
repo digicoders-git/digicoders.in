@@ -1,10 +1,138 @@
+<!--====================  Page Transition Preloader & Progress Bar ====================-->
+<div id="dg-page-preloader" class="dg-preloader" aria-hidden="true">
+    <div class="dg-preloader-spinner-wrap">
+        <div class="dg-preloader-logo">
+            <img src="<?= base_url('public/assets/images/favicon-icon.png') ?>" alt="Loading..." width="42" height="42">
+        </div>
+        <div class="dg-preloader-spinner"></div>
+    </div>
+    <div class="dg-preloader-bar"></div>
+</div>
+<style>
+/* Modern Page Transition Preloader */
+.dg-preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    z-index: 9999999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+.dg-preloader.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: all;
+}
+.dg-preloader-spinner-wrap {
+    position: relative;
+    width: 76px;
+    height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.dg-preloader-logo {
+    position: absolute;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 108, 216, 0.18);
+}
+.dg-preloader-logo img {
+    border-radius: 50%;
+}
+.dg-preloader-spinner {
+    width: 72px;
+    height: 72px;
+    border: 3.5px solid #e2e8f0;
+    border-top-color: #006cd8;
+    border-radius: 50%;
+    animation: dgSpin 0.75s linear infinite;
+}
+.dg-preloader-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3.5px;
+    width: 0%;
+    background: linear-gradient(90deg, #006cd8, #00d2ff);
+    z-index: 10000000;
+}
+.dg-preloader.active .dg-preloader-bar {
+    animation: dgBar 1.5s ease-in-out infinite;
+}
+@keyframes dgSpin {
+    to { transform: rotate(360deg); }
+}
+@keyframes dgBar {
+    0% { width: 0%; left: 0; }
+    50% { width: 65%; left: 25%; }
+    100% { width: 100%; left: 100%; }
+}
+/* Smooth Lazy Image Fade on Scroll */
+img.lazy, img[loading="lazy"] {
+    transition: opacity 0.35s ease-in;
+}
+</style>
+<script>
+(function() {
+    var preloader = document.getElementById("dg-page-preloader");
+    function hidePreloader() {
+        if (preloader) {
+            preloader.classList.remove("active");
+        }
+    }
+    if (document.readyState === "complete") {
+        hidePreloader();
+    } else {
+        window.addEventListener("load", hidePreloader);
+        setTimeout(hidePreloader, 2500);
+    }
+    window.addEventListener("pageshow", function(event) {
+        if (event.persisted) hidePreloader();
+    });
+    document.addEventListener("click", function(e) {
+        var a = e.target.closest("a");
+        if (!a || !a.href) return;
+        var href = a.getAttribute("href");
+        var target = a.getAttribute("target");
+        if (!href || href.startsWith("#") || href.startsWith("javascript:") || href.startsWith("tel:") || href.startsWith("mailto:")) return;
+        if (target === "_blank") return;
+        if (a.hasAttribute("download")) return;
+        try {
+            var url = new URL(a.href, window.location.origin);
+            if (url.origin === window.location.origin && (url.pathname !== window.location.pathname || url.search !== window.location.search)) {
+                if (preloader) {
+                    preloader.classList.add("active");
+                    setTimeout(hidePreloader, 4000);
+                }
+            }
+        } catch (err) {}
+    });
+})();
+</script>
 <!---floating button  -->
 <a class="whats-app"
     href="https://api.whatsapp.com/send?phone=91<?= $this->data['mobile_no'] ?>&text=Hello DigiCoders Technologies, I want to discuss about my project"
-    target="_blank" rel="noopener" aria-label="float-button">
+    target="_blank" rel="noopener" aria-label="Chat with DigiCoders on WhatsApp">
     <i class="fab fa-whatsapp my-float"></i>
 </a>
-<a class="mobile" href="tel:<?= $this->data['mobile_no'] ?>" aria-label="float-button" rel="noopener">
+<a class="mobile" href="tel:<?= $this->data['mobile_no'] ?>" aria-label="Call DigiCoders Technologies" rel="noopener">
     <i class="fa fa-phone my-float1"></i>
 </a>
 <script src="https://www.google.com/recaptcha/api.js" async defer></script>
@@ -179,7 +307,7 @@
             <div class="modern-logo-wrap">
                 <a href="<?= base_url() ?>">
                     <img src="<?= base_url('public/assets/images/DigiCoders Technologies Logo.jpg') ?>"
-                        class="img-fluid header-logo-img" title="Digicoders Technologies"
+                        class="img-fluid header-logo-img" width="200" height="67" title="Digicoders Technologies"
                         alt="Digicoders Technologies" />
                 </a>
             </div>

@@ -71,6 +71,7 @@ class Admin extends MY_Controller
 			);
 
 			if ($this->db->insert('seo_pages', $data_arr)) {
+				@unlink(APPPATH . 'cache/footer_nav_cache.json');
 				$this->session->set_flashdata('status', 'success');
 				$this->session->set_flashdata('msg', 'SEO Page Added Successfully');
 				redirect(base_url('Admin/servicepage'));
@@ -111,6 +112,7 @@ class Admin extends MY_Controller
 			);
 
 			if ($this->db->where('id', $id)->update('seo_pages', $data_arr)) {
+				@unlink(APPPATH . 'cache/footer_nav_cache.json');
 				$this->session->set_flashdata('status', 'success');
 				$this->session->set_flashdata('msg', 'SEO Page Updated');
 			} else {
@@ -134,6 +136,7 @@ class Admin extends MY_Controller
 		$id = $this->uri->segment(3);
 
 		if ($this->db->where('id', $id)->delete('seo_pages')) {
+			@unlink(APPPATH . 'cache/footer_nav_cache.json');
 			$this->session->set_flashdata('status', 'success');
 			$this->session->set_flashdata('msg', 'SEO Page Deleted');
 		} else {

@@ -7,6 +7,8 @@ class Authentication extends CI_Controller
 	{
 		date_default_timezone_set("asia/kolkata");
 		parent::__construct();
+		// Load Session library for Admin Authentication
+		$this->load->library('session');
 		$this->data = array(
 			"app_name" => "Software Development | Website Development | Mobile Application Development | Digital Marketing | Summer Training | Internship | Apprenticeship",
 			"date" => date('Y-m-d'),
