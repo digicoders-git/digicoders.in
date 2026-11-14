@@ -1,3 +1,23 @@
+# =========================================
+# 🔒 Block Sensitive Files (.sql, .log, .ini)
+# =========================================
+<FilesMatch "\.(sql|log|ini|sh|bak|git|env)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# =========================================
+# ⚡ LiteSpeed LSAPI Worker Optimization
+# =========================================
+<IfModule Litespeed>
+  SetEnv PHP_LSAPI_MAX_REQUESTS 500
+</IfModule>
+
 RewriteEngine On
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
@@ -61,6 +81,34 @@ RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
   AddOutputFilterByType DEFLATE application/rss+xml
   AddOutputFilterByType DEFLATE application/javascript
   AddOutputFilterByType DEFLATE application/x-javascript
+  AddOutputFilterByType DEFLATE application/json
+  AddOutputFilterByType DEFLATE font/opentype
+  AddOutputFilterByType DEFLATE font/woff2
+  AddOutputFilterByType DEFLATE font/ttf
+  AddOutputFilterByType DEFLATE image/svg+xml
+  AddOutputFilterByType DEFLATE image/x-icon
+</IfModule>
+
+# =========================================
+# 🚀 Cache-Control Headers + ETag Configuration
+# =========================================
+<IfModule mod_headers.c>
+  # Dynamic HTML / PHP Pages - Never store unvalidated cache
+  <FilesMatch "\.(php|html|htm)$">
+      Header set Cache-Control "no-cache, no-store, must-revalidate"
+      Header set Pragma "no-cache"
+      Header set Expires "0"
+  </FilesMatch>
+
+  # CSS and JS - Cache for 7 days
+  <FilesMatch "\.(css|js)$">
+      Header set Cache-Control "max-age=604800, public"
+  </FilesMatch>
+
+  # Media & Fonts - Cache for performance
+  <FilesMatch "\.(jpg|jpeg|png|gif|svg|woff|woff2|ttf|webp|ico)$">
+      Header set Cache-Control "max-age=2592000, public"
+  </FilesMatch>
 </IfModule>
 
 # Enable Browser Caching
