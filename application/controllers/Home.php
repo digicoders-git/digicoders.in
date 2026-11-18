@@ -169,6 +169,7 @@ class Home extends CI_Controller
 
 	public function Login()
 	{
+		$this->load->library('session');
 		$this->load->view('Admin/Index');
 	}
 

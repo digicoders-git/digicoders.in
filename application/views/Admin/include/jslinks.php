@@ -134,7 +134,7 @@
   }
 </script>
 <!-- Password Verification Modal -->
-<?php if($this->session->userdata('AdminEmail') && !$this->session->userdata('Password_Verified')): ?>
+<?php if(isset($this->session) && $this->session->userdata('AdminEmail') && !$this->session->userdata('Password_Verified')): ?>
 <div class="modal fade" id="password-verify-modal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-hidden="true">
   <div class="modal-dialog modal-dialog-centered">
     <div class="modal-content border-0 shadow">
@@ -306,7 +306,7 @@
   }
 </script>
 <?php
-if (!empty($this->session->flashdata('status'))) {
+if (isset($this->session) && !empty($this->session->flashdata('status'))) {
   if ($this->session->flashdata('msg') == 'Client Update Successfull') {
     ?>
     <script>
@@ -408,7 +408,7 @@ if (!empty($this->session->flashdata('status'))) {
     <?php
   }
 }
-if ($this->session->flashdata('status') == 'success') {
+if (isset($this->session) && $this->session->flashdata('status') == 'success') {
   ?>
   <script>
     iziToast.success({
@@ -419,7 +419,7 @@ if ($this->session->flashdata('status') == 'success') {
   </script>
   <?php
 }
-if ($this->session->flashdata('status') == 'error') {
+if (isset($this->session) && $this->session->flashdata('status') == 'error') {
   ?>
   <script>
     iziToast.error({
