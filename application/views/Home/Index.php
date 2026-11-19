@@ -2,12 +2,12 @@
 <html lang="en">
 
 <head>
-    <title>Best IT Company in Lucknow | Web & Mobile App Development - DigiCoders Technologies</title>
+    <title>Best IT Company in Lucknow | Web & Mobile App Development</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
     <meta name="description"
-        content="DigiCoders Technologies is the best IT company in Lucknow providing software development, mobile app development, website design, ERP & digital marketing services. Call +91 9198483820.">
+        content="DigiCoders Technologies is a leading IT company in Lucknow, offering software development, mobile apps, website design, ERP and digital marketing services.">
 
     <?php include('include/headerlinks.php') ?>
 
@@ -2085,7 +2085,7 @@
     <?php include('include/header.php') ?>
     
     <!-- Main SEO H1 Tag -->
-    <h1 class="visually-hidden">Best IT & Software Development Company in Lucknow - DigiCoders Technologies</h1>
+    <h1 class="visually-hidden">Best Software Company in Lucknow - DigiCoders Technologies</h1>
 
     <!--============ Top Slider Start ============-->
     <div class="top-slider-section">
@@ -2156,10 +2156,10 @@
                     <div class="cybersecurity-hero-text wow move-up">
 
                         <h6 id="hashtagteam">#TeamDigiCoders </h6>
-                        <h1 class="font-weight--reguler mb-30" style="font-size:35px">A Company working with Young <span
+                        <div class="font-weight--reguler mb-30" style="font-size:35px">A Company working with Young <span
                                 class="text-color-primary">Engineer's</span>, <span
                                 class="text-color-primary">Entrepreneur's </span> and <span
-                                class="text-color-primary">Innovative Team. </span> </h1>
+                                class="text-color-primary">Innovative Team. </span> </div>
 
                         <div class="hero-button mt-30">
                             <a href="<?= base_url() ?>Home/ContactUs" class="ht-btn ht-btn-md" id="btn-mobile">Get
@@ -2270,9 +2270,7 @@
 
                                         <div class="project-content">
                                             <div class="project-title-wrap mb-2 text-center">
-                                                <h5 class="project-title text-center" title="<?= htmlspecialchars($sw->title) ?>">
-                                                    <?= htmlspecialchars($sw->title) ?>
-                                                </h5>
+                                                <h3 class="project-title text-center" title="<?= htmlspecialchars($sw->title) ?>">\n                                                    <?= htmlspecialchars($sw->title) ?>\n                                                </h3>
                                             </div>
 
                                             <div class="d-flex align-items-center justify-content-between mt-3 pt-2"
@@ -2568,10 +2566,7 @@
                                                 style="width: 100%; height: 100%; object-fit: cover; object-position: top center;"
                                                 loading="lazy">
                                         </div>
-                                        <h6 style="font-weight: 800; font-size: 15px; color: #086AD8; margin-bottom: 3px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; width: 100%; min-width: 0; box-sizing: border-box;"
-                                            title="<?= htmlspecialchars($expert->name, ENT_QUOTES) ?>">
-                                            <?= htmlspecialchars($expert->name) ?>
-                                        </h6>
+                                        <div class="expert-name" style="font-weight: 800; font-size: 15px; color: #086AD8; margin-bottom: 3px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; width: 100%; min-width: 0; box-sizing: border-box;" title="<?= htmlspecialchars($expert->name, ENT_QUOTES) ?>">\n                                            <?= htmlspecialchars($expert->name) ?>\n                                        </div>
                                         <div style="font-size: 12px; color: #64748b; margin-bottom: 12px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; width: 100%; min-width: 0; box-sizing: border-box;"
                                             title="<?= htmlspecialchars($expert->role, ENT_QUOTES) ?>">
                                             <?= htmlspecialchars($expert->role) ?>
@@ -2637,9 +2632,7 @@
 
                                 <div class="project-content">
                                     <div class="project-title-wrap mb-2">
-                                        <h5 class="project-title" title="<?= htmlspecialchars($projects->title) ?>">
-                                            <?= htmlspecialchars($projects->title) ?>
-                                        </h5>
+                                        <h3 class="project-title" title="<?= htmlspecialchars($projects->title) ?>">\n                                            <?= htmlspecialchars($projects->title) ?>\n                                        </h3>
                                     </div>
 
                                     <div class="d-flex align-items-center justify-content-between mt-3 pt-2"
@@ -2717,7 +2710,7 @@
                                 <span class="exp-big-num">10+</span>
                             </div>
                             <div class="exp-text-wrap pl-3">
-                                <h4 class="exp-main-title mb-1">Years of Experience</h4>
+                                <p class="exp-main-title mb-1 font-weight-bold" style="font-size: 18px; color: #0b132b;">Years of Experience</p>
                                 <p class="exp-sub-title mb-0">Delivering Cutting-Edge Tech Solutions</p>
                             </div>
                         </div>
@@ -2795,7 +2788,7 @@
                             <div class="mb-2">
                                 <span class="project-type-badge">About Us</span>
                             </div>
-                            <h4 class="about-card-title mb-2">Who we are?</h4>
+                            <h3 class="about-card-title mb-2">Who we are?</h3>
                             <p class="about-card-text">
                                 DigiCoders Technologies is a leading development services providers in Lucknow, Uttar
                                 Pradesh and North India.
@@ -2822,7 +2815,7 @@
                             <div class="mb-2">
                                 <span class="project-type-badge">Services</span>
                             </div>
-                            <h4 class="about-card-title mb-2">What We Do</h4>
+                            <h3 class="about-card-title mb-2">What We Do</h3>
                             <p class="about-card-text">
                                 We provide all IT Solutions like Software, Website and Mobile Application Development
                                 and Training Programs.
@@ -2848,7 +2841,7 @@
                             <div class="mb-2">
                                 <span class="project-type-badge">Process</span>
                             </div>
-                            <h4 class="about-card-title mb-2">How We Do It</h4>
+                            <h3 class="about-card-title mb-2">How We Do It</h3>
                             <p class="about-card-text">
                                 At DigiCoders We are working with Young Engineer, Entrepreneur our Most innovative team.
                             </p>
@@ -2904,7 +2897,7 @@
                             <path d="M34 22L30 32" stroke="#0e69b5" stroke-width="2.5" stroke-linecap="round"/>
                         </svg>
                     </div>
-                    <h5 class="service-box-title">Software Development</h5>
+                    <h3 class="service-box-title">Software Development</h3>
                     <p class="service-box-text">
                         We provide custome software development for your business, Billing, Inventory and Every custom software
                     </p>
@@ -2929,7 +2922,7 @@
                             <rect x="34" y="38" width="16" height="6" rx="2" stroke="#0e69b5" stroke-width="2"/>
                         </svg>
                     </div>
-                    <h5 class="service-box-title">Website Development</h5>
+                    <h3 class="service-box-title">Website Development</h3>
                     <p class="service-box-text">
                         We provide website design &amp; development to make your business online to drive more customers and sales
                     </p>
@@ -2953,7 +2946,7 @@
                             <rect x="33" y="36" width="8" height="8" rx="2" stroke="#f5a623" stroke-width="2"/>
                         </svg>
                     </div>
-                    <h5 class="service-box-title">Mobile App Development</h5>
+                    <h3 class="service-box-title">Mobile App Development</h3>
                     <p class="service-box-text">
                         We provide Android &amp; iOS Application development, we can turn your idea into reality, Start your Startup with us
                     </p>
@@ -2977,7 +2970,7 @@
                             <circle cx="52" cy="10" r="3" fill="#f5a623"/>
                         </svg>
                     </div>
-                    <h5 class="service-box-title">Digital Marketing</h5>
+                    <h3 class="service-box-title">Digital Marketing</h3>
                     <p class="service-box-text">
                         We provide best digital marketing services to drive more trafic on your mobile app or website to boost your sales
                     </p>
@@ -3000,7 +2993,7 @@
                             <circle cx="18" cy="42" r="3" stroke="#f5a623" stroke-width="2"/>
                         </svg>
                     </div>
-                    <h5 class="service-box-title">Graphics Design</h5>
+                    <h3 class="service-box-title">Graphics Design</h3>
                     <p class="service-box-text">
                         We provide graphics design to stay touch with your customers using promotional banners, offers &amp; many more
                     </p>
@@ -3026,7 +3019,7 @@
                             <path d="M46 28C48 26 52 26 53 29C55 29 56 31 55 33C56 35 54 37 52 37H44C42 37 41 35 42 33C41 31 43 28 46 28Z" stroke="#f5a623" stroke-width="2" fill="#fff9ec"/>
                         </svg>
                     </div>
-                    <h5 class="service-box-title">Domain &amp; Hosting</h5>
+                    <h3 class="service-box-title">Domain &amp; Hosting</h3>
                     <p class="service-box-text">
                         We provide domain, hosting and a reliable server to never let your business down, start your startup with us
                     </p>
@@ -3051,7 +3044,7 @@
                             <path d="M44 6V10M44 18V22M36 14H40M48 14H52" stroke="#f5a623" stroke-width="2" stroke-linecap="round"/>
                         </svg>
                     </div>
-                    <h5 class="service-box-title">ERP &amp; CRM Development</h5>
+                    <h3 class="service-box-title">ERP &amp; CRM Development</h3>
                     <p class="service-box-text">
                         We provide ERP &amp; CRM to automate your business with fast execution and pricess strategies.
                     </p>
@@ -3074,7 +3067,7 @@
                             <path d="M19 31L21 33L25 29" stroke="#f5a623" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
                         </svg>
                     </div>
-                    <h5 class="service-box-title">Maintenance Services</h5>
+                    <h3 class="service-box-title">Maintenance Services</h3>
                     <p class="service-box-text">
                         We provide reliable annual maintenance services for your website, software, erp, crm or mobile application
                     </p>
@@ -3099,7 +3092,7 @@
                             <circle cx="24" cy="15" r="1.5" fill="#f5a623"/>
                         </svg>
                     </div>
-                    <h5 class="service-box-title">UI/UX Designing</h5>
+                    <h3 class="service-box-title">UI/UX Designing</h3>
                     <p class="service-box-text">
                         We provide modern UI/UX design services, wireframing &amp; prototyping for seamless mobile and web user experience
                     </p>
@@ -3121,7 +3114,7 @@
                             <circle cx="36" cy="43" r="1.5" fill="#f5a623"/>
                         </svg>
                     </div>
-                    <h5 class="service-box-title">Explore More Services</h5>
+                    <h3 class="service-box-title">Explore More Services</h3>
                     <p class="service-box-text">
                         We provide many more IT servies like training programs, internships, mlm software and many more, discover to know more.
                     </p>
@@ -3149,7 +3142,7 @@
                             </div>
                             <div class="counter-info-text">
                                 <div class="counter-num"><span class="counter">850</span>+</div>
-                                <h6 class="counter-title">Happy clients</h6>
+                                <div class="counter-title" style="font-size: 14px; font-weight: 600; color: #475569;">Happy clients</div>
                             </div>
                         </div>
                     </div>
@@ -3162,7 +3155,7 @@
                             </div>
                             <div class="counter-info-text">
                                 <div class="counter-num"><span class="counter">1000</span>+</div>
-                                <h6 class="counter-title">Finished projects</h6>
+                                <div class="counter-title" style="font-size: 14px; font-weight: 600; color: #475569;">Finished projects</div>
                             </div>
                         </div>
                     </div>
@@ -3175,7 +3168,7 @@
                             </div>
                             <div class="counter-info-text">
                                 <div class="counter-num"><span class="counter">50</span>+</div>
-                                <h6 class="counter-title">Skilled Experts</h6>
+                                <div class="counter-title" style="font-size: 14px; font-weight: 600; color: #475569;">Skilled Experts</div>
                             </div>
                         </div>
                     </div>
@@ -3188,7 +3181,7 @@
                             </div>
                             <div class="counter-info-text">
                                 <div class="counter-num"><span class="counter">100</span>+</div>
-                                <h6 class="counter-title">Products</h6>
+                                <div class="counter-title" style="font-size: 14px; font-weight: 600; color: #475569;">Products</div>
                             </div>
                         </div>
                     </div>
@@ -3205,11 +3198,11 @@
                 <div class="mb-2">
                     <span class="exp-pill-tag">Pricing and Packages</span>
                 </div>
-                <h3 class="why-choose-heading mb-0">
+                <h2 class="why-choose-heading mb-0">
                     <span><img class="img-fluid mr-2" src="<?= base_url('public') ?>/assets/images/offer2.gif"
                             alt="Special Maintenance Offer" width="38" height="38" style="height:38px; width:38px; vertical-align: middle; object-fit: contain;"></span>
                     6 Months free maintenance for <span class="text-primary-blue">all IT services.</span>
-                </h3>
+                </h2>
                 <div class="pricing-top-right-action mt-3 mt-lg-0">
                     <a href="<?= base_url() ?>Home/Packages" class="btn-explore-packages">
                         Explore All Packages <i class="fa fa-arrow-right ml-1"></i>
@@ -3222,7 +3215,7 @@
                 <div class="col-lg-4 col-md-6 mb-4">
                     <div class="pricing-card-box h-100">
                         <div>
-                            <h6 class="pricing-subtitle text-center">Website Starter</h6>
+                            <h3 class="pricing-subtitle text-center">Website Starter</h3>
                             <div class="pricing-icon-avatar">
                                 <img src="<?= base_url('public/assets/images/logo_circle.png') ?>" alt="DigiCoders Logo" width="60" height="60" loading="lazy">
                             </div>
@@ -3255,7 +3248,7 @@
                             MOST POPULAR
                         </div>
                         <div>
-                            <h6 class="pricing-subtitle text-center">Mobile App Starter</h6>
+                            <h3 class="pricing-subtitle text-center">Mobile App Starter</h3>
                             <div class="pricing-icon-avatar">
                                 <img src="<?= base_url('public/assets/images/logo_circle.png') ?>" alt="DigiCoders Logo" width="60" height="60" loading="lazy">
                             </div>
@@ -3286,7 +3279,7 @@
                 <div class="col-lg-4 col-md-6 mb-4">
                     <div class="pricing-card-box h-100">
                         <div>
-                            <h6 class="pricing-subtitle text-center">Software Starter</h6>
+                            <h3 class="pricing-subtitle text-center">Software Starter</h3>
                             <div class="pricing-icon-avatar">
                                 <img src="<?= base_url('public/assets/images/logo_circle.png') ?>" alt="DigiCoders Logo" width="60" height="60" loading="lazy">
                             </div>
@@ -3364,9 +3357,9 @@
                                             <div class="blog-card-meta mb-2">
                                                 <i class="far fa-calendar-alt mr-1"></i> <?= !empty($data->date) ? date('M d, Y', strtotime($data->date)) : date('M d, Y') ?>
                                             </div>
-                                            <h5 class="blog-card-title mb-2">
+                                            <h3 class="blog-card-title mb-2">
                                                 <a href="<?= $detail_url ?>"><?= htmlspecialchars($data->title ?? '', ENT_QUOTES, 'UTF-8'); ?></a>
-                                            </h5>
+                                            </h3>
                                             <p class="blog-card-text mb-3">
                                                 <?= htmlspecialchars(mb_strimwidth(strip_tags($data->content ?? $data->full_discription ?? ''), 0, 120, '...'), ENT_QUOTES, 'UTF-8'); ?>
                                             </p>
@@ -3395,7 +3388,7 @@
                     <div class="col-lg-3 col-md-4 mb-4 mb-md-0">
                         <div class="dark-tech-left-content">
                             <span class="dark-tech-sub d-block mb-1">Technologies</span>
-                            <h3 class="dark-tech-heading mb-2">We Work With</h3>
+                            <h2 class="dark-tech-heading mb-2">We Work With</h2>
                             <p class="dark-tech-desc mb-0">
                                 We use the latest technologies to build secure &amp; future-ready solutions.
                             </p>
@@ -3663,8 +3656,7 @@
                 <!-- Right Contact Form Box -->
                 <div class="col-lg-6">
                     <div class="contact-form-card-box">
-                        <h4 class="font-weight-bold mb-3" style="color: #0f172a; font-size: 20px;">Send Us A Message
-                        </h4>
+                        <h3 class="font-weight-bold mb-3" style="color: #0f172a; font-size: 20px;">Send Us A Message</h3>
                         <form id="contact" action="<?= base_url() ?>Home/SubmitForm/contactForm" method="post">
                             <?php
                             $csrf = array(
@@ -3748,7 +3740,7 @@
                             <!-- Rating Box -->
                             <div class="advice-rating-header mb-3">
                                 <div class="d-flex align-items-center flex-wrap gap-2 mb-1">
-                                    <h3 class="advice-rating-score mb-0">4.9/5.0</h3>
+                                    <div class="advice-rating-score mb-0 font-weight-bold" style="font-size: 26px; color: #0f172a;">4.9/5.0</div>
                                     <div class="advice-star-rating ml-2">
                                         <i class="fas fa-star"></i>
                                         <i class="fas fa-star"></i>

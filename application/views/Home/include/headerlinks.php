@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <?php if (empty($has_custom_seo) && empty($blog) && empty($page)): ?>
     <meta name="keywords"
-        content="Software Companies in Lucknow, Domain and Hosting Services Lucknow, Best ERP & CRM Development Company, ERP & CRM Development CompanyIT company in lucknow, Graphics Designing Services in Lucknow, Best Software Development Company in Lucknow, best it company in lucknow, software company in lucknow, crm software development company in lucknow, domain & hosting services, Digital Marketing Services, android app development company in Lucknow">
+        content="Best Software Company in Lucknow, IT Company in Lucknow, Software Development, Web Development, Mobile App Development, CRM Solutions, Digital Marketing">
 <?php endif; ?>
 <meta name="theme-color" content="#006cd8">
 <meta name="author" content="DigiCoders Technologies (P) Limited.">

@@ -5,7 +5,7 @@
 <div class="footer-area-wrapper bg-gray ftbg" style="overflow-x: hidden;">
 
     <div class="servic-section">
-        <h2 class="city-title">OUR SERVICES</h2>
+        <h5 class="city-title">OUR SERVICES</h5>
         <div class="state-row">
 
 
@@ -57,7 +57,7 @@
     </div>
 
     <div class="cities-section">
-        <h2 class="city-title">CITIES WE COVER</h2>
+        <h6 class="city-title">CITIES WE COVER</h6>
 
         <?php foreach ($states as $state): ?>
             <div class="state-row">
@@ -119,20 +119,20 @@
                     </div>
                     <!-- Lucknow Office -->
                     <div class="dg-office-block">
-                        <h3>LUCKNOW Head OFFICE</h3>
+                        <h6 style="color: #fff; font-size: 14px; font-weight: 700; text-transform: uppercase;">LUCKNOW Head OFFICE</h6>
                         <p>2nd Floor, B-36, Sector O, Near Ram Ram Bank Chauraha, Aliganj, Lucknow, Uttar Pradesh,
                             226021</p>
                     </div>
 
                     <!-- Kanpur Office -->
                     <div class="dg-office-block">
-                        <h3>KANPUR OFFICE</h3>
+                        <h6 style="color: #fff; font-size: 14px; font-weight: 700; text-transform: uppercase;">KANPUR OFFICE</h6>
                         <p>340, S-BLOCK, NEAR ANNAPOORNA HOSPITAL, SHEHNAI CHAURAHA, YASHODA NAGAR, KANPUR, 208011</p>
                     </div>
 
                     <!-- Gorakhpur Office -->
                     <div class="dg-office-block">
-                        <h3>GORAKHPUR OFFICE</h3>
+                        <h6 style="color: #fff; font-size: 14px; font-weight: 700; text-transform: uppercase;">GORAKHPUR OFFICE</h6>
                         <p>INSIDE MAIN BUILDING, BUDDHA INSTITUTE OF TECHNOLOGY, CL-1, SECTOR-7, GIDA, GORAKHPUR, UP,
                             273209</p>
                     </div>
@@ -626,7 +626,7 @@
     <div class="modal-dialog" role="document">
         <div class="modal-content">
             <div class="modal-header">
-                <h5 class="modal-title" id="exampleModalLabel">Request Call Back</h5>
+                <h6 class="modal-title font-weight-bold" id="exampleModalLabel">Request Call Back</h6>
                 <button type="button" class="close" data-dismiss="modal" aria-label="Close">
                     <span aria-hidden="true">&times;</span>
                 </button>
