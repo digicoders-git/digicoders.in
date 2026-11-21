@@ -2270,7 +2270,7 @@
 
                                         <div class="project-content">
                                             <div class="project-title-wrap mb-2 text-center">
-                                                <h3 class="project-title text-center" title="<?= htmlspecialchars($sw->title) ?>">\n                                                    <?= htmlspecialchars($sw->title) ?>\n                                                </h3>
+                                                <h3 class="project-title text-center" title="<?= htmlspecialchars($sw->title) ?>"><?= htmlspecialchars($sw->title) ?></h3>
                                             </div>
 
                                             <div class="d-flex align-items-center justify-content-between mt-3 pt-2"
@@ -2566,7 +2566,7 @@
                                                 style="width: 100%; height: 100%; object-fit: cover; object-position: top center;"
                                                 loading="lazy">
                                         </div>
-                                        <div class="expert-name" style="font-weight: 800; font-size: 15px; color: #086AD8; margin-bottom: 3px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; width: 100%; min-width: 0; box-sizing: border-box;" title="<?= htmlspecialchars($expert->name, ENT_QUOTES) ?>">\n                                            <?= htmlspecialchars($expert->name) ?>\n                                        </div>
+                                        <div class="expert-name" style="font-weight: 800; font-size: 15px; color: #086AD8; margin-bottom: 3px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; width: 100%; min-width: 0; box-sizing: border-box;" title="<?= htmlspecialchars($expert->name, ENT_QUOTES) ?>"><?= htmlspecialchars($expert->name) ?></div>
                                         <div style="font-size: 12px; color: #64748b; margin-bottom: 12px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; width: 100%; min-width: 0; box-sizing: border-box;"
                                             title="<?= htmlspecialchars($expert->role, ENT_QUOTES) ?>">
                                             <?= htmlspecialchars($expert->role) ?>
@@ -2632,7 +2632,7 @@
 
                                 <div class="project-content">
                                     <div class="project-title-wrap mb-2">
-                                        <h3 class="project-title" title="<?= htmlspecialchars($projects->title) ?>">\n                                            <?= htmlspecialchars($projects->title) ?>\n                                        </h3>
+                                        <h3 class="project-title" title="<?= htmlspecialchars($projects->title) ?>"><?= htmlspecialchars($projects->title) ?></h3>
                                     </div>
 
                                     <div class="d-flex align-items-center justify-content-between mt-3 pt-2"
