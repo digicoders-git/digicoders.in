@@ -852,7 +852,7 @@
         }
 
         @media (max-width: 768px) {
-          
+
 
             .services-container {
                 padding: 10px;
@@ -1686,8 +1686,8 @@
                     </h1>
 
                     <p class="hero-description">
-                        Welcome to DigiCoders, an ISO 9001:2015 certified firm with a robust legacy of over 10 years in
-                        the digital realm.
+                        Welcome to DigiCoders, an ISO 9001:2015 certified firm now in its 8th year in
+                        the digital realm, backed by a team with 11+ year of experience.
                         We are your trusted partner in navigating the complexities of the online world, offering a
                         comprehensive suite of
                         services designed to elevate your brand, expand your reach, and maximize your return on
@@ -1717,7 +1717,7 @@
                     <p class="service-description">
                         DigiCoders, we believe a website is more than just an online presence – it's a powerful
                         lead-generating machine.
-                        With <span class="highlight-text">10+ years of vast experience</span>, we specialize in crafting
+                        With <span class="highlight-text">11+ year of team experience</span>, we specialize in crafting
                         bespoke, responsive,
                         and SEO-optimized websites that are not only visually stunning but also drive significant leads
                         and deliver great ROIs.
@@ -2339,11 +2339,14 @@
                                                     <img class="lazy project-img-responsive"
                                                         src="<?= base_url('public') ?>/assets/images/loader2.jpg"
                                                         data-src="<?= base_url('public/uploads/projects/') . $project->image; ?>"
-                                                        title="<?= htmlspecialchars($project->title); ?>" alt="<?= htmlspecialchars($project->title); ?>" />
+                                                        title="<?= htmlspecialchars($project->title); ?>"
+                                                        alt="<?= htmlspecialchars($project->title); ?>" />
                                                 </div>
                                                 <div class="content ht-box-images style-04 text-center p-3">
-                                                    <h5 class="heading mb-2" title="<?= htmlspecialchars($project->title); ?>"
-                                                        data-title="<?= htmlspecialchars($project->title); ?>"><?= htmlspecialchars($project->title); ?>
+                                                    <h5 class="heading mb-2"
+                                                        title="<?= htmlspecialchars($project->title); ?>"
+                                                        data-title="<?= htmlspecialchars($project->title); ?>">
+                                                        <?= htmlspecialchars($project->title); ?>
                                                     </h5>
 
                                                     <div class="text text-muted mb-2">
@@ -2351,10 +2354,13 @@
                                                         echo date('M Y', $date); ?>
                                                     </div>
                                                     <div class="text mb-3">
-                                                        <span class="badge bg-primary text-white"><?= htmlspecialchars($project->type); ?></span>
+                                                        <span
+                                                            class="badge bg-primary text-white"><?= htmlspecialchars($project->type); ?></span>
                                                     </div>
                                                     <?php if ($is_link_active && !empty($project->url)): ?>
-                                                        <a href="<?= $project->url ?>" target="_blank" class="btn btn-sm btn-success rounded-pill px-3 py-1 text-white" style="font-size: 13px; font-weight: 600;">
+                                                        <a href="<?= $project->url ?>" target="_blank"
+                                                            class="btn btn-sm btn-success rounded-pill px-3 py-1 text-white"
+                                                            style="font-size: 13px; font-weight: 600;">
                                                             <i class="fa fa-external-link me-1"></i> Visit
                                                         </a>
                                                     <?php endif; ?>

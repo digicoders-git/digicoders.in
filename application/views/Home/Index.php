@@ -12,8 +12,8 @@
     <?php include('include/headerlinks.php') ?>
 
     <?php if (!empty($sliderdata)): ?>
-            <link rel="preload" as="image" href="<?= base_url('public') ?>/uploads/sliders/<?= $sliderdata[0]->image ?>"
-                fetchpriority="high">
+        <link rel="preload" as="image" href="<?= base_url('public') ?>/uploads/sliders/<?= $sliderdata[0]->image ?>"
+            fetchpriority="high">
     <?php endif; ?>
 
     <link rel="stylesheet"
@@ -519,17 +519,20 @@
                 grid-template-columns: repeat(4, 1fr);
             }
         }
+
         @media (max-width: 992px) {
             .services-grid-container {
                 grid-template-columns: repeat(3, 1fr);
             }
         }
+
         @media (max-width: 768px) {
             .services-grid-container {
                 grid-template-columns: repeat(2, 1fr);
                 gap: 15px;
             }
         }
+
         @media (max-width: 480px) {
             .services-grid-container {
                 grid-template-columns: repeat(1, 1fr);
@@ -676,7 +679,7 @@
         .counter-info-text .counter-num {
             font-size: 30px;
             font-weight: 800;
-            color: #ffffff;
+            color: #ffffff !important;
             line-height: 1.1;
             letter-spacing: -0.5px;
         }
@@ -684,7 +687,7 @@
         .counter-info-text .counter-title {
             font-size: 13px;
             font-weight: 600;
-            color: rgba(255, 255, 255, 0.88);
+            color: #ffffff !important;
             text-transform: capitalize;
             margin-top: 4px;
             margin-bottom: 0;
@@ -694,15 +697,18 @@
             .counter-banner-box {
                 padding: 22px 14px;
             }
+
             .counter-icon-circle {
                 width: 40px;
                 height: 40px;
                 font-size: 16px;
                 margin-right: 8px;
             }
+
             .counter-info-text .counter-num {
                 font-size: 20px;
             }
+
             .counter-info-text .counter-title {
                 font-size: 11px;
             }
@@ -973,7 +979,8 @@
             position: relative;
             width: 100%;
             aspect-ratio: 16 / 9;
-            padding-top: 56.25%; /* 16:9 Aspect Ratio Fallback */
+            padding-top: 56.25%;
+            /* 16:9 Aspect Ratio Fallback */
             overflow: hidden;
             background: #f1f5f9;
         }
@@ -1219,6 +1226,7 @@
                 margin-bottom: 6px;
                 padding: 6px;
             }
+
             .dark-tech-name {
                 font-size: 11px;
             }
@@ -1505,12 +1513,15 @@
             .advice-rating-card-box {
                 padding: 20px 16px;
             }
+
             .advice-img {
                 max-height: 160px;
             }
+
             .advice-rating-score {
                 font-size: 26px;
             }
+
             .advice-contact-val {
                 font-size: 14.5px;
             }
@@ -2056,7 +2067,9 @@
                 min-height: 400px;
             }
         }
+
         @media (max-width: 767px) {
+
             .top-banner-carousel,
             .top-banner-carousel .item,
             #top_banner_slider,
@@ -2065,12 +2078,14 @@
                 height: auto !important;
                 background-color: transparent !important;
             }
+
             .top-banner-carousel .item img,
             #top_banner_slider .item img,
             #banner_slider .item img {
                 height: auto !important;
                 max-height: none !important;
             }
+
             .top-slider-section {
                 padding-bottom: 0 !important;
                 margin-bottom: 0 !important;
@@ -2083,7 +2098,7 @@
 <body>
 
     <?php include('include/header.php') ?>
-    
+
     <!-- Main SEO H1 Tag -->
     <h1 class="visually-hidden">Best Software Company in Lucknow - DigiCoders Technologies</h1>
 
@@ -2096,12 +2111,13 @@
                 foreach ($sliderdata as $slider) {
                     $img_alt = !empty($slider->title) ? htmlspecialchars($slider->title, ENT_QUOTES) : 'Best IT Company in Lucknow - DigiCoders Technologies';
                     ?>
-                        <div class="item">
-                            <img src="<?= base_url('public') ?>/uploads/sliders/<?= $slider->image ?>"
-                                alt="<?= $img_alt ?>" title="<?= $img_alt ?>" width="1920" height="600" <?php if ($first): ?> fetchpriority="high" loading="eager" <?php else: ?> loading="lazy" <?php endif; ?>>
-                        </div>
-                        <?php
-                        $first = false;
+                    <div class="item">
+                        <img src="<?= base_url('public') ?>/uploads/sliders/<?= $slider->image ?>" alt="<?= $img_alt ?>"
+                            title="<?= $img_alt ?>" width="1920" height="600" <?php if ($first): ?> fetchpriority="high"
+                                loading="eager" <?php else: ?> loading="lazy" <?php endif; ?>>
+                    </div>
+                    <?php
+                    $first = false;
                 }
                 ?>
             </div>
@@ -2113,7 +2129,7 @@
     <div class="client-trust-banner">
         <div class="banner-inner">
             <div class="client-trust-badge">
-                Trusted by <span class="highlight">850+</span> Clients Worldwide
+                Trusted by <span class="highlight">1200+</span> Clients Worldwide
             </div>
             <div class="client-marquee-wrapper">
                 <div class="client-marquee-track">
@@ -2122,18 +2138,19 @@
                         ?>
 
 
-                            <?php if (!empty($clientdata)): ?>
-                                    <?php foreach ($clientdata as $c): ?>
-                                            <?php if (!empty($c->image)): ?>
-                                                    <div class="client-logo-item"
-                                                        title="<?= !empty($c->title) ? htmlspecialchars($c->title) : 'Client' ?>">
-                                                        <img src="<?= base_url('public/uploads/client/' . $c->image) ?>"
-                                                            alt="<?= !empty($c->title) ? htmlspecialchars($c->title) : 'Client Logo' ?>" width="150" height="60" loading="lazy">
-                                                    </div>
-                                            <?php endif; ?>
-                                    <?php endforeach; ?>
-                            <?php endif; ?>
-                            <?php
+                        <?php if (!empty($clientdata)): ?>
+                            <?php foreach ($clientdata as $c): ?>
+                                <?php if (!empty($c->image)): ?>
+                                    <div class="client-logo-item"
+                                        title="<?= !empty($c->title) ? htmlspecialchars($c->title) : 'Client' ?>">
+                                        <img src="<?= base_url('public/uploads/client/' . $c->image) ?>"
+                                            alt="<?= !empty($c->title) ? htmlspecialchars($c->title) : 'Client Logo' ?>" width="150"
+                                            height="60" loading="lazy">
+                                    </div>
+                                <?php endif; ?>
+                            <?php endforeach; ?>
+                        <?php endif; ?>
+                        <?php
                     };
 
                     // Render set 1 & set 2 for seamless infinite marquee loop
@@ -2221,7 +2238,7 @@
                                 <i class="fas fa-trophy mr-1"></i> #1 IT Company in UP
                             </span>
                             <h5 class="achievement-banner-text mb-0">
-                                <strong>Developed &amp; Launched 1000+ Projects</strong> in Less Than 10 Years
+                                <strong>Developed &amp; Launched 1300+ Projects</strong> — Entering Our 8+ Year
                                 &nbsp;•&nbsp;
                                 <span class="text-secondary-highlight">Led by Young Engineers &amp; Innovative
                                     Entrepreneurs</span>
@@ -2235,262 +2252,280 @@
     <!--===========  Achievement Showcase Banner End =============-->
     <!--===========  Software Products Section Start =============-->
     <?php if (!empty($softwares)): ?>
-            <div class="recent-projects-wrapper" id="software-products">
-                <div class="container">
-                    <!-- Section Header -->
-                    <div class="recent-projects-header mb-4 text-center">
-                        <h2 class="recent-projects-heading mb-1">
-                            Our <span class="text-primary-blue">Software Solutions</span>
-                        </h2>
-                        <p class="recent-projects-subheading mb-0">Transform your business with powerful software
-                            solutions developed by DigiCoders.</p>
-                    </div>
+        <div class="recent-projects-wrapper" id="software-products">
+            <div class="container">
+                <!-- Section Header -->
+                <div class="recent-projects-header mb-4 text-center">
+                    <h2 class="recent-projects-heading mb-1">
+                        Our <span class="text-primary-blue">Software Solutions</span>
+                    </h2>
+                    <p class="recent-projects-subheading mb-0">Transform your business with powerful software
+                        solutions developed by DigiCoders.</p>
+                </div>
 
-                    <!-- Software Grid Cards -->
-                    <div class="row">
-                        <?php foreach ($softwares as $sw): ?>
-                                <div class="col-12 col-md-6 col-lg-4 mb-4">
-                                    <div class="project-card h-100">
-                                        <?php
-                                        $add_imgs = [];
-                                        if (!empty($sw->additional_images)) {
-                                            $add_imgs = json_decode($sw->additional_images, true);
-                                        }
-                                        if (empty($add_imgs) && !empty($sw->image)) {
-                                            $add_imgs[] = $sw->image; // Fallback
-                                        }
-                                        $main_display_img = !empty($add_imgs) ? $add_imgs[0] : 'placeholder.jpg';
-                                        ?>
+                <!-- Software Grid Cards -->
+                <div class="row">
+                    <?php foreach ($softwares as $sw): ?>
+                        <div class="col-12 col-md-6 col-lg-4 mb-4">
+                            <div class="project-card h-100">
+                                <?php
+                                $add_imgs = [];
+                                if (!empty($sw->additional_images)) {
+                                    $add_imgs = json_decode($sw->additional_images, true);
+                                }
+                                if (empty($add_imgs) && !empty($sw->image)) {
+                                    $add_imgs[] = $sw->image; // Fallback
+                                }
+                                $main_display_img = !empty($add_imgs) ? $add_imgs[0] : 'placeholder.jpg';
+                                ?>
 
-                                        <div class="project-image">
-                                            <img id="main-img-<?= $sw->id ?>"
-                                                src="<?= base_url('public/uploads/software/' . $main_display_img) ?>"
-                                                alt="<?= htmlspecialchars($sw->title) ?>" width="350" height="220" loading="lazy">
-                                        </div>
-
-                                        <div class="project-content">
-                                            <div class="project-title-wrap mb-2 text-center">
-                                                <h3 class="project-title text-center" title="<?= htmlspecialchars($sw->title) ?>"><?= htmlspecialchars($sw->title) ?></h3>
-                                            </div>
-
-                                            <div class="d-flex align-items-center justify-content-between mt-3 pt-2"
-                                                style="border-top: 1px solid #f1f5f9; gap: 8px;">
-                                                <!-- Type Badge on Left -->
-                                                <div class="project-badges-wrap">
-                                                    <span class="project-type-badge">Software</span>
-                                                </div>
-
-                                                <!-- Action Buttons (Book Demo + View Details Arrow) on Right -->
-                                                <div class="project-actions-wrap d-flex align-items-center">
-                                                    <?php if (!empty($sw->book_demo_link)): ?>
-                                                            <a href="<?= $sw->book_demo_link ?>" target="_blank"
-                                                                class="btn-project-inquiry">
-                                                                Buy Now
-                                                            </a>
-                                                    <?php else: ?>
-                                                            <button type="button" class="btn-project-inquiry"
-                                                                onclick="openBookDemoModal('<?= $sw->id ?>', '<?= htmlspecialchars($sw->title, ENT_QUOTES) ?>')"
-                                                                title="Book a Free Demo">
-                                                                Book Demo
-                                                            </button>
-                                                    <?php endif; ?>
-
-                                                    <a href="<?= base_url('Home/softwareDetails/' . $sw->slug) ?>"
-                                                        class="btn-project-visit-arrow ml-2" title="View Details">
-                                                        <i class="fa fa-arrow-right"></i>
-                                                    </a>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
+                                <div class="project-image">
+                                    <img id="main-img-<?= $sw->id ?>"
+                                        src="<?= base_url('public/uploads/software/' . $main_display_img) ?>"
+                                        alt="<?= htmlspecialchars($sw->title) ?>" width="350" height="220" loading="lazy">
                                 </div>
-                        <?php endforeach; ?>
-                    </div>
-                    <style>
-                        .custom-scrollbar::-webkit-scrollbar {
-                            width: 4px;
-                        }
 
-                        .custom-scrollbar::-webkit-scrollbar-track {
-                            background: #f1f1f1;
-                            border-radius: 4px;
-                        }
-
-                        .custom-scrollbar::-webkit-scrollbar-thumb {
-                            background: #c1c1c1;
-                            border-radius: 4px;
-                        }
-
-                        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
-                            background: #a8a8a8;
-                        }
-                    </style>
-                    <!-- Global Book Demo Modal -->
-                    <div class="modal fade" id="bookDemoModal" tabindex="-1" role="dialog" aria-hidden="true" style="z-index: 99999 !important;">
-                        <div class="modal-dialog modal-dialog-centered" role="document" style="max-width: 420px; margin: 1.75rem auto;">
-                            <div class="modal-content"
-                                style="border-radius:6px; border:none; box-shadow:0 20px 50px rgba(0,0,0,0.15); overflow: hidden; position: relative;">
-                                <div class="modal-header d-block text-center"
-                                    style="background: linear-gradient(135deg, #086AD8, #00C6FF); padding:25px 20px 20px; border:none; position: relative; border-radius: 6px 6px 0 0;">
-                                    <button type="button" class="close text-white" data-dismiss="modal" data-bs-dismiss="modal" aria-label="Close"
-                                        style="position:absolute; top:15px; right:15px; background: rgba(255, 255, 255, 0.25); color: #ffffff; border: none; border-radius: 50%; width: 34px; height: 34px; display: inline-flex; align-items: center; justify-content: center; font-size: 22px; line-height: 1; cursor: pointer; z-index: 20; outline: none; padding: 0; box-shadow: 0 2px 6px rgba(0,0,0,0.15); opacity: 1;"
-                                        onmouseover="this.style.background='rgba(255,255,255,0.45)'"
-                                        onmouseout="this.style.background='rgba(255,255,255,0.25)'">
-                                        <span aria-hidden="true" style="margin-top: -2px;">&times;</span>
-                                    </button>
-                                    <div class="w-100 text-center">
-                                        <div
-                                            style="width:54px; height:54px; background:rgba(255,255,255,0.2); border-radius:50%; display:inline-flex; align-items:center; justify-content:center; margin: 0 auto 10px auto;">
-                                            <i class="fa fa-calendar-check text-white" style="font-size:22px;"></i>
-                                        </div>
-                                        <h4 class="modal-title text-white"
-                                            style="font-weight:700; font-size:20px; margin-bottom:4px; line-height:1.2;">Book a Free Demo</h4>
-                                        <p class="text-white mb-0" style="opacity: 0.95; font-size: 13.5px; font-weight:500;">Experience our software in action!</p>
+                                <div class="project-content">
+                                    <div class="project-title-wrap mb-2 text-center">
+                                        <h3 class="project-title text-center" title="<?= htmlspecialchars($sw->title) ?>">
+                                            <?= htmlspecialchars($sw->title) ?>
+                                        </h3>
                                     </div>
-                                </div>
-                                <div class="modal-body" style="padding: 25px 22px; background: #f8f9fa;">
-                                    <div id="bookDemoAlert" class="mb-3 text-center"
-                                        style="font-weight:600; font-size:14px; display:none; padding:10px; border-radius:8px;">
+
+                                    <div class="d-flex align-items-center justify-content-between mt-3 pt-2"
+                                        style="border-top: 1px solid #f1f5f9; gap: 8px;">
+                                        <!-- Type Badge on Left -->
+                                        <div class="project-badges-wrap">
+                                            <span class="project-type-badge">Software</span>
+                                        </div>
+
+                                        <!-- Action Buttons (Book Demo + View Details Arrow) on Right -->
+                                        <div class="project-actions-wrap d-flex align-items-center">
+                                            <?php if (!empty($sw->book_demo_link)): ?>
+                                                <a href="<?= $sw->book_demo_link ?>" target="_blank" class="btn-project-inquiry">
+                                                    Buy Now
+                                                </a>
+                                            <?php else: ?>
+                                                <button type="button" class="btn-project-inquiry"
+                                                    onclick="openBookDemoModal('<?= $sw->id ?>', '<?= htmlspecialchars($sw->title, ENT_QUOTES) ?>')"
+                                                    title="Book a Free Demo">
+                                                    Book Demo
+                                                </button>
+                                            <?php endif; ?>
+
+                                            <a href="<?= base_url('Home/softwareDetails/' . $sw->slug) ?>"
+                                                class="btn-project-visit-arrow ml-2" title="View Details">
+                                                <i class="fa fa-arrow-right"></i>
+                                            </a>
+                                        </div>
                                     </div>
-                                    <form id="bookDemoForm">
-                                        <input type="hidden" name="<?= $this->security->get_csrf_token_name() ?>"
-                                            value="<?= $this->security->get_csrf_hash() ?>">
-                                        <input type="hidden" name="software_name" id="book_software_name">
-
-                                        <div class="form-group mb-3">
-                                            <div class="input-group" style="border: 1px solid #cbd5e1; border-radius: 10px; overflow: hidden; background: #fff;">
-                                                <div class="input-group-prepend" style="display: flex; align-items: center; background: #fff; padding-left: 14px;">
-                                                    <span style="color: #086AD8; font-size: 14px;"><i class="fa fa-laptop-code"></i></span>
-                                                </div>
-                                                <select name="software_id" id="book_software_id" class="form-control" required
-                                                    style="border: none; height: 46px; background: transparent; box-shadow: none; font-size: 14px; color: #444; padding-left: 10px;">
-                                                    <option value="">Select Software</option>
-                                                    <?php foreach ($softwares as $sw): ?>
-                                                            <option value="<?= $sw->id ?>"><?= $sw->title ?></option>
-                                                    <?php endforeach; ?>
-                                                </select>
-                                            </div>
-                                        </div>
-
-                                        <div class="form-group mb-3">
-                                            <div class="input-group" style="border: 1px solid #cbd5e1; border-radius: 10px; overflow: hidden; background: #fff;">
-                                                <div class="input-group-prepend" style="display: flex; align-items: center; background: #fff; padding-left: 14px;">
-                                                    <span style="color: #086AD8; font-size: 14px;"><i class="fa fa-user"></i></span>
-                                                </div>
-                                                <input type="text" name="name" class="form-control" required
-                                                    placeholder="Your Full Name"
-                                                    style="border: none; height: 46px; background: transparent; box-shadow: none; font-size: 14px; padding-left: 10px;">
-                                            </div>
-                                        </div>
-
-                                        <div class="form-group mb-3">
-                                            <div class="input-group" style="border: 1px solid #cbd5e1; border-radius: 10px; overflow: hidden; background: #fff;">
-                                                <div class="input-group-prepend" style="display: flex; align-items: center; background: #fff; padding-left: 14px;">
-                                                    <span style="color: #086AD8; font-size: 14px;"><i class="fa fa-phone-alt"></i></span>
-                                                </div>
-                                                <input type="text" name="mobile" class="form-control" required
-                                                    placeholder="Mobile Number" maxlength="10" minlength="10"
-                                                    style="border: none; height: 46px; background: transparent; box-shadow: none; font-size: 14px; padding-left: 10px;">
-                                            </div>
-                                        </div>
-
-                                        <div class="form-group mb-3">
-                                            <div class="input-group" style="border: 1px solid #cbd5e1; border-radius: 10px; overflow: hidden; background: #fff;">
-                                                <div class="input-group-prepend" style="display: flex; align-items: center; background: #fff; padding-left: 14px;">
-                                                    <span style="color: #086AD8; font-size: 14px;"><i class="fa fa-envelope"></i></span>
-                                                </div>
-                                                <input type="email" name="email" class="form-control"
-                                                    placeholder="Email Address (Optional)"
-                                                    style="border: none; height: 46px; background: transparent; box-shadow: none; font-size: 14px; padding-left: 10px;">
-                                            </div>
-                                        </div>
-
-                                        <div class="form-group mb-4">
-                                            <textarea name="message" class="form-control" rows="2"
-                                                placeholder="Any specific requirements?"
-                                                style="border: 1px solid #cbd5e1; border-radius:10px; padding:12px 14px; background:#fff; box-shadow:none; resize:none; font-size:14px; color:#333;"></textarea>
-                                        </div>
-
-                                        <div class="text-center">
-                                            <button type="submit" class="btn text-white" id="btnBookDemo"
-                                                style="background: linear-gradient(135deg, #086AD8, #00C6FF); height: 48px; padding: 0 35px; border-radius: 6px; font-weight: 700; font-size: 15px; letter-spacing: 0.5px; border: none; box-shadow: 0 8px 18px rgba(8,106,216,0.3); transition: all 0.3s ease; display: inline-flex; align-items: center; justify-content: center; min-width: 220px;">
-                                                <span class="spinner-border spinner-border-sm d-none" id="bookDemoSpinner"
-                                                    role="status" aria-hidden="true" style="margin-right:8px;"></span>
-                                                Confirm Booking
-                                            </button>
-                                        </div>
-                                    </form>
                                 </div>
                             </div>
                         </div>
+                    <?php endforeach; ?>
+                </div>
+                <style>
+                    .custom-scrollbar::-webkit-scrollbar {
+                        width: 4px;
+                    }
+
+                    .custom-scrollbar::-webkit-scrollbar-track {
+                        background: #f1f1f1;
+                        border-radius: 4px;
+                    }
+
+                    .custom-scrollbar::-webkit-scrollbar-thumb {
+                        background: #c1c1c1;
+                        border-radius: 4px;
+                    }
+
+                    .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+                        background: #a8a8a8;
+                    }
+                </style>
+                <!-- Global Book Demo Modal -->
+                <div class="modal fade" id="bookDemoModal" tabindex="-1" role="dialog" aria-hidden="true"
+                    style="z-index: 99999 !important;">
+                    <div class="modal-dialog modal-dialog-centered" role="document"
+                        style="max-width: 420px; margin: 1.75rem auto;">
+                        <div class="modal-content"
+                            style="border-radius:6px; border:none; box-shadow:0 20px 50px rgba(0,0,0,0.15); overflow: hidden; position: relative;">
+                            <div class="modal-header d-block text-center"
+                                style="background: linear-gradient(135deg, #086AD8, #00C6FF); padding:25px 20px 20px; border:none; position: relative; border-radius: 6px 6px 0 0;">
+                                <button type="button" class="close text-white" data-dismiss="modal" data-bs-dismiss="modal"
+                                    aria-label="Close"
+                                    style="position:absolute; top:15px; right:15px; background: rgba(255, 255, 255, 0.25); color: #ffffff; border: none; border-radius: 50%; width: 34px; height: 34px; display: inline-flex; align-items: center; justify-content: center; font-size: 22px; line-height: 1; cursor: pointer; z-index: 20; outline: none; padding: 0; box-shadow: 0 2px 6px rgba(0,0,0,0.15); opacity: 1;"
+                                    onmouseover="this.style.background='rgba(255,255,255,0.45)'"
+                                    onmouseout="this.style.background='rgba(255,255,255,0.25)'">
+                                    <span aria-hidden="true" style="margin-top: -2px;">&times;</span>
+                                </button>
+                                <div class="w-100 text-center">
+                                    <div
+                                        style="width:54px; height:54px; background:rgba(255,255,255,0.2); border-radius:50%; display:inline-flex; align-items:center; justify-content:center; margin: 0 auto 10px auto;">
+                                        <i class="fa fa-calendar-check text-white" style="font-size:22px;"></i>
+                                    </div>
+                                    <h4 class="modal-title text-white"
+                                        style="font-weight:700; font-size:20px; margin-bottom:4px; line-height:1.2;">Book a
+                                        Free Demo</h4>
+                                    <p class="text-white mb-0" style="opacity: 0.95; font-size: 13.5px; font-weight:500;">
+                                        Experience our software in action!</p>
+                                </div>
+                            </div>
+                            <div class="modal-body" style="padding: 25px 22px; background: #f8f9fa;">
+                                <div id="bookDemoAlert" class="mb-3 text-center"
+                                    style="font-weight:600; font-size:14px; display:none; padding:10px; border-radius:8px;">
+                                </div>
+                                <form id="bookDemoForm">
+                                    <input type="hidden" name="<?= $this->security->get_csrf_token_name() ?>"
+                                        value="<?= $this->security->get_csrf_hash() ?>">
+                                    <input type="hidden" name="software_name" id="book_software_name">
+
+                                    <div class="form-group mb-3">
+                                        <div class="input-group"
+                                            style="border: 1px solid #cbd5e1; border-radius: 10px; overflow: hidden; background: #fff;">
+                                            <div class="input-group-prepend"
+                                                style="display: flex; align-items: center; background: #fff; padding-left: 14px;">
+                                                <span style="color: #086AD8; font-size: 14px;"><i
+                                                        class="fa fa-laptop-code"></i></span>
+                                            </div>
+                                            <select name="software_id" id="book_software_id" class="form-control" required
+                                                style="border: none; height: 46px; background: transparent; box-shadow: none; font-size: 14px; color: #444; padding-left: 10px;">
+                                                <option value="">Select Software</option>
+                                                <?php foreach ($softwares as $sw): ?>
+                                                    <option value="<?= $sw->id ?>"><?= $sw->title ?></option>
+                                                <?php endforeach; ?>
+                                            </select>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group mb-3">
+                                        <div class="input-group"
+                                            style="border: 1px solid #cbd5e1; border-radius: 10px; overflow: hidden; background: #fff;">
+                                            <div class="input-group-prepend"
+                                                style="display: flex; align-items: center; background: #fff; padding-left: 14px;">
+                                                <span style="color: #086AD8; font-size: 14px;"><i
+                                                        class="fa fa-user"></i></span>
+                                            </div>
+                                            <input type="text" name="name" class="form-control" required
+                                                placeholder="Your Full Name"
+                                                style="border: none; height: 46px; background: transparent; box-shadow: none; font-size: 14px; padding-left: 10px;">
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group mb-3">
+                                        <div class="input-group"
+                                            style="border: 1px solid #cbd5e1; border-radius: 10px; overflow: hidden; background: #fff;">
+                                            <div class="input-group-prepend"
+                                                style="display: flex; align-items: center; background: #fff; padding-left: 14px;">
+                                                <span style="color: #086AD8; font-size: 14px;"><i
+                                                        class="fa fa-phone-alt"></i></span>
+                                            </div>
+                                            <input type="text" name="mobile" class="form-control" required
+                                                placeholder="Mobile Number" maxlength="10" minlength="10"
+                                                style="border: none; height: 46px; background: transparent; box-shadow: none; font-size: 14px; padding-left: 10px;">
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group mb-3">
+                                        <div class="input-group"
+                                            style="border: 1px solid #cbd5e1; border-radius: 10px; overflow: hidden; background: #fff;">
+                                            <div class="input-group-prepend"
+                                                style="display: flex; align-items: center; background: #fff; padding-left: 14px;">
+                                                <span style="color: #086AD8; font-size: 14px;"><i
+                                                        class="fa fa-envelope"></i></span>
+                                            </div>
+                                            <input type="email" name="email" class="form-control"
+                                                placeholder="Email Address (Optional)"
+                                                style="border: none; height: 46px; background: transparent; box-shadow: none; font-size: 14px; padding-left: 10px;">
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group mb-4">
+                                        <textarea name="message" class="form-control" rows="2"
+                                            placeholder="Any specific requirements?"
+                                            style="border: 1px solid #cbd5e1; border-radius:10px; padding:12px 14px; background:#fff; box-shadow:none; resize:none; font-size:14px; color:#333;"></textarea>
+                                    </div>
+
+                                    <div class="text-center">
+                                        <button type="submit" class="btn text-white" id="btnBookDemo"
+                                            style="background: linear-gradient(135deg, #086AD8, #00C6FF); height: 48px; padding: 0 35px; border-radius: 6px; font-weight: 700; font-size: 15px; letter-spacing: 0.5px; border: none; box-shadow: 0 8px 18px rgba(8,106,216,0.3); transition: all 0.3s ease; display: inline-flex; align-items: center; justify-content: center; min-width: 220px;">
+                                            <span class="spinner-border spinner-border-sm d-none" id="bookDemoSpinner"
+                                                role="status" aria-hidden="true" style="margin-right:8px;"></span>
+                                            Confirm Booking
+                                        </button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
                     </div>
+                </div>
 
-                    <script>
-                        function openBookDemoModal(softwareId, softwareName) {
-                            $('#book_software_id').val(softwareId);
-                            $('#book_software_name').val(softwareName);
-                            $('#bookDemoModal').modal('show');
-                        }
+                <script>
+                    function openBookDemoModal(softwareId, softwareName) {
+                        $('#book_software_id').val(softwareId);
+                        $('#book_software_name').val(softwareName);
+                        $('#bookDemoModal').modal('show');
+                    }
 
-                        // Update hidden software name on change
-                        document.getElementById('book_software_id').addEventListener('change', function () {
-                            var name = this.options[this.selectedIndex].text;
-                            document.getElementById('book_software_name').value = name;
-                        });
+                    // Update hidden software name on change
+                    document.getElementById('book_software_id').addEventListener('change', function () {
+                        var name = this.options[this.selectedIndex].text;
+                        document.getElementById('book_software_name').value = name;
+                    });
 
-                        // Handle form submission with Vanilla JS
-                        document.getElementById('bookDemoForm').addEventListener('submit', function (e) {
-                            e.preventDefault();
+                    // Handle form submission with Vanilla JS
+                    document.getElementById('bookDemoForm').addEventListener('submit', function (e) {
+                        e.preventDefault();
 
-                            var form = this;
-                            var btn = document.getElementById('btnBookDemo');
-                            var spinner = document.getElementById('bookDemoSpinner');
-                            var alertBox = document.getElementById('bookDemoAlert');
+                        var form = this;
+                        var btn = document.getElementById('btnBookDemo');
+                        var spinner = document.getElementById('bookDemoSpinner');
+                        var alertBox = document.getElementById('bookDemoAlert');
 
-                            btn.disabled = true;
-                            spinner.classList.remove('d-none');
-                            alertBox.style.display = 'none';
-                            alertBox.className = 'mt-3 text-center';
-                            var formData = new FormData(form);
-                            fetch("<?= base_url('Home/submitDemoRequest') ?>", {
-                                method: "POST",
-                                body: formData,
-                                headers: {
-                                    "X-Requested-With": "XMLHttpRequest"
+                        btn.disabled = true;
+                        spinner.classList.remove('d-none');
+                        alertBox.style.display = 'none';
+                        alertBox.className = 'mt-3 text-center';
+                        var formData = new FormData(form);
+                        fetch("<?= base_url('Home/submitDemoRequest') ?>", {
+                            method: "POST",
+                            body: formData,
+                            headers: {
+                                "X-Requested-With": "XMLHttpRequest"
+                            }
+                        })
+                            .then(response => response.json())
+                            .then(data => {
+                                btn.disabled = false;
+                                spinner.classList.add('d-none');
+
+                                if (data.status === 'success') {
+                                    alertBox.classList.add('text-success');
+                                    alertBox.textContent = data.message;
+                                    alertBox.style.display = 'block';
+                                    form.reset();
+
+                                    setTimeout(function () {
+                                        $('#bookDemoModal').modal('hide');
+                                        alertBox.style.display = 'none';
+                                    }, 3000);
+                                } else {
+                                    alertBox.classList.add('text-danger');
+                                    alertBox.textContent = data.message;
+                                    alertBox.style.display = 'block';
                                 }
                             })
-                                .then(response => response.json())
-                                .then(data => {
-                                    btn.disabled = false;
-                                    spinner.classList.add('d-none');
-
-                                    if (data.status === 'success') {
-                                        alertBox.classList.add('text-success');
-                                        alertBox.textContent = data.message;
-                                        alertBox.style.display = 'block';
-                                        form.reset();
-
-                                        setTimeout(function () {
-                                            $('#bookDemoModal').modal('hide');
-                                            alertBox.style.display = 'none';
-                                        }, 3000);
-                                    } else {
-                                        alertBox.classList.add('text-danger');
-                                        alertBox.textContent = data.message;
-                                        alertBox.style.display = 'block';
-                                    }
-                                })
-                                .catch(error => {
-                                    btn.disabled = false;
-                                    spinner.classList.add('d-none');
-                                    alertBox.classList.add('text-danger');
-                                    alertBox.textContent = "Something went wrong. Please try again.";
-                                    alertBox.style.display = 'block';
-                                });
-                        });
-                    </script>
-                </div>
+                            .catch(error => {
+                                btn.disabled = false;
+                                spinner.classList.add('d-none');
+                                alertBox.classList.add('text-danger');
+                                alertBox.textContent = "Something went wrong. Please try again.";
+                                alertBox.style.display = 'block';
+                            });
+                    });
+                </script>
             </div>
+        </div>
     <?php endif; ?>
     <!--===========  Software Products Section End =============-->
 
@@ -2557,41 +2592,30 @@
             <div class="owl-carousel expert-team-carousel owl-theme" id="expert_team">
                 <?php if (!empty($expertdata)):
                     foreach ($expertdata as $expert): ?>
-                                <div class="item p-1" style="width: 100%; min-width: 0; box-sizing: border-box;">
-                                    <div
-                                        style="background: #ffffff; border-radius: 6px; border: 1px solid #e2e8f0; padding: 14px 12px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.03); transition: all 0.3s ease; height: 100%; width: 100%; min-width: 0; display: flex; flex-direction: column; align-items: center; box-sizing: border-box;">
-                                        <div class="expert-img-box">
-                                            <img src="<?= base_url('public/uploads/expert/' . $expert->image) ?>"
-                                                alt="<?= htmlspecialchars($expert->name, ENT_QUOTES) ?>" width="130" height="130"
-                                                style="width: 100%; height: 100%; object-fit: cover; object-position: top center;"
-                                                loading="lazy">
-                                        </div>
-                                        <div class="expert-name" style="font-weight: 800; font-size: 15px; color: #086AD8; margin-bottom: 3px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; width: 100%; min-width: 0; box-sizing: border-box;" title="<?= htmlspecialchars($expert->name, ENT_QUOTES) ?>"><?= htmlspecialchars($expert->name) ?></div>
-                                        <div style="font-size: 12px; color: #64748b; margin-bottom: 12px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; width: 100%; min-width: 0; box-sizing: border-box;"
-                                            title="<?= htmlspecialchars($expert->role, ENT_QUOTES) ?>">
-                                            <?= htmlspecialchars($expert->role) ?>
-                                        </div>
-                                        <div class="d-flex align-items-center justify-content-center"
-                                            style="gap: 6px; margin-top: auto; width: 100%;">
-                                            <a href="https://api.whatsapp.com/send?phone=91<?= $this->data['mobile_no'] ?? '9198483820' ?>&text=Hello%20<?= urlencode($expert->name) ?>" target="_blank" rel="noopener"
-                                                title="WhatsApp" aria-label="WhatsApp"
-                                                style="width: 30px; height: 30px; border-radius: 50%; background: #e0f2fe; color: #0284c7; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; text-decoration: none;"><i
-                                                    class="fab fa-whatsapp"></i></a>
-                                            <a href="https://www.facebook.com/DigiCodersTech/" target="_blank" rel="noopener"
-                                                title="Facebook" aria-label="Facebook"
-                                                style="width: 30px; height: 30px; border-radius: 50%; background: #e0f2fe; color: #0284c7; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; text-decoration: none;"><i
-                                                    class="fab fa-facebook-f"></i></a>
-                                            <a href="https://www.instagram.com/digicoderstech" target="_blank" rel="noopener"
-                                                title="Instagram" aria-label="Instagram"
-                                                style="width: 30px; height: 30px; border-radius: 50%; background: #e0f2fe; color: #0284c7; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; text-decoration: none;"><i
-                                                    class="fab fa-instagram"></i></a>
-                                        </div>
-                                    </div>
+                        <div class="item p-1" style="width: 100%; min-width: 0; box-sizing: border-box;">
+                            <div
+                                style="background: #ffffff; border-radius: 6px; border: 1px solid #e2e8f0; padding: 14px 12px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.03); transition: all 0.3s ease; height: 100%; width: 100%; min-width: 0; display: flex; flex-direction: column; align-items: center; box-sizing: border-box;">
+                                <div class="expert-img-box">
+                                    <img src="<?= base_url('public/uploads/expert/' . $expert->image) ?>"
+                                        alt="<?= htmlspecialchars($expert->name, ENT_QUOTES) ?>" width="130" height="130"
+                                        style="width: 100%; height: 100%; object-fit: cover; object-position: top center;"
+                                        loading="lazy">
                                 </div>
-                        <?php endforeach; else: ?>
-                        <div class="item">
-                            <p class="text-center text-muted">No experts found.</p>
+                                <div class="expert-name"
+                                    style="font-weight: 800; font-size: 15px; color: #086AD8; margin-bottom: 3px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; width: 100%; min-width: 0; box-sizing: border-box;"
+                                    title="<?= htmlspecialchars($expert->name, ENT_QUOTES) ?>">
+                                    <?= htmlspecialchars($expert->name) ?>
+                                </div>
+                                <div style="font-size: 12px; color: #64748b; margin-bottom: 0; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; width: 100%; min-width: 0; box-sizing: border-box;"
+                                    title="<?= htmlspecialchars($expert->role, ENT_QUOTES) ?>">
+                                    <?= htmlspecialchars($expert->role) ?>
+                                </div>
+                            </div>
                         </div>
+                    <?php endforeach; else: ?>
+                    <div class="item">
+                        <p class="text-center text-muted">No experts found.</p>
+                    </div>
                 <?php endif; ?>
             </div>
         </div>
@@ -2623,58 +2647,62 @@
                 foreach ($recent_projects_12 as $projects) {
                     $is_link_active = (!isset($projects->link_status) || $projects->link_status == 'true' || $projects->link_status == '1');
                     ?>
-                        <div class="item py-2">
-                            <div class="project-card">
-                                <div class="project-image">
-                                    <img src="<?= base_url('public/uploads/projects/') . $projects->image ?>"
-                                        alt="<?= htmlspecialchars($projects->title) ?>" width="350" height="220" loading="lazy">
+                    <div class="item py-2">
+                        <div class="project-card">
+                            <div class="project-image">
+                                <img src="<?= base_url('public/uploads/projects/') . $projects->image ?>"
+                                    alt="<?= htmlspecialchars($projects->title) ?>" width="350" height="220" loading="lazy">
+                            </div>
+
+                            <div class="project-content">
+                                <div class="project-title-wrap mb-2">
+                                    <h3 class="project-title" title="<?= htmlspecialchars($projects->title) ?>">
+                                        <?= htmlspecialchars($projects->title) ?>
+                                    </h3>
                                 </div>
 
-                                <div class="project-content">
-                                    <div class="project-title-wrap mb-2">
-                                        <h3 class="project-title" title="<?= htmlspecialchars($projects->title) ?>"><?= htmlspecialchars($projects->title) ?></h3>
+                                <div class="d-flex align-items-center justify-content-between mt-3 pt-2"
+                                    style="border-top: 1px solid #f1f5f9; gap: 8px;">
+                                    <!-- Type Badges on Left -->
+                                    <div class="project-badges-wrap">
+                                        <?php
+                                        $raw_type = !empty($projects->type) ? $projects->type : 'Website';
+                                        $badges = array_map('trim', explode(',', $raw_type));
+                                        foreach ($badges as $badge_text):
+                                            if (empty($badge_text))
+                                                continue;
+                                            ?>
+                                            <span class="project-type-badge"><?= htmlspecialchars($badge_text) ?></span>
+                                        <?php endforeach; ?>
                                     </div>
 
-                                    <div class="d-flex align-items-center justify-content-between mt-3 pt-2"
-                                        style="border-top: 1px solid #f1f5f9; gap: 8px;">
-                                        <!-- Type Badges on Left -->
-                                        <div class="project-badges-wrap">
-                                            <?php
-                                            $raw_type = !empty($projects->type) ? $projects->type : 'Website';
-                                            $badges = array_map('trim', explode(',', $raw_type));
-                                            foreach ($badges as $badge_text):
-                                                if (empty($badge_text))
-                                                    continue;
-                                                ?>
-                                                    <span class="project-type-badge"><?= htmlspecialchars($badge_text) ?></span>
-                                            <?php endforeach; ?>
-                                        </div>
+                                    <!-- Action Buttons (Inquiry + Visit Arrow) on Right -->
+                                    <div class="project-actions-wrap d-flex align-items-center">
+                                        <button type="button" class="btn-project-inquiry"
+                                            onclick="openProjectEnquiryModal('<?= $projects->id ?>', '<?= htmlspecialchars($projects->title, ENT_QUOTES) ?>')"
+                                            title="Enquire About This Project">
+                                            Enquiry
+                                        </button>
 
-                                        <!-- Action Buttons (Inquiry + Visit Arrow) on Right -->
-                                        <div class="project-actions-wrap d-flex align-items-center">
-                                            <button type="button" class="btn-project-inquiry"
-                                                onclick="openProjectEnquiryModal('<?= $projects->id ?>', '<?= htmlspecialchars($projects->title, ENT_QUOTES) ?>')"
-                                                title="Enquire About This Project">
-                                                Enquiry
-                                            </button>
-
-                                            <?php if ($is_link_active && !empty($projects->url)): ?>
-                                                    <a href="<?= $projects->url ?>" target="_blank" class="btn-project-visit-arrow ml-2"
-                                                        title="Visit Live Site">
-                                                        <i class="fa fa-arrow-right"></i>
-                                                    </a>
-                                            <?php endif; ?>
-                                        </div>
+                                        <?php if ($is_link_active && !empty($projects->url)): ?>
+                                            <a href="<?= $projects->url ?>" target="_blank" class="btn-project-visit-arrow ml-2"
+                                                title="Visit Live Site">
+                                                <i class="fa fa-arrow-right"></i>
+                                            </a>
+                                        <?php endif; ?>
                                     </div>
                                 </div>
                             </div>
                         </div>
+                    </div>
                 <?php } ?>
             </div>
 
             <!-- View All Projects Bottom CTA Button -->
             <div class="text-center mt-4">
-                <a href="<?= base_url() ?>Home/OurProjects" class="view-all-projects-link d-inline-flex align-items-center justify-content-center px-4 py-2" style="background: #e0f2fe; color: #0284c7; border-radius: 6px; font-weight: 700; text-decoration: none;">
+                <a href="<?= base_url() ?>Home/OurProjects"
+                    class="view-all-projects-link d-inline-flex align-items-center justify-content-center px-4 py-2"
+                    style="background: #e0f2fe; color: #0284c7; border-radius: 6px; font-weight: 700; text-decoration: none;">
                     View All Projects <i class="fa fa-arrow-right ml-2"></i>
                 </a>
             </div>
@@ -2696,7 +2724,7 @@
             </div>
 
             <div class="row align-items-stretch">
-                <!-- Left Side: 10+ Years Experience Showcase Box -->
+                <!-- Left Side: Company Experience Showcase Box -->
                 <div class="col-lg-6 col-xl-6 mb-4 mb-lg-0">
                     <div class="experience-showcase-card h-100">
                         <div class="exp-top-badge mb-3">
@@ -2707,24 +2735,27 @@
 
                         <div class="d-flex align-items-center mb-3">
                             <div class="exp-number-wrap">
-                                <span class="exp-big-num">10+</span>
+                                <span class="exp-big-num"
+                                    style="font-size: 56px !important; line-height: 1.05 !important;">8+ Year</span>
                             </div>
                             <div class="exp-text-wrap pl-3">
-                                <p class="exp-main-title mb-1 font-weight-bold" style="font-size: 18px; color: #0b132b;">Years of Experience</p>
+                                <p class="exp-main-title mb-1 font-weight-bold"
+                                    style="font-size: 18px; color: #0b132b;">Company Experience</p>
                                 <p class="exp-sub-title mb-0">Delivering Cutting-Edge Tech Solutions</p>
                             </div>
                         </div>
 
                         <p class="exp-body-text mb-4">
                             DigiCoders Technologies is a trusted leader in custom software development, mobile app
-                            innovation, and web engineering. Over the past decade, we have empowered hundreds of
-                            businesses to scale faster with robust digital products.
+                            innovation, and web engineering. Now in our 8+ year of excellence with a team in its 11+
+                            year
+                            of industry experience, we empower businesses to scale faster with robust digital products.
                         </p>
 
                         <div class="exp-features-row">
                             <div class="exp-feature-chip">
                                 <i class="fa fa-check-circle text-primary-blue mr-1"></i>
-                                <span>10+ Yrs Experienced Team</span>
+                                <span>11+ Year Team Experience</span>
                             </div>
                             <div class="exp-feature-chip">
                                 <i class="fa fa-check-circle text-primary-blue mr-1"></i>
@@ -2762,8 +2793,8 @@
                             <div class="col-12 col-sm-5 col-md-5 text-center text-sm-right mt-3 mt-sm-0">
                                 <div class="cta-banner-image-wrap">
                                     <img src="<?= base_url('public') ?>/assets/images/rocket-laptop.png"
-                                        alt="DigiCoders Rocket Laptop Illustration" class="img-fluid cta-banner-img" width="400" height="400"
-                                        loading="lazy">
+                                        alt="DigiCoders Rocket Laptop Illustration" class="img-fluid cta-banner-img"
+                                        width="400" height="400" loading="lazy">
                                 </div>
                             </div>
                         </div>
@@ -2781,8 +2812,8 @@
                 <div class="col-lg-4 col-md-6 mb-4">
                     <div class="about-info-card h-100">
                         <div class="about-card-image">
-                            <img src="<?= base_url('public') ?>/assets/images/WhoWeAre.jpg" alt="Who We Are" width="370" height="250"
-                                loading="lazy">
+                            <img src="<?= base_url('public') ?>/assets/images/WhoWeAre.jpg" alt="Who We Are" width="370"
+                                height="250" loading="lazy">
                         </div>
                         <div class="about-card-body">
                             <div class="mb-2">
@@ -2808,8 +2839,8 @@
                 <div class="col-lg-4 col-md-6 mb-4">
                     <div class="about-info-card h-100">
                         <div class="about-card-image">
-                            <img src="<?= base_url('public') ?>/assets/images/WhatWeDo.jpg" alt="What We Do" width="370" height="250"
-                                loading="lazy">
+                            <img src="<?= base_url('public') ?>/assets/images/WhatWeDo.jpg" alt="What We Do" width="370"
+                                height="250" loading="lazy">
                         </div>
                         <div class="about-card-body">
                             <div class="mb-2">
@@ -2834,8 +2865,8 @@
                 <div class="col-lg-4 col-md-6 mb-4">
                     <div class="about-info-card h-100">
                         <div class="about-card-image">
-                            <img src="<?= base_url('public') ?>/assets/images/HowWeDoIT.jpg" alt="How We Do It" width="370" height="250"
-                                loading="lazy">
+                            <img src="<?= base_url('public') ?>/assets/images/HowWeDoIT.jpg" alt="How We Do It"
+                                width="370" height="250" loading="lazy">
                         </div>
                         <div class="about-card-body">
                             <div class="mb-2">
@@ -2889,17 +2920,22 @@
                 <div class="service-box-card active">
                     <div class="service-icon-box">
                         <svg width="52" height="52" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="6" y="10" width="52" height="34" rx="4" stroke="#0e69b5" stroke-width="2.5" fill="#f8fafc"/>
-                            <path d="M22 44L16 54H48L42 44" stroke="#0e69b5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M14 54H50" stroke="#0e69b5" stroke-width="2.5" stroke-linecap="round"/>
-                            <path d="M20 24L14 27L20 30" stroke="#f5a623" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M44 24L50 27L44 30" stroke="#f5a623" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M34 22L30 32" stroke="#0e69b5" stroke-width="2.5" stroke-linecap="round"/>
+                            <rect x="6" y="10" width="52" height="34" rx="4" stroke="#0e69b5" stroke-width="2.5"
+                                fill="#f8fafc" />
+                            <path d="M22 44L16 54H48L42 44" stroke="#0e69b5" stroke-width="2.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path d="M14 54H50" stroke="#0e69b5" stroke-width="2.5" stroke-linecap="round" />
+                            <path d="M20 24L14 27L20 30" stroke="#f5a623" stroke-width="2.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path d="M44 24L50 27L44 30" stroke="#f5a623" stroke-width="2.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path d="M34 22L30 32" stroke="#0e69b5" stroke-width="2.5" stroke-linecap="round" />
                         </svg>
                     </div>
                     <h3 class="service-box-title">Software Development</h3>
                     <p class="service-box-text">
-                        We provide custome software development for your business, Billing, Inventory and Every custom software
+                        We provide custome software development for your business, Billing, Inventory and Every custom
+                        software
                     </p>
                     <div class="service-box-footer">
                         <a href="<?= base_url() ?>Home/SoftwareDevelopment" class="service-discover-link">
@@ -2912,19 +2948,21 @@
                 <div class="service-box-card">
                     <div class="service-icon-box">
                         <svg width="52" height="52" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="6" y="10" width="52" height="40" rx="4" stroke="#0e69b5" stroke-width="2.5" fill="#f8fafc"/>
-                            <path d="M6 20H58" stroke="#0e69b5" stroke-width="2.5"/>
-                            <circle cx="14" cy="15" r="2" fill="#f5a623"/>
-                            <circle cx="20" cy="15" r="2" fill="#f5a623"/>
-                            <circle cx="26" cy="15" r="2" fill="#f5a623"/>
-                            <rect x="14" y="26" width="16" height="18" rx="2" stroke="#0e69b5" stroke-width="2"/>
-                            <rect x="34" y="26" width="16" height="8" rx="2" stroke="#f5a623" stroke-width="2"/>
-                            <rect x="34" y="38" width="16" height="6" rx="2" stroke="#0e69b5" stroke-width="2"/>
+                            <rect x="6" y="10" width="52" height="40" rx="4" stroke="#0e69b5" stroke-width="2.5"
+                                fill="#f8fafc" />
+                            <path d="M6 20H58" stroke="#0e69b5" stroke-width="2.5" />
+                            <circle cx="14" cy="15" r="2" fill="#f5a623" />
+                            <circle cx="20" cy="15" r="2" fill="#f5a623" />
+                            <circle cx="26" cy="15" r="2" fill="#f5a623" />
+                            <rect x="14" y="26" width="16" height="18" rx="2" stroke="#0e69b5" stroke-width="2" />
+                            <rect x="34" y="26" width="16" height="8" rx="2" stroke="#f5a623" stroke-width="2" />
+                            <rect x="34" y="38" width="16" height="6" rx="2" stroke="#0e69b5" stroke-width="2" />
                         </svg>
                     </div>
                     <h3 class="service-box-title">Website Development</h3>
                     <p class="service-box-text">
-                        We provide website design &amp; development to make your business online to drive more customers and sales
+                        We provide website design &amp; development to make your business online to drive more customers
+                        and sales
                     </p>
                     <div class="service-box-footer">
                         <a href="<?= base_url() ?>Home/WebsiteDevelopment" class="service-discover-link">
@@ -2937,18 +2975,23 @@
                 <div class="service-box-card">
                     <div class="service-icon-box">
                         <svg width="52" height="52" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="18" y="8" width="28" height="48" rx="5" stroke="#0e69b5" stroke-width="2.5" fill="#f8fafc"/>
-                            <line x1="28" y1="13" x2="36" y2="13" stroke="#0e69b5" stroke-width="2" stroke-linecap="round"/>
-                            <circle cx="32" cy="50" r="2.5" fill="#0e69b5"/>
-                            <rect x="23" y="19" width="18" height="14" rx="3" stroke="#f5a623" stroke-width="2" fill="#fff9ec"/>
-                            <path d="M28 26L32 23L36 26" stroke="#f5a623" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <rect x="23" y="36" width="8" height="8" rx="2" stroke="#0e69b5" stroke-width="2"/>
-                            <rect x="33" y="36" width="8" height="8" rx="2" stroke="#f5a623" stroke-width="2"/>
+                            <rect x="18" y="8" width="28" height="48" rx="5" stroke="#0e69b5" stroke-width="2.5"
+                                fill="#f8fafc" />
+                            <line x1="28" y1="13" x2="36" y2="13" stroke="#0e69b5" stroke-width="2"
+                                stroke-linecap="round" />
+                            <circle cx="32" cy="50" r="2.5" fill="#0e69b5" />
+                            <rect x="23" y="19" width="18" height="14" rx="3" stroke="#f5a623" stroke-width="2"
+                                fill="#fff9ec" />
+                            <path d="M28 26L32 23L36 26" stroke="#f5a623" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <rect x="23" y="36" width="8" height="8" rx="2" stroke="#0e69b5" stroke-width="2" />
+                            <rect x="33" y="36" width="8" height="8" rx="2" stroke="#f5a623" stroke-width="2" />
                         </svg>
                     </div>
                     <h3 class="service-box-title">Mobile App Development</h3>
                     <p class="service-box-text">
-                        We provide Android &amp; iOS Application development, we can turn your idea into reality, Start your Startup with us
+                        We provide Android &amp; iOS Application development, we can turn your idea into reality, Start
+                        your Startup with us
                     </p>
                     <div class="service-box-footer">
                         <a href="<?= base_url() ?>Home/MobileApplicationDevelopment" class="service-discover-link">
@@ -2961,18 +3004,24 @@
                 <div class="service-box-card">
                     <div class="service-icon-box">
                         <svg width="52" height="52" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M8 50H56" stroke="#0e69b5" stroke-width="2.5" stroke-linecap="round"/>
-                            <rect x="14" y="34" width="8" height="16" rx="2" stroke="#0e69b5" stroke-width="2.5" fill="#f8fafc"/>
-                            <rect x="28" y="24" width="8" height="26" rx="2" stroke="#0e69b5" stroke-width="2.5" fill="#f8fafc"/>
-                            <rect x="42" y="14" width="8" height="36" rx="2" stroke="#0e69b5" stroke-width="2.5" fill="#f8fafc"/>
-                            <path d="M12 28L26 18L38 24L52 10" stroke="#f5a623" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M44 10H52V18" stroke="#f5a623" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            <circle cx="52" cy="10" r="3" fill="#f5a623"/>
+                            <path d="M8 50H56" stroke="#0e69b5" stroke-width="2.5" stroke-linecap="round" />
+                            <rect x="14" y="34" width="8" height="16" rx="2" stroke="#0e69b5" stroke-width="2.5"
+                                fill="#f8fafc" />
+                            <rect x="28" y="24" width="8" height="26" rx="2" stroke="#0e69b5" stroke-width="2.5"
+                                fill="#f8fafc" />
+                            <rect x="42" y="14" width="8" height="36" rx="2" stroke="#0e69b5" stroke-width="2.5"
+                                fill="#f8fafc" />
+                            <path d="M12 28L26 18L38 24L52 10" stroke="#f5a623" stroke-width="2.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M44 10H52V18" stroke="#f5a623" stroke-width="2.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <circle cx="52" cy="10" r="3" fill="#f5a623" />
                         </svg>
                     </div>
                     <h3 class="service-box-title">Digital Marketing</h3>
                     <p class="service-box-text">
-                        We provide best digital marketing services to drive more trafic on your mobile app or website to boost your sales
+                        We provide best digital marketing services to drive more trafic on your mobile app or website to
+                        boost your sales
                     </p>
                     <div class="service-box-footer">
                         <a href="<?= base_url() ?>Home/DigitalMarketing" class="service-discover-link">
@@ -2985,17 +3034,20 @@
                 <div class="service-box-card">
                     <div class="service-icon-box">
                         <svg width="52" height="52" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M32 10C18.745 10 8 20.745 8 34C8 42.5 12.5 48 20 48C23.5 48 25 45.5 25 43.5C25 41.5 24 40.5 24 39C24 37 25.5 36 27.5 36H34C46 36 56 30 56 18C56 13.5 44 10 32 10Z" stroke="#0e69b5" stroke-width="2.5" stroke-linejoin="round" fill="#f8fafc"/>
-                            <circle cx="20" cy="22" r="3.5" fill="#f5a623"/>
-                            <circle cx="32" cy="18" r="3.5" fill="#0e69b5"/>
-                            <circle cx="44" cy="22" r="3.5" fill="#f5a623"/>
-                            <circle cx="18" cy="32" r="3.5" fill="#0e69b5"/>
-                            <circle cx="18" cy="42" r="3" stroke="#f5a623" stroke-width="2"/>
+                            <path
+                                d="M32 10C18.745 10 8 20.745 8 34C8 42.5 12.5 48 20 48C23.5 48 25 45.5 25 43.5C25 41.5 24 40.5 24 39C24 37 25.5 36 27.5 36H34C46 36 56 30 56 18C56 13.5 44 10 32 10Z"
+                                stroke="#0e69b5" stroke-width="2.5" stroke-linejoin="round" fill="#f8fafc" />
+                            <circle cx="20" cy="22" r="3.5" fill="#f5a623" />
+                            <circle cx="32" cy="18" r="3.5" fill="#0e69b5" />
+                            <circle cx="44" cy="22" r="3.5" fill="#f5a623" />
+                            <circle cx="18" cy="32" r="3.5" fill="#0e69b5" />
+                            <circle cx="18" cy="42" r="3" stroke="#f5a623" stroke-width="2" />
                         </svg>
                     </div>
                     <h3 class="service-box-title">Graphics Design</h3>
                     <p class="service-box-text">
-                        We provide graphics design to stay touch with your customers using promotional banners, offers &amp; many more
+                        We provide graphics design to stay touch with your customers using promotional banners, offers
+                        &amp; many more
                     </p>
                     <div class="service-box-footer">
                         <a href="<?= base_url() ?>Home/GraphicsDesigning" class="service-discover-link">
@@ -3008,20 +3060,27 @@
                 <div class="service-box-card">
                     <div class="service-icon-box">
                         <svg width="52" height="52" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="10" y="10" width="44" height="18" rx="3" stroke="#0e69b5" stroke-width="2.5" fill="#f8fafc"/>
-                            <rect x="10" y="34" width="44" height="18" rx="3" stroke="#0e69b5" stroke-width="2.5" fill="#f8fafc"/>
-                            <circle cx="18" cy="19" r="2.5" fill="#f5a623"/>
-                            <circle cx="26" cy="19" r="2.5" fill="#0e69b5"/>
-                            <circle cx="18" cy="43" r="2.5" fill="#f5a623"/>
-                            <circle cx="26" cy="43" r="2.5" fill="#0e69b5"/>
-                            <line x1="36" y1="19" x2="48" y2="19" stroke="#0e69b5" stroke-width="2" stroke-linecap="round"/>
-                            <line x1="36" y1="43" x2="48" y2="43" stroke="#0e69b5" stroke-width="2" stroke-linecap="round"/>
-                            <path d="M46 28C48 26 52 26 53 29C55 29 56 31 55 33C56 35 54 37 52 37H44C42 37 41 35 42 33C41 31 43 28 46 28Z" stroke="#f5a623" stroke-width="2" fill="#fff9ec"/>
+                            <rect x="10" y="10" width="44" height="18" rx="3" stroke="#0e69b5" stroke-width="2.5"
+                                fill="#f8fafc" />
+                            <rect x="10" y="34" width="44" height="18" rx="3" stroke="#0e69b5" stroke-width="2.5"
+                                fill="#f8fafc" />
+                            <circle cx="18" cy="19" r="2.5" fill="#f5a623" />
+                            <circle cx="26" cy="19" r="2.5" fill="#0e69b5" />
+                            <circle cx="18" cy="43" r="2.5" fill="#f5a623" />
+                            <circle cx="26" cy="43" r="2.5" fill="#0e69b5" />
+                            <line x1="36" y1="19" x2="48" y2="19" stroke="#0e69b5" stroke-width="2"
+                                stroke-linecap="round" />
+                            <line x1="36" y1="43" x2="48" y2="43" stroke="#0e69b5" stroke-width="2"
+                                stroke-linecap="round" />
+                            <path
+                                d="M46 28C48 26 52 26 53 29C55 29 56 31 55 33C56 35 54 37 52 37H44C42 37 41 35 42 33C41 31 43 28 46 28Z"
+                                stroke="#f5a623" stroke-width="2" fill="#fff9ec" />
                         </svg>
                     </div>
                     <h3 class="service-box-title">Domain &amp; Hosting</h3>
                     <p class="service-box-text">
-                        We provide domain, hosting and a reliable server to never let your business down, start your startup with us
+                        We provide domain, hosting and a reliable server to never let your business down, start your
+                        startup with us
                     </p>
                     <div class="service-box-footer">
                         <a href="<?= base_url() ?>Home/DomainAndHosting" class="service-discover-link">
@@ -3034,14 +3093,16 @@
                 <div class="service-box-card">
                     <div class="service-icon-box">
                         <svg width="52" height="52" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M10 52V26L22 34V26L34 34V16H54V52H10Z" stroke="#0e69b5" stroke-width="2.5" stroke-linejoin="round" fill="#f8fafc"/>
-                            <line x1="10" y1="52" x2="54" y2="52" stroke="#0e69b5" stroke-width="2.5"/>
-                            <rect x="40" y="24" width="6" height="6" rx="1" fill="#0e69b5"/>
-                            <rect x="40" y="34" width="6" height="6" rx="1" fill="#0e69b5"/>
-                            <rect x="28" y="40" width="6" height="6" rx="1" fill="#0e69b5"/>
-                            <rect x="16" y="40" width="6" height="6" rx="1" fill="#0e69b5"/>
-                            <circle cx="44" cy="14" r="6" stroke="#f5a623" stroke-width="2" fill="#fff9ec"/>
-                            <path d="M44 6V10M44 18V22M36 14H40M48 14H52" stroke="#f5a623" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M10 52V26L22 34V26L34 34V16H54V52H10Z" stroke="#0e69b5" stroke-width="2.5"
+                                stroke-linejoin="round" fill="#f8fafc" />
+                            <line x1="10" y1="52" x2="54" y2="52" stroke="#0e69b5" stroke-width="2.5" />
+                            <rect x="40" y="24" width="6" height="6" rx="1" fill="#0e69b5" />
+                            <rect x="40" y="34" width="6" height="6" rx="1" fill="#0e69b5" />
+                            <rect x="28" y="40" width="6" height="6" rx="1" fill="#0e69b5" />
+                            <rect x="16" y="40" width="6" height="6" rx="1" fill="#0e69b5" />
+                            <circle cx="44" cy="14" r="6" stroke="#f5a623" stroke-width="2" fill="#fff9ec" />
+                            <path d="M44 6V10M44 18V22M36 14H40M48 14H52" stroke="#f5a623" stroke-width="2"
+                                stroke-linecap="round" />
                         </svg>
                     </div>
                     <h3 class="service-box-title">ERP &amp; CRM Development</h3>
@@ -3059,17 +3120,22 @@
                 <div class="service-box-card">
                     <div class="service-icon-box">
                         <svg width="52" height="52" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M8 22H36V46H8V22Z" stroke="#0e69b5" stroke-width="2.5" stroke-linejoin="round" fill="#f8fafc"/>
-                            <path d="M36 30H46L54 38V46H36V30Z" stroke="#0e69b5" stroke-width="2.5" stroke-linejoin="round" fill="#f8fafc"/>
-                            <circle cx="20" cy="46" r="5" stroke="#0e69b5" stroke-width="2.5" fill="#ffffff"/>
-                            <circle cx="44" cy="46" r="5" stroke="#0e69b5" stroke-width="2.5" fill="#ffffff"/>
-                            <path d="M22 26C22 26 26 25 28 28C28 32 26 35 22 37C18 35 16 32 16 28C18 25 22 26 22 26Z" stroke="#f5a623" stroke-width="2" fill="#fff9ec"/>
-                            <path d="M19 31L21 33L25 29" stroke="#f5a623" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M8 22H36V46H8V22Z" stroke="#0e69b5" stroke-width="2.5" stroke-linejoin="round"
+                                fill="#f8fafc" />
+                            <path d="M36 30H46L54 38V46H36V30Z" stroke="#0e69b5" stroke-width="2.5"
+                                stroke-linejoin="round" fill="#f8fafc" />
+                            <circle cx="20" cy="46" r="5" stroke="#0e69b5" stroke-width="2.5" fill="#ffffff" />
+                            <circle cx="44" cy="46" r="5" stroke="#0e69b5" stroke-width="2.5" fill="#ffffff" />
+                            <path d="M22 26C22 26 26 25 28 28C28 32 26 35 22 37C18 35 16 32 16 28C18 25 22 26 22 26Z"
+                                stroke="#f5a623" stroke-width="2" fill="#fff9ec" />
+                            <path d="M19 31L21 33L25 29" stroke="#f5a623" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
                         </svg>
                     </div>
                     <h3 class="service-box-title">Maintenance Services</h3>
                     <p class="service-box-text">
-                        We provide reliable annual maintenance services for your website, software, erp, crm or mobile application
+                        We provide reliable annual maintenance services for your website, software, erp, crm or mobile
+                        application
                     </p>
                     <div class="service-box-footer">
                         <a href="<?= base_url() ?>Home/MaintenanceServices" class="service-discover-link">
@@ -3082,19 +3148,22 @@
                 <div class="service-box-card">
                     <div class="service-icon-box">
                         <svg width="52" height="52" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="8" y="10" width="48" height="36" rx="4" stroke="#0e69b5" stroke-width="2.5" fill="#f8fafc"/>
-                            <path d="M8 20H56" stroke="#0e69b5" stroke-width="2"/>
-                            <path d="M38 48L48 38L54 44L44 54L34 54L38 48Z" stroke="#f5a623" stroke-width="2.5" fill="#fff9ec" stroke-linejoin="round"/>
-                            <path d="M44 42L48 46" stroke="#f5a623" stroke-width="2"/>
-                            <rect x="14" y="26" width="12" height="14" rx="2" stroke="#0e69b5" stroke-width="2"/>
-                            <circle cx="14" cy="15" r="1.5" fill="#f5a623"/>
-                            <circle cx="19" cy="15" r="1.5" fill="#f5a623"/>
-                            <circle cx="24" cy="15" r="1.5" fill="#f5a623"/>
+                            <rect x="8" y="10" width="48" height="36" rx="4" stroke="#0e69b5" stroke-width="2.5"
+                                fill="#f8fafc" />
+                            <path d="M8 20H56" stroke="#0e69b5" stroke-width="2" />
+                            <path d="M38 48L48 38L54 44L44 54L34 54L38 48Z" stroke="#f5a623" stroke-width="2.5"
+                                fill="#fff9ec" stroke-linejoin="round" />
+                            <path d="M44 42L48 46" stroke="#f5a623" stroke-width="2" />
+                            <rect x="14" y="26" width="12" height="14" rx="2" stroke="#0e69b5" stroke-width="2" />
+                            <circle cx="14" cy="15" r="1.5" fill="#f5a623" />
+                            <circle cx="19" cy="15" r="1.5" fill="#f5a623" />
+                            <circle cx="24" cy="15" r="1.5" fill="#f5a623" />
                         </svg>
                     </div>
                     <h3 class="service-box-title">UI/UX Designing</h3>
                     <p class="service-box-text">
-                        We provide modern UI/UX design services, wireframing &amp; prototyping for seamless mobile and web user experience
+                        We provide modern UI/UX design services, wireframing &amp; prototyping for seamless mobile and
+                        web user experience
                     </p>
                     <div class="service-box-footer">
                         <a href="<?= base_url() ?>Home/GraphicsDesigning" class="service-discover-link">
@@ -3107,16 +3176,21 @@
                 <div class="service-box-card">
                     <div class="service-icon-box">
                         <svg width="52" height="52" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M10 24L14 10H50L54 24" stroke="#0e69b5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M10 24V52H54V24" stroke="#0e69b5" stroke-width="2.5" stroke-linejoin="round" fill="#f8fafc"/>
-                            <path d="M10 24C12 24 13 22 15 22C17 22 18 24 20 24C22 24 23 22 25 22C27 22 28 24 30 24C32 24 33 22 35 22C37 22 38 24 40 24C42 24 43 22 45 22C47 22 48 24 50 24C52 24 53 22 54 24" stroke="#f5a623" stroke-width="2.5"/>
-                            <rect x="24" y="34" width="16" height="18" rx="2" stroke="#0e69b5" stroke-width="2"/>
-                            <circle cx="36" cy="43" r="1.5" fill="#f5a623"/>
+                            <path d="M10 24L14 10H50L54 24" stroke="#0e69b5" stroke-width="2.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path d="M10 24V52H54V24" stroke="#0e69b5" stroke-width="2.5" stroke-linejoin="round"
+                                fill="#f8fafc" />
+                            <path
+                                d="M10 24C12 24 13 22 15 22C17 22 18 24 20 24C22 24 23 22 25 22C27 22 28 24 30 24C32 24 33 22 35 22C37 22 38 24 40 24C42 24 43 22 45 22C47 22 48 24 50 24C52 24 53 22 54 24"
+                                stroke="#f5a623" stroke-width="2.5" />
+                            <rect x="24" y="34" width="16" height="18" rx="2" stroke="#0e69b5" stroke-width="2" />
+                            <circle cx="36" cy="43" r="1.5" fill="#f5a623" />
                         </svg>
                     </div>
                     <h3 class="service-box-title">Explore More Services</h3>
                     <p class="service-box-text">
-                        We provide many more IT servies like training programs, internships, mlm software and many more, discover to know more.
+                        We provide many more IT servies like training programs, internships, mlm software and many more,
+                        discover to know more.
                     </p>
                     <div class="service-box-footer">
                         <a href="<?= base_url() ?>Home/ITServices" class="service-discover-link">
@@ -3134,54 +3208,62 @@
         <div class="container">
             <div class="counter-banner-box">
                 <div class="row align-items-center">
-                    <!-- Stat 1: Happy Clients -->
+                    <!-- Stat 1: Clients -->
                     <div class="col-6 col-sm-6 col-lg-3 mb-4 mb-lg-0">
                         <div class="counter-item-wrap justify-content-lg-center">
                             <div class="counter-icon-circle">
                                 <i class="fa fa-smile"></i>
                             </div>
                             <div class="counter-info-text">
-                                <div class="counter-num"><span class="counter">850</span>+</div>
-                                <div class="counter-title" style="font-size: 14px; font-weight: 600; color: #475569;">Happy clients</div>
+                                <div class="counter-num" style="color: #ffffff;"><span class="counter">1200</span>+
+                                </div>
+                                <div class="counter-title" style="font-size: 14px; font-weight: 600; color: #ffffff;">
+                                    Happy Clients</div>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Stat 2: Finished Projects -->
+                    <!-- Stat 2: Projects -->
                     <div class="col-6 col-sm-6 col-lg-3 mb-4 mb-lg-0">
                         <div class="counter-item-wrap justify-content-lg-center">
                             <div class="counter-icon-circle">
                                 <i class="fa fa-briefcase"></i>
                             </div>
                             <div class="counter-info-text">
-                                <div class="counter-num"><span class="counter">1000</span>+</div>
-                                <div class="counter-title" style="font-size: 14px; font-weight: 600; color: #475569;">Finished projects</div>
+                                <div class="counter-num" style="color: #ffffff;"><span class="counter">1300</span>+
+                                </div>
+                                <div class="counter-title" style="font-size: 14px; font-weight: 600; color: #ffffff;">
+                                    Finished Projects</div>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Stat 3: Skilled Experts -->
+                    <!-- Stat 3: Company Experience -->
                     <div class="col-6 col-sm-6 col-lg-3 mb-3 mb-sm-0">
+                        <div class="counter-item-wrap justify-content-lg-center">
+                            <div class="counter-icon-circle">
+                                <i class="fa fa-award"></i>
+                            </div>
+                            <div class="counter-info-text">
+                                <div class="counter-num" style="color: #ffffff;"><span class="counter">8</span>+ Year
+                                </div>
+                                <div class="counter-title" style="font-size: 14px; font-weight: 600; color: #ffffff;">
+                                    Company Experience</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Stat 4: Team Experience -->
+                    <div class="col-6 col-sm-6 col-lg-3">
                         <div class="counter-item-wrap justify-content-lg-center">
                             <div class="counter-icon-circle">
                                 <i class="fa fa-users"></i>
                             </div>
                             <div class="counter-info-text">
-                                <div class="counter-num"><span class="counter">50</span>+</div>
-                                <div class="counter-title" style="font-size: 14px; font-weight: 600; color: #475569;">Skilled Experts</div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Stat 4: Products -->
-                    <div class="col-6 col-sm-6 col-lg-3">
-                        <div class="counter-item-wrap justify-content-lg-center">
-                            <div class="counter-icon-circle">
-                                <i class="fa fa-box-open"></i>
-                            </div>
-                            <div class="counter-info-text">
-                                <div class="counter-num"><span class="counter">100</span>+</div>
-                                <div class="counter-title" style="font-size: 14px; font-weight: 600; color: #475569;">Products</div>
+                                <div class="counter-num" style="color: #ffffff;"><span class="counter">11</span>+ Year
+                                </div>
+                                <div class="counter-title" style="font-size: 14px; font-weight: 600; color: #ffffff;">
+                                    Team Experience</div>
                             </div>
                         </div>
                     </div>
@@ -3200,7 +3282,8 @@
                 </div>
                 <h2 class="why-choose-heading mb-0">
                     <span><img class="img-fluid mr-2" src="<?= base_url('public') ?>/assets/images/offer2.gif"
-                            alt="Special Maintenance Offer" width="38" height="38" style="height:38px; width:38px; vertical-align: middle; object-fit: contain;"></span>
+                            alt="Special Maintenance Offer" width="38" height="38"
+                            style="height:38px; width:38px; vertical-align: middle; object-fit: contain;"></span>
                     6 Months free maintenance for <span class="text-primary-blue">all IT services.</span>
                 </h2>
                 <div class="pricing-top-right-action mt-3 mt-lg-0">
@@ -3217,7 +3300,8 @@
                         <div>
                             <h3 class="pricing-subtitle text-center">Website Starter</h3>
                             <div class="pricing-icon-avatar">
-                                <img src="<?= base_url('public/assets/images/logo_circle.png') ?>" alt="DigiCoders Logo" width="60" height="60" loading="lazy">
+                                <img src="<?= base_url('public/assets/images/logo_circle.png') ?>" alt="DigiCoders Logo"
+                                    width="60" height="60" loading="lazy">
                             </div>
                             <div class="pricing-price-amount">
                                 <span class="currency">₹</span>
@@ -3250,7 +3334,8 @@
                         <div>
                             <h3 class="pricing-subtitle text-center">Mobile App Starter</h3>
                             <div class="pricing-icon-avatar">
-                                <img src="<?= base_url('public/assets/images/logo_circle.png') ?>" alt="DigiCoders Logo" width="60" height="60" loading="lazy">
+                                <img src="<?= base_url('public/assets/images/logo_circle.png') ?>" alt="DigiCoders Logo"
+                                    width="60" height="60" loading="lazy">
                             </div>
                             <div class="pricing-price-amount">
                                 <span class="currency">₹</span>
@@ -3281,7 +3366,8 @@
                         <div>
                             <h3 class="pricing-subtitle text-center">Software Starter</h3>
                             <div class="pricing-icon-avatar">
-                                <img src="<?= base_url('public/assets/images/logo_circle.png') ?>" alt="DigiCoders Logo" width="60" height="60" loading="lazy">
+                                <img src="<?= base_url('public/assets/images/logo_circle.png') ?>" alt="DigiCoders Logo"
+                                    width="60" height="60" loading="lazy">
                             </div>
                             <div class="pricing-price-amount">
                                 <span class="currency">₹</span>
@@ -3344,34 +3430,37 @@
                         $blog_slug = !empty($data->url) ? $data->url : $data->id;
                         $detail_url = base_url('blogs/' . $blog_slug);
                         ?>
-                                <div class="item py-2 h-100">
-                                    <div class="blog-card-item h-100">
-                                        <div class="blog-card-thumb">
-                                            <a href="<?= $detail_url ?>">
-                                                <img src="<?= $img_url ?>"
-                                                    alt="<?= htmlspecialchars($data->title ?? 'DigiCoders Blog', ENT_QUOTES, 'UTF-8'); ?>" loading="lazy">
-                                            </a>
-                                            <span class="blog-cat-badge"><?= $category; ?></span>
-                                        </div>
-                                        <div class="blog-card-content">
-                                            <div class="blog-card-meta mb-2">
-                                                <i class="far fa-calendar-alt mr-1"></i> <?= !empty($data->date) ? date('M d, Y', strtotime($data->date)) : date('M d, Y') ?>
-                                            </div>
-                                            <h3 class="blog-card-title mb-2">
-                                                <a href="<?= $detail_url ?>"><?= htmlspecialchars($data->title ?? '', ENT_QUOTES, 'UTF-8'); ?></a>
-                                            </h3>
-                                            <p class="blog-card-text mb-3">
-                                                <?= htmlspecialchars(mb_strimwidth(strip_tags($data->content ?? $data->full_discription ?? ''), 0, 120, '...'), ENT_QUOTES, 'UTF-8'); ?>
-                                            </p>
-                                            <div class="blog-card-footer">
-                                                <a href="<?= $detail_url ?>" class="service-discover-link font-weight-bold">
-                                                    <span>Read More</span> <i class="fa fa-arrow-right ml-1"></i>
-                                                </a>
-                                            </div>
-                                        </div>
+                        <div class="item py-2 h-100">
+                            <div class="blog-card-item h-100">
+                                <div class="blog-card-thumb">
+                                    <a href="<?= $detail_url ?>">
+                                        <img src="<?= $img_url ?>"
+                                            alt="<?= htmlspecialchars($data->title ?? 'DigiCoders Blog', ENT_QUOTES, 'UTF-8'); ?>"
+                                            loading="lazy">
+                                    </a>
+                                    <span class="blog-cat-badge"><?= $category; ?></span>
+                                </div>
+                                <div class="blog-card-content">
+                                    <div class="blog-card-meta mb-2">
+                                        <i class="far fa-calendar-alt mr-1"></i>
+                                        <?= !empty($data->date) ? date('M d, Y', strtotime($data->date)) : date('M d, Y') ?>
+                                    </div>
+                                    <h3 class="blog-card-title mb-2">
+                                        <a
+                                            href="<?= $detail_url ?>"><?= htmlspecialchars($data->title ?? '', ENT_QUOTES, 'UTF-8'); ?></a>
+                                    </h3>
+                                    <p class="blog-card-text mb-3">
+                                        <?= htmlspecialchars(mb_strimwidth(strip_tags($data->content ?? $data->full_discription ?? ''), 0, 120, '...'), ENT_QUOTES, 'UTF-8'); ?>
+                                    </p>
+                                    <div class="blog-card-footer">
+                                        <a href="<?= $detail_url ?>" class="service-discover-link font-weight-bold">
+                                            <span>Read More</span> <i class="fa fa-arrow-right ml-1"></i>
+                                        </a>
                                     </div>
                                 </div>
-                                <?php
+                            </div>
+                        </div>
+                        <?php
                     }
                 }
                 ?>
@@ -3656,7 +3745,8 @@
                 <!-- Right Contact Form Box -->
                 <div class="col-lg-6">
                     <div class="contact-form-card-box">
-                        <h3 class="font-weight-bold mb-3" style="color: #0f172a; font-size: 20px;">Send Us A Message</h3>
+                        <h3 class="font-weight-bold mb-3" style="color: #0f172a; font-size: 20px;">Send Us A Message
+                        </h3>
                         <form id="contact" action="<?= base_url() ?>Home/SubmitForm/contactForm" method="post">
                             <?php
                             $csrf = array(
@@ -3730,7 +3820,8 @@
                     <!-- Left: Illustration Image -->
                     <div class="col-lg-6 col-md-6 text-center mb-4 mb-md-0">
                         <div class="advice-img-wrap">
-                            <img src="<?= base_url('public') ?>/assets/images/Business Meeting Lottie Animation.svg" alt="DigiCoders Team Advice" class="img-fluid advice-img" loading="lazy">
+                            <img src="<?= base_url('public') ?>/assets/images/Business Meeting Lottie Animation.svg"
+                                alt="DigiCoders Team Advice" class="img-fluid advice-img" loading="lazy">
                         </div>
                     </div>
 
@@ -3740,7 +3831,8 @@
                             <!-- Rating Box -->
                             <div class="advice-rating-header mb-3">
                                 <div class="d-flex align-items-center flex-wrap gap-2 mb-1">
-                                    <div class="advice-rating-score mb-0 font-weight-bold" style="font-size: 26px; color: #0f172a;">4.9/5.0</div>
+                                    <div class="advice-rating-score mb-0 font-weight-bold"
+                                        style="font-size: 26px; color: #0f172a;">4.9/5.0</div>
                                     <div class="advice-star-rating ml-2">
                                         <i class="fas fa-star"></i>
                                         <i class="fas fa-star"></i>
@@ -3761,10 +3853,13 @@
                                     </div>
                                     <div class="advice-contact-info">
                                         <span class="advice-contact-label">CALL FOR ADVICE NOW!</span>
-                                        <div class="advice-contact-val d-flex flex-wrap align-items-center" style="gap: 10px;">
-                                            <a href="tel:+919198483820" style="color: inherit; text-decoration: none;">+91 9198483820</a>
+                                        <div class="advice-contact-val d-flex flex-wrap align-items-center"
+                                            style="gap: 10px;">
+                                            <a href="tel:+919198483820"
+                                                style="color: inherit; text-decoration: none;">+91 9198483820</a>
                                             <span style="color: #cbd5e1; font-weight: 400; margin: 0 6px;">|</span>
-                                            <a href="tel:+916394296293" style="color: inherit; text-decoration: none;">+91 6394296293</a>
+                                            <a href="tel:+916394296293"
+                                                style="color: inherit; text-decoration: none;">+91 6394296293</a>
                                         </div>
                                     </div>
                                 </div>
@@ -3776,10 +3871,13 @@
                                     </div>
                                     <div class="advice-contact-info">
                                         <span class="advice-contact-label">SAY HELLO</span>
-                                        <div class="advice-contact-val d-flex flex-wrap align-items-center" style="font-size: 14px; gap: 10px;">
-                                            <a href="mailto:info@digicoders.in" style="color: inherit; text-decoration: none;">info@digicoders.in</a>
+                                        <div class="advice-contact-val d-flex flex-wrap align-items-center"
+                                            style="font-size: 14px; gap: 10px;">
+                                            <a href="mailto:info@digicoders.in"
+                                                style="color: inherit; text-decoration: none;">info@digicoders.in</a>
                                             <span style="color: #cbd5e1; font-weight: 400; margin: 0 6px;">|</span>
-                                            <a href="mailto:digicoderstech@gmail.com" style="color: inherit; text-decoration: none;">digicoderstech@gmail.com</a>
+                                            <a href="mailto:digicoderstech@gmail.com"
+                                                style="color: inherit; text-decoration: none;">digicoderstech@gmail.com</a>
                                         </div>
                                     </div>
                                 </div>
@@ -4141,7 +4239,7 @@
                                         serverMsg = errJson.msg;
                                     }
                                 }
-                            } catch(e) {}
+                            } catch (e) { }
                             alertBox.removeClass('alert-success alert-warning').addClass('alert alert-danger').html('<i class="fa fa-exclamation-circle mr-1"></i> ' + serverMsg).show();
                         }
                     });
@@ -4154,15 +4252,15 @@
 
 </html>
 <script>
-$(document).ready(function() {
-    function fixCarouselAccessibility() {
-        $('.owl-prev').attr('aria-label', 'Previous Slide');
-        $('.owl-next').attr('aria-label', 'Next Slide');
-        $('.owl-dot').each(function(i) {
-            $(this).attr('aria-label', 'Go to slide ' + (i + 1));
-        });
-    }
-    fixCarouselAccessibility();
-    setTimeout(fixCarouselAccessibility, 1200);
-});
+    $(document).ready(function () {
+        function fixCarouselAccessibility() {
+            $('.owl-prev').attr('aria-label', 'Previous Slide');
+            $('.owl-next').attr('aria-label', 'Next Slide');
+            $('.owl-dot').each(function (i) {
+                $(this).attr('aria-label', 'Go to slide ' + (i + 1));
+            });
+        }
+        fixCarouselAccessibility();
+        setTimeout(fixCarouselAccessibility, 1200);
+    });
 </script>

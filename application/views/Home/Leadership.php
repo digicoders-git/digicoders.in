@@ -3,7 +3,8 @@
 
 <head>
     <title>Leadership & Co-Founders | DigiCoders Technologies</title>
-    <meta name="description" content="Meet the visionary co-founders behind DigiCoders Technologies — Er. Gopal Singh and Er. Himanshu Kashyap. Driving digital innovation, enterprise project development, and tech education in Lucknow, India.">
+    <meta name="description"
+        content="Meet the visionary co-founders behind DigiCoders Technologies — Er. Gopal Singh and Er. Himanshu Kashyap. Driving digital innovation, enterprise project development, and tech education in Lucknow, India.">
     <?php include('include/headerlinks.php') ?>
     <style>
         /* Premium Scoped Leadership Page Styles */
@@ -568,7 +569,9 @@
                 align-items: stretch;
             }
 
-            .btn-leader-primary, .btn-leader-whatsapp, .btn-leader-outline {
+            .btn-leader-primary,
+            .btn-leader-whatsapp,
+            .btn-leader-outline {
                 justify-content: center;
                 width: 100%;
             }
@@ -612,8 +615,8 @@
         <!-- =========== Founders Showcase Start ============= -->
         <div class="section-space--pt_90 section-space--pb_30">
             <div class="container">
-                
-               
+
+
 
                 <!-- Co-Founder 1: Er. Gopal Singh -->
                 <div class="founder-card wow move-up">
@@ -621,18 +624,17 @@
                         <div class="row align-items-center">
                             <div class="col-lg-5">
                                 <div class="founder-image-box">
-                                    <img src="<?= base_url('public/assets/images/team/gopal-singh-co-founder.png') ?>" 
-                                         alt="Er. Gopal Singh - Co-Founder DigiCoders" 
-                                         title="Er. Gopal Singh - Training & Development Head" 
-                                         class="img-fluid"
-                                         onerror="this.src='<?= base_url('public/assets/images/Er.-Gopal-Singh-digicoders.jpeg') ?>';" />
+                                    <img src="<?= base_url('public/assets/images/team/gopal-singh-co-founder.png') ?>"
+                                        alt="Er. Gopal Singh - Co-Founder DigiCoders"
+                                        title="Er. Gopal Singh - Training & Development Head" class="img-fluid"
+                                        onerror="this.src='<?= base_url('public/assets/images/Er.-Gopal-Singh-digicoders.jpeg') ?>';" />
                                     <span class="founder-tag-pill">Co-Founder & Director</span>
                                 </div>
                             </div>
                             <div class="col-lg-7">
                                 <div class="founder-info pl-lg-4">
                                     <h3 class="founder-name">
-                                        Er. Gopal Singh 
+                                        Er. Gopal Singh
                                         <i class="fas fa-check-circle verified-badge" title="Verified Founder"></i>
                                     </h3>
                                     <div class="founder-role">
@@ -640,17 +642,20 @@
                                     </div>
 
                                     <p class="founder-bio">
-                                        Er. Gopal Singh brings over 10+ years of robust software development and educational leadership to DigiCoders. 
-                                        Having personally architected and delivered more than 500+ high-complexity IT projects, he oversees DigiCoders’ 
-                                        technical training programs, empowering over 21,000+ students and professionals into industry-ready software engineers. 
+                                        Er. Gopal Singh brings 11+ year of robust software development and educational
+                                        leadership to DigiCoders.
+                                        Having personally architected and delivered more than 500+ high-complexity IT
+                                        projects, he oversees DigiCoders’
+                                        technical training programs, empowering over 21,000+ students and professionals
+                                        into industry-ready software engineers.
                                         He is a renowned tech mentor, strategist, and full-stack visionary.
                                     </p>
 
                                     <!-- Quick Stats Grid -->
                                     <div class="founder-stats-grid">
                                         <div class="stat-item">
-                                            <div class="stat-number">10<span>+</span></div>
-                                            <div class="stat-label">Years Exp.</div>
+                                            <div class="stat-number">11<span>th</span></div>
+                                            <div class="stat-label">Year Team Exp.</div>
                                         </div>
                                         <div class="stat-item">
                                             <div class="stat-number">500<span>+</span></div>
@@ -664,7 +669,8 @@
 
                                     <!-- Quote Box -->
                                     <div class="founder-quote">
-                                        <p>"Technology is not just about writing code; it’s about solving real-world challenges and nurturing the next generation of digital innovators."</p>
+                                        <p>"Technology is not just about writing code; it’s about solving real-world
+                                            challenges and nurturing the next generation of digital innovators."</p>
                                     </div>
 
                                     <!-- Skill Tags -->
@@ -680,7 +686,8 @@
                                         <a href="tel:6394296293" class="btn-leader-primary">
                                             <i class="fas fa-phone-alt"></i> Call Er. Gopal (6394296293)
                                         </a>
-                                        <a href="https://wa.me/916394296293?text=Hello%20Er.%20Gopal%20Singh,%20I%20want%20to%20discuss%20a%20project" target="_blank" class="btn-leader-whatsapp">
+                                        <a href="https://wa.me/916394296293?text=Hello%20Er.%20Gopal%20Singh,%20I%20want%20to%20discuss%20a%20project"
+                                            target="_blank" class="btn-leader-whatsapp">
                                             <i class="fab fa-whatsapp"></i> WhatsApp Chat
                                         </a>
                                     </div>
@@ -697,18 +704,17 @@
                         <div class="row align-items-center">
                             <div class="col-lg-5 order-lg-2">
                                 <div class="founder-image-box">
-                                    <img src="<?= base_url('public/assets/images/team/himanshu-kashyap-co-founder.png') ?>" 
-                                         alt="Er. Himanshu Kashyap - Co-Founder DigiCoders" 
-                                         title="Er. Himanshu Kashyap - Sr. Project Manager" 
-                                         class="img-fluid"
-                                         onerror="this.src='<?= base_url('public/assets/images/Er.-Himanshu-Kashyap-digicoders.jpeg') ?>';" />
+                                    <img src="<?= base_url('public/assets/images/team/himanshu-kashyap-co-founder.png') ?>"
+                                        alt="Er. Himanshu Kashyap - Co-Founder DigiCoders"
+                                        title="Er. Himanshu Kashyap - Sr. Project Manager" class="img-fluid"
+                                        onerror="this.src='<?= base_url('public/assets/images/Er.-Himanshu-Kashyap-digicoders.jpeg') ?>';" />
                                     <span class="founder-tag-pill">Co-Founder & Director</span>
                                 </div>
                             </div>
                             <div class="col-lg-7 order-lg-1">
                                 <div class="founder-info pr-lg-4">
                                     <h3 class="founder-name">
-                                        Er. Himanshu Kashyap 
+                                        Er. Himanshu Kashyap
                                         <i class="fas fa-check-circle verified-badge" title="Verified Founder"></i>
                                     </h3>
                                     <div class="founder-role">
@@ -716,16 +722,19 @@
                                     </div>
 
                                     <p class="founder-bio">
-                                        Er. Himanshu Kashyap spearheads DigiCoders' project development wing and commercial operations with over 10+ years 
-                                        of industry experience. With a proven track record of managing and successfully deploying 700+ web, mobile, and enterprise 
-                                        software applications, he ensures seamless execution, agile delivery, and maximum client satisfaction for clients across India and abroad.
+                                        Er. Himanshu Kashyap spearheads DigiCoders' project development wing and
+                                        commercial operations with 11+ year
+                                        of industry experience. With a proven track record of managing and successfully
+                                        deploying 700+ web, mobile, and enterprise
+                                        software applications, he ensures seamless execution, agile delivery, and
+                                        maximum client satisfaction for clients across India and abroad.
                                     </p>
 
                                     <!-- Quick Stats Grid -->
                                     <div class="founder-stats-grid">
                                         <div class="stat-item">
-                                            <div class="stat-number">10<span>+</span></div>
-                                            <div class="stat-label">Years Exp.</div>
+                                            <div class="stat-number">11<span>th</span></div>
+                                            <div class="stat-label">Year Team Exp.</div>
                                         </div>
                                         <div class="stat-item">
                                             <div class="stat-number">700<span>+</span></div>
@@ -739,7 +748,8 @@
 
                                     <!-- Quote Box -->
                                     <div class="founder-quote">
-                                        <p>"Our commitment is simple — execute robust digital products that scale businesses while upholding speed, precision, and absolute integrity."</p>
+                                        <p>"Our commitment is simple — execute robust digital products that scale
+                                            businesses while upholding speed, precision, and absolute integrity."</p>
                                     </div>
 
                                     <!-- Skill Tags -->
@@ -755,7 +765,8 @@
                                         <a href="tel:9198483820" class="btn-leader-primary">
                                             <i class="fas fa-phone-alt"></i> Call Er. Himanshu (9198483820)
                                         </a>
-                                        <a href="https://wa.me/919198483820?text=Hello%20Er.%20Himanshu%20Kashyap,%20I%20want%20to%20discuss%20a%20project" target="_blank" class="btn-leader-whatsapp">
+                                        <a href="https://wa.me/919198483820?text=Hello%20Er.%20Himanshu%20Kashyap,%20I%20want%20to%20discuss%20a%20project"
+                                            target="_blank" class="btn-leader-whatsapp">
                                             <i class="fab fa-whatsapp"></i> WhatsApp Chat
                                         </a>
                                     </div>
@@ -771,25 +782,25 @@
                     <div class="row">
                         <div class="col-md-3 col-6">
                             <div class="main-stat-box">
-                                <div class="main-stat-val">2019</div>
-                                <div class="main-stat-lbl">Established Year</div>
+                                <div class="main-stat-val">8+ Year</div>
+                                <div class="main-stat-lbl">Company Experience</div>
                             </div>
                         </div>
                         <div class="col-md-3 col-6">
                             <div class="main-stat-box">
-                                <div class="main-stat-val">1,000+</div>
+                                <div class="main-stat-val">1300+</div>
                                 <div class="main-stat-lbl">Commercial Projects</div>
                             </div>
                         </div>
                         <div class="col-md-3 col-6">
                             <div class="main-stat-box">
-                                <div class="main-stat-val">21,000+</div>
-                                <div class="main-stat-lbl">Mentees Impacted</div>
+                                <div class="main-stat-val">11+ Year</div>
+                                <div class="main-stat-lbl">Team Experience</div>
                             </div>
                         </div>
                         <div class="col-md-3 col-6">
                             <div class="main-stat-box">
-                                <div class="main-stat-val">850+</div>
+                                <div class="main-stat-val">1200+</div>
                                 <div class="main-stat-lbl">Happy Clients</div>
                             </div>
                         </div>
@@ -816,7 +827,8 @@
                             </div>
                             <h4 class="pillar-title">Technical Mastery</h4>
                             <p class="pillar-desc">
-                                Rooted in deep 10+ years full-stack engineering expertise, our leadership ensures cutting-edge architecture in every project.
+                                Rooted in deep 11+ year full-stack engineering expertise, our leadership ensures
+                                cutting-edge architecture in every project.
                             </p>
                         </div>
                     </div>
@@ -828,7 +840,8 @@
                             </div>
                             <h4 class="pillar-title">Empowering Youth</h4>
                             <p class="pillar-desc">
-                                Mentoring over 21,000+ aspiring software engineers through live commercial project building and practical skills.
+                                Mentoring over 21,000+ aspiring software engineers through live commercial project
+                                building and practical skills.
                             </p>
                         </div>
                     </div>
@@ -840,7 +853,8 @@
                             </div>
                             <h4 class="pillar-title">Agile Execution</h4>
                             <p class="pillar-desc">
-                                Fast-paced, transparent project management ensuring on-time delivery without compromising security or code quality.
+                                Fast-paced, transparent project management ensuring on-time delivery without
+                                compromising security or code quality.
                             </p>
                         </div>
                     </div>
@@ -852,7 +866,8 @@
                             </div>
                             <h4 class="pillar-title">Client Satisfaction</h4>
                             <p class="pillar-desc">
-                                Building long-term strategic relationships with 850+ clients through dedicated support and business-first solutions.
+                                Building long-term strategic relationships with 1200+ clients through dedicated support
+                                and business-first solutions.
                             </p>
                         </div>
                     </div>
@@ -870,4 +885,3 @@
 </body>
 
 </html>
-

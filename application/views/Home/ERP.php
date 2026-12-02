@@ -3,29 +3,33 @@
 
 <head>
     <title>ERP Software | Enterprise Resource Planning Solution in Lucknow</title>
-    <meta name="description" content="Complete ERP software solution for businesses. Integrate all departments - finance, inventory, sales, purchase, manufacturing in one system in Lucknow, India.">
+    <meta name="description"
+        content="Complete ERP software solution for businesses. Integrate all departments - finance, inventory, sales, purchase, manufacturing in one system in Lucknow, India.">
     <?php include('include/headerlinks.php') ?>
     <style>
         .feature-icon-box {
             background: #fff;
             padding: 25px;
             border-radius: 10px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
             height: 100%;
             transition: all 0.3s ease;
             border: 1px solid #f0f0f0;
             text-align: center;
         }
+
         .feature-icon-box:hover {
             transform: translateY(-5px);
-            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
             border-color: #4a6ee0;
         }
+
         .feature-icon-box i {
             font-size: 40px;
             color: #4a6ee0;
             margin-bottom: 20px;
         }
+
         .module-badge {
             background: #4a6ee0;
             color: white;
@@ -36,6 +40,7 @@
             display: inline-block;
             margin: 5px;
         }
+
         .pricing-card {
             border: 1px solid #e0e0e0;
             border-radius: 10px;
@@ -44,15 +49,18 @@
             transition: all 0.3s ease;
             background: white;
         }
+
         .pricing-card:hover {
             border-color: #4a6ee0;
             box-shadow: 0 10px 30px rgba(74, 110, 224, 0.1);
         }
+
         .pricing-card.featured {
             border: 2px solid #4a6ee0;
             position: relative;
             overflow: hidden;
         }
+
         .featured-badge {
             position: absolute;
             top: 15px;
@@ -64,16 +72,19 @@
             font-size: 12px;
             font-weight: 600;
         }
+
         .contact-info-box {
             background: #f9f9f9;
             border-radius: 10px;
             padding: 30px;
             margin-bottom: 20px;
         }
+
         .contact-info-box h5 {
             color: #4a6ee0;
             margin-bottom: 15px;
         }
+
         .benefit-card {
             display: flex;
             align-items: flex-start;
@@ -83,11 +94,13 @@
             margin-bottom: 20px;
             transition: all 0.3s ease;
         }
+
         .benefit-card:hover {
             background: white;
             box-shadow: 0 5px 15px rgba(74, 110, 224, 0.1);
             transform: translateX(5px);
         }
+
         .benefit-icon {
             background: #4a6ee0;
             color: white;
@@ -100,25 +113,29 @@
             margin-right: 20px;
             flex-shrink: 0;
         }
+
         .stats-counter {
             text-align: center;
             padding: 30px;
             background: white;
             border-radius: 10px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
         }
+
         .counter-number {
             font-size: 40px;
             font-weight: 700;
             color: #4a6ee0;
             margin-bottom: 10px;
         }
+
         .counter-label {
             color: #666;
             font-size: 14px;
             text-transform: uppercase;
             letter-spacing: 1px;
         }
+
         .process-step {
             display: flex;
             align-items: center;
@@ -128,6 +145,7 @@
             margin-bottom: 20px;
             position: relative;
         }
+
         .process-step:not(:last-child):after {
             content: '';
             position: absolute;
@@ -138,6 +156,7 @@
             height: 25px;
             background: #4a6ee0;
         }
+
         .step-number {
             background: #4a6ee0;
             color: white;
@@ -151,20 +170,23 @@
             margin-right: 20px;
             flex-shrink: 0;
         }
+
         .industry-card {
             background: white;
             padding: 20px;
             border-radius: 10px;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
             text-align: center;
             transition: all 0.3s ease;
             border: 1px solid #e0e0e0;
         }
+
         .industry-card:hover {
             transform: translateY(-3px);
             box-shadow: 0 10px 20px rgba(74, 110, 224, 0.1);
             border-color: #4a6ee0;
         }
+
         .industry-icon {
             font-size: 30px;
             color: #4a6ee0;
@@ -174,7 +196,7 @@
 </head>
 
 <body>
-<?php include('include/header.php') ?>
+    <?php include('include/header.php') ?>
 
     <!-- breadcrumb-area start -->
     <div class="breadcrumb-area">
@@ -205,7 +227,13 @@
                         <div class="service-project-slide-info">
                             <h4 class="heading font-weight--reguler">Complete Enterprise Resource Planning Solution</h4>
                             <div class="text text-justify">
-                                Our ERP Software is an integrated business management solution that streamlines all core business processes across departments in a single system. From finance and inventory to manufacturing and CRM, our platform provides real-time visibility, eliminates data silos, and improves operational efficiency. Designed for businesses of all sizes, our ERP solution helps reduce costs, increase productivity, and drive growth through data-driven decision making. With customizable modules and scalable architecture, it adapts to your unique business needs.
+                                Our ERP Software is an integrated business management solution that streamlines all core
+                                business processes across departments in a single system. From finance and inventory to
+                                manufacturing and CRM, our platform provides real-time visibility, eliminates data
+                                silos, and improves operational efficiency. Designed for businesses of all sizes, our
+                                ERP solution helps reduce costs, increase productivity, and drive growth through
+                                data-driven decision making. With customizable modules and scalable architecture, it
+                                adapts to your unique business needs.
                             </div>
                             <div class="row mt-4">
                                 <div class="col-md-6">
@@ -218,7 +246,8 @@
                                 </div>
                                 <div class="col-md-6">
                                     <ul class="list-unstyled">
-                                        <li><i class="fa fa-check text-success mr-2"></i> Manufacturing & Production</li>
+                                        <li><i class="fa fa-check text-success mr-2"></i> Manufacturing & Production
+                                        </li>
                                         <li><i class="fa fa-check text-success mr-2"></i> CRM & Sales Automation</li>
                                         <li><i class="fa fa-check text-success mr-2"></i> Human Resource Management</li>
                                         <li><i class="fa fa-check text-success mr-2"></i> Reporting & Analytics</li>
@@ -228,11 +257,14 @@
                         </div>
                     </div>
                     <div class="col-lg-5 col-md-5 order-1 order-lg-2" style="margin-top:40px">
-                        <img src="<?= base_url('public/assets/images/projects/erp-dashboard.jpg') ?>" style="height:280px; width:520px; box-shadow:-10px 10px #f2f2f2;" class="img-fluid leader-img" loading="lazy" title="ERP Software Dashboard" alt="Enterprise Resource Planning System" />
+                        <img src="<?= base_url('public/assets/images/projects/erp-dashboard.jpg') ?>"
+                            style="height:280px; width:520px; box-shadow:-10px 10px #f2f2f2;"
+                            class="img-fluid leader-img" loading="lazy" title="ERP Software Dashboard"
+                            alt="Enterprise Resource Planning System" />
                     </div>
                 </div>
-                <br/><br/><br/>
-                
+                <br /><br /><br />
+
                 <!-- Stats Section -->
                 <div class="row mb-5">
                     <div class="col-12 text-center mb-5">
@@ -263,7 +295,7 @@
                         </div>
                     </div>
                 </div>
-                
+
                 <!-------------- Core Modules ---------------->
                 <div class="site-wrapper-reveal">
                     <div class="feature-large-images-wrapper ">
@@ -405,8 +437,8 @@
                         </div>
                     </div>
                 </div>
-                <br/><br/><br/>
-                
+                <br /><br /><br />
+
                 <!-- Implementation Process -->
                 <div class="row mb-5">
                     <div class="col-12 text-center mb-5">
@@ -451,13 +483,17 @@
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="row">
                     <div class="col-lg-7 col-md-7 order-2 order-lg-2">
                         <div class="service-project-slide-info">
                             <h4 class="heading font-weight--reguler mb-10">Benefits of Our ERP Software</h4>
                             <div class="text text-justify">
-                                Implementing our ERP Software transforms your business operations by providing a single source of truth across all departments. The system eliminates manual processes, reduces errors, improves collaboration, and provides real-time insights for better decision making. With automated workflows and integrated processes, you can respond faster to market changes, improve customer service, and increase profitability.
+                                Implementing our ERP Software transforms your business operations by providing a single
+                                source of truth across all departments. The system eliminates manual processes, reduces
+                                errors, improves collaboration, and provides real-time insights for better decision
+                                making. With automated workflows and integrated processes, you can respond faster to
+                                market changes, improve customer service, and increase profitability.
                             </div>
                             <div class="row mt-4">
                                 <div class="col-md-6">
@@ -508,10 +544,13 @@
                         </div>
                     </div>
                     <div class="col-lg-5 col-md-5 order-1 order-lg-1" style="margin-top:40px">
-                        <img src="<?= base_url('public/assets/images/projects/erp-analytics.jpg') ?>" style="height:280px; width:520px; box-shadow:10px 10px #cacaca;" class="img-fluid leader-img" loading="lazy" title="ERP Analytics Dashboard" alt="ERP Business Intelligence" />
+                        <img src="<?= base_url('public/assets/images/projects/erp-analytics.jpg') ?>"
+                            style="height:280px; width:520px; box-shadow:10px 10px #cacaca;"
+                            class="img-fluid leader-img" loading="lazy" title="ERP Analytics Dashboard"
+                            alt="ERP Business Intelligence" />
                     </div>
                 </div>
-                
+
                 <!-- Industry Solutions -->
                 <div class="row mt-5 pt-5">
                     <div class="col-12 text-center mb-5">
@@ -567,7 +606,7 @@
                         </div>
                     </div>
                 </div>
-                
+
                 <!-------------- Pricing Section ---------------->
                 <!-- <div class="row mt-5 pt-5">
                     <div class="col-12 text-center mb-5">
@@ -637,18 +676,22 @@
         </div>
         <!--=========== ERP Overview End =============-->
     </div>
-    
+
     <!------------------ Contact Info Section --------------------->
     <div class="contact-us-section-wrappaer section-space--ptb_100">
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-12">
                     <div class="conact-us-wrap-one text-center">
-                        <h3 class="heading">ERP Software Development <span class="text-color-primary">Company in Lucknow</span></h3>
+                        <h3 class="heading">ERP Software Development <span class="text-color-primary">Company in
+                                Lucknow</span></h3>
                         <div class="sub-heading mt-3 mb-5">
-                            We provide comprehensive ERP solutions tailored to your business needs. With 10+ years of experience in implementing ERP systems across various industries, we ensure smooth transition and maximum ROI. Contact us for a free business process analysis and customized ERP solution demonstration.
+                            We provide comprehensive ERP solutions tailored to your business needs. Backed by our team's
+                            11+ year of experience in implementing ERP systems across various industries, we ensure
+                            smooth transition and maximum ROI. Contact us for a free business process analysis and
+                            customized ERP solution demonstration.
                         </div>
-                        
+
                         <div class="row justify-content-center">
                             <div class="col-lg-10">
                                 <div class="row">
@@ -676,27 +719,33 @@
                                 </div>
                             </div>
                         </div>
-                        
+
                         <div class="row mt-4">
                             <div class="col-lg-8 offset-lg-2">
                                 <div class="contact-info-box">
                                     <h5 class="text-color-primary">Why Choose Our ERP?</h5>
                                     <div class="row mt-3">
                                         <div class="col-md-6 text-left">
-                                            <p><i class="fa fa-check-circle text-success mr-2"></i> Complete business integration</p>
-                                            <p><i class="fa fa-check-circle text-success mr-2"></i> GST compliant accounting</p>
-                                            <p><i class="fa fa-check-circle text-success mr-2"></i> Real-time inventory tracking</p>
+                                            <p><i class="fa fa-check-circle text-success mr-2"></i> Complete business
+                                                integration</p>
+                                            <p><i class="fa fa-check-circle text-success mr-2"></i> GST compliant
+                                                accounting</p>
+                                            <p><i class="fa fa-check-circle text-success mr-2"></i> Real-time inventory
+                                                tracking</p>
                                         </div>
                                         <div class="col-md-6 text-left">
-                                            <p><i class="fa fa-check-circle text-success mr-2"></i> Customizable workflows</p>
-                                            <p><i class="fa fa-check-circle text-success mr-2"></i> Mobile app access</p>
-                                            <p><i class="fa fa-check-circle text-success mr-2"></i> 24/7 technical support</p>
+                                            <p><i class="fa fa-check-circle text-success mr-2"></i> Customizable
+                                                workflows</p>
+                                            <p><i class="fa fa-check-circle text-success mr-2"></i> Mobile app access
+                                            </p>
+                                            <p><i class="fa fa-check-circle text-success mr-2"></i> 24/7 technical
+                                                support</p>
                                         </div>
                                     </div>
                                 </div>
                             </div>
                         </div>
-                        
+
                         <!-- <div class="mt-5">
                             <h4 class="mb-4">Ready to Streamline Your Business Operations?</h4>
                             <a href="<?= base_url() ?>Home/ContactUs" class="btn btn-primary btn-lg mr-3">Request Free Demo</a>
@@ -710,15 +759,15 @@
 
     <?php include('include/jslinks.php') ?>
     <?php include('include/footer.php') ?>
-    
+
     <script>
         // Lazy loading initialization
-        document.addEventListener("DOMContentLoaded", function() {
+        document.addEventListener("DOMContentLoaded", function () {
             var lazyImages = [].slice.call(document.querySelectorAll("img.lazy"));
-            
+
             if ("IntersectionObserver" in window) {
-                let lazyImageObserver = new IntersectionObserver(function(entries, observer) {
-                    entries.forEach(function(entry) {
+                let lazyImageObserver = new IntersectionObserver(function (entries, observer) {
+                    entries.forEach(function (entry) {
                         if (entry.isIntersecting) {
                             let lazyImage = entry.target;
                             lazyImage.src = lazyImage.dataset.src;
@@ -727,8 +776,8 @@
                         }
                     });
                 });
-                
-                lazyImages.forEach(function(lazyImage) {
+
+                lazyImages.forEach(function (lazyImage) {
                     lazyImageObserver.observe(lazyImage);
                 });
             }

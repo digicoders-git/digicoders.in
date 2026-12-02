@@ -2250,3 +2250,108 @@ textarea.branch-form-control {
     background: #64748b !important;
     border-color: #64748b !important;
 }
+
+/* --------------------------------------------------------------------------
+   Global Modal Stacking Context & Callback Modal Viewport Centering Fix
+   -------------------------------------------------------------------------- */
+.modal-backdrop {
+    z-index: 100040 !important;
+}
+
+.modal {
+    z-index: 100050 !important;
+}
+
+#exampleModal {
+    z-index: 100050 !important;
+    padding-right: 0 !important;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+#exampleModal .modal-dialog {
+    max-width: 540px;
+    width: calc(100% - 1.5rem);
+    margin: 1.25rem auto !important;
+    position: relative;
+    z-index: 100051;
+}
+
+#exampleModal .modal-dialog-centered {
+    display: -ms-flexbox !important;
+    display: flex !important;
+    -ms-flex-align: start !important;
+    align-items: flex-start !important;
+    padding-top: 7vh !important;
+    min-height: calc(100% - 2.5rem) !important;
+}
+
+#exampleModal .modal-content {
+    width: 100%;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.28);
+    max-height: calc(100vh - 2.5rem);
+    overflow-y: auto;
+}
+
+#exampleModal .contact-input::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+@media (max-width: 575.98px) {
+    #exampleModal .modal-dialog {
+        width: calc(100% - 1rem);
+        margin: 0.75rem auto !important;
+    }
+
+    #exampleModal .modal-dialog-centered {
+        min-height: calc(100% - 1.5rem) !important;
+    }
+
+    #exampleModal .modal-content {
+        max-height: calc(100vh - 1.5rem);
+    }
+}
+
+/* Footer Office Clickable Phone Numbers */
+.dg-office-phones {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 12px;
+    margin-top: 10px;
+}
+
+.dg-office-phone-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #0f172a !important;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 999px;
+    padding: 4px 11px;
+    text-decoration: none !important;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.dg-office-phone-link i {
+    color: #10b981;
+    font-size: 11px;
+}
+
+.dg-office-phone-link:hover {
+    background: #10b981;
+    border-color: #10b981;
+    color: #ffffff !important;
+}
+
+.dg-office-phone-link:hover i {
+    color: #ffffff;
+}

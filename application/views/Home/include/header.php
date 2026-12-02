@@ -225,7 +225,7 @@ img.lazy, img[loading="lazy"] {
                         </div>
                         <div class="topbar-divider"></div>
                     </div>
-                    <!-- Slide 3: Yashoda Nagar Location Box -->
+                    <!-- Slide 3: Gorakhpur Location Box -->
                     <div class="swiper-slide">
                         <div class="topbar-info-box">
                             <div class="info-icon-wrap loc-blue">
@@ -236,6 +236,20 @@ img.lazy, img[loading="lazy"] {
                                 <span class="info-val sub">Gida, UP, India</span>
                             </div>
                         </div>
+                        <div class="topbar-divider"></div>
+                    </div>
+
+                    <!-- Slide: Qatar Branch Location Box -->
+                    <div class="swiper-slide">
+                        <a href="<?= base_url() ?>Home/QatarBranch" class="topbar-info-box" style="text-decoration: none;">
+                            <div class="info-icon-wrap loc-green">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <div class="info-text-wrap">
+                                <span class="info-label dark">Qatar</span>
+                                <span class="info-val sub">International Branch</span>
+                            </div>
+                        </a>
                         <div class="topbar-divider"></div>
                     </div>
 
@@ -389,6 +403,8 @@ img.lazy, img[loading="lazy"] {
                             </li>
                             <li><a href="<?= base_url() ?>Home/WebsiteDevelopment"><span>Website Development</span></a>
                             </li>
+                            <li><a href="<?= base_url('pharmacy-website-development-uttar-pradesh') ?>"><span>Pharmacy &amp; Medical Store Website</span></a>
+                            </li>
                             <li><a href="<?= base_url() ?>Home/MobileApplicationDevelopment"><span>Mobile App
                                         Development</span></a></li>
                             <li><a href="<?= base_url() ?>Home/DigitalMarketing"><span>Digital Marketing</span></a></li>
@@ -423,6 +439,7 @@ img.lazy, img[loading="lazy"] {
                             </li>
                             <li><a href="<?= base_url() ?>Home/KanpurBranch"><span>Kanpur Office</span></a></li>
                             <li><a href="<?= base_url() ?>Home/GorakhpurBranch"><span>Gorakhpur Office</span></a></li>
+                            <li><a href="<?= base_url() ?>Home/QatarBranch"><span>Qatar Branch</span></a></li>
                         </ul>
                     </li>
                     <li><a href="<?= base_url() ?>Home/Products"><span>Products</span></a></li>

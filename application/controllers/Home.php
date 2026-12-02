@@ -179,23 +179,23 @@ class Home extends CI_Controller
 		if ($this->uri->segment(3)) {
 			##Call Back Request From
 			if ($this->uri->segment(3) == 'callBackReq' && $this->input->is_ajax_request()) {
-				$this->form_validation->set_rules('Name', 'Name', 'required');
-				$this->form_validation->set_rules('Mobile', 'Mobile', 'required|regex_match[/^[6-9]\d{9}$/]', array(
+				$this->form_validation->set_rules('Name', 'Name', 'required|trim');
+				$this->form_validation->set_rules('Mobile', 'Mobile', 'required|trim|regex_match[/^[6-9]\d{9}$/]', array(
 					'required' => 'Mobile number is required.',
 					'regex_match' => 'Please enter a valid 10-digit Mobile Number starting with 9, 8, 7, or 6.'
 				));
-				$this->form_validation->set_rules('Date1', 'Date', 'required');
-				$this->form_validation->set_rules('Date1', 'Timing', 'required');
 
 				if ($this->form_validation->run() == false) {
 					$error_msg = strip_tags(validation_errors(' ', ' '));
 					echo json_encode(array("status" => "error", "msg" => !empty(trim($error_msg)) ? trim($error_msg) : "Validation Error", "title" => "Something went wrong!", "reload" => "false", "redirect" => 'false'));
 				} else {
+					$req_date = trim($this->input->post('Date1') ?? '');
+					$timing = trim($this->input->post('Timing') ?? '');
 					$data_arr = array(
-						"name" => $this->input->post('Name'),
-						"mobile" => $this->input->post('Mobile'),
-						"req_date" => $this->input->post('Date1'),
-						"timing" => $this->input->post('Timing'),
+						"name" => trim($this->input->post('Name')),
+						"mobile" => trim($this->input->post('Mobile')),
+						"req_date" => !empty($req_date) ? $req_date : date('Y-m-d'),
+						"timing" => !empty($timing) ? $timing : 'Anytime',
 						"status" => 'true',
 						"date" => $this->data['date'],
 						"time" => $this->data['time']
@@ -203,9 +203,11 @@ class Home extends CI_Controller
 
 					if ($this->db->insert('call_request', $data_arr)) {
 						send_form_email('New Call Back Request', $data_arr);
+						while (ob_get_level()) { ob_end_clean(); }
 						echo json_encode(array("status" => "success", "msg" => "Your Request Saved successfully.", "title" => "Saved", "reload" => "true", "redirect" => 'false'));
 					} else {
-						echo json_encode(array("status" => "error", "msg" => "Something Went Wrong .", "title" => "", "reload" => "true", "redirect" => 'false'));
+						while (ob_get_level()) { ob_end_clean(); }
+						echo json_encode(array("status" => "error", "msg" => "Something Went Wrong .", "title" => "", "reload" => "false", "redirect" => 'false'));
 					}
 
 				}
@@ -432,6 +434,143 @@ class Home extends CI_Controller
 				return;
 			}
 
+			## Pharmacy / Medical Store Website Enquiry Form Submit Action (Name & 10-digit Mobile only)
+			if ($this->uri->segment(3) == 'pharmacyEnquiry') {
+				$name = trim($this->input->post('Name') ?? '');
+				$mobile = preg_replace('/\D+/', '', trim($this->input->post('Mobile') ?? ''));
+
+				if (empty($name) || !preg_match('/^[6-9]\d{9}$/', $mobile)) {
+					$response = array(
+						"status" => "error",
+						"msg" => "Please enter your Name and a valid 10-digit Mobile Number starting with 9, 8, 7, or 6.",
+						"title" => "Invalid Input",
+						"reload" => "false",
+						"redirect" => "false"
+					);
+					$this->output->set_content_type('application/json')->set_output(json_encode($response));
+					return;
+				}
+
+				$now_date = date('Y-m-d');
+				$now_time = date('h:i:s A');
+
+				$data_arr = array(
+					"name" => $name,
+					"email" => "N/A",
+					"mobile" => $mobile,
+					"enquiry" => "Pharmacy Website Development",
+					"message" => "Medical Store / Pharmacy Website Inquiry (Name: " . $name . ", Mobile: " . $mobile . ")",
+					"company" => "",
+					"type" => "Pharmacy Enquiry",
+					"request_date" => "",
+					"timing" => "",
+					"status" => 'true',
+					"date" => $now_date,
+					"time" => $now_time
+				);
+
+				$email_data = array(
+					"name" => $name,
+					"mobile" => $mobile,
+					"enquiry" => "Pharmacy Website Development",
+					"message" => "New callback/inquiry from Medical Store Website Landing Page",
+					"type" => "Pharmacy Enquiry",
+					"date" => $now_date,
+					"time" => $now_time
+				);
+
+				if ($this->db->insert('contact', $data_arr)) {
+					send_form_email('New Pharmacy Website Enquiry', $email_data);
+					$response = array(
+						"status" => "success",
+						"msg" => "Thank you! Your inquiry has been received. Our team will call you shortly.",
+						"title" => "Inquiry Submitted!",
+						"reload" => "false",
+						"redirect" => "false"
+					);
+					$this->output->set_content_type('application/json')->set_output(json_encode($response));
+				} else {
+					$response = array(
+						"status" => "error",
+						"msg" => "Unable to save your inquiry right now. Please call or WhatsApp +91 9198483820.",
+						"title" => "Error",
+						"reload" => "false",
+						"redirect" => "false"
+					);
+					$this->output->set_content_type('application/json')->set_output(json_encode($response));
+				}
+				return;
+			}
+
+			## Product Details Page Enquiry Form Submit Action (Name & 10-digit Mobile only)
+			if ($this->uri->segment(3) == 'productEnquiry') {
+				$name = trim($this->input->post('Name') ?? '');
+				$mobile = preg_replace('/\D+/', '', trim($this->input->post('Mobile') ?? ''));
+				$product_name = trim($this->input->post('ProductName') ?? '') ?: 'Software Product';
+
+				if (empty($name) || !preg_match('/^[6-9]\d{9}$/', $mobile)) {
+					$response = array(
+						"status" => "error",
+						"msg" => "Please enter your Name and a valid 10-digit Mobile Number starting with 9, 8, 7, or 6.",
+						"title" => "Validation Error",
+						"reload" => "false",
+						"redirect" => "false"
+					);
+					$this->output->set_content_type('application/json')->set_output(json_encode($response));
+					return;
+				}
+
+				$now_date = date('Y-m-d');
+				$now_time = date('h:i:s A');
+
+				$data_arr = array(
+					"name" => $name,
+					"email" => "N/A",
+					"mobile" => $mobile,
+					"enquiry" => "Product Enquiry: " . $product_name,
+					"message" => "Product Inquiry for " . $product_name . " (Name: " . $name . ", Mobile: " . $mobile . ")",
+					"company" => "",
+					"type" => "Product Enquiry",
+					"request_date" => "",
+					"timing" => "",
+					"status" => 'true',
+					"date" => $now_date,
+					"time" => $now_time
+				);
+
+				$email_data = array(
+					"name" => $name,
+					"mobile" => $mobile,
+					"enquiry" => "Product Enquiry: " . $product_name,
+					"message" => "New product demo/quote inquiry from " . $product_name . " page.",
+					"type" => "Product Enquiry",
+					"date" => $now_date,
+					"time" => $now_time
+				);
+
+				if ($this->db->insert('contact', $data_arr)) {
+					send_form_email('New Product Enquiry - ' . $product_name, $email_data);
+					$response = array(
+						"status" => "success",
+						"msg" => "Thank you! Your inquiry for " . htmlspecialchars($product_name) . " has been submitted. Our team will reach out shortly.",
+						"title" => "Inquiry Submitted!",
+						"reload" => "false",
+						"redirect" => "false"
+					);
+					$this->output->set_content_type('application/json')->set_output(json_encode($response));
+				} else {
+					$response = array(
+						"status" => "error",
+						"msg" => "Something went wrong while saving your inquiry. Please call or WhatsApp us.",
+						"title" => "Error",
+						"reload" => "false",
+						"redirect" => "false"
+					);
+					$this->output->set_content_type('application/json')->set_output(json_encode($response));
+				}
+				return;
+			}
+
 		}
 	}
 	public function index()
@@ -608,6 +747,11 @@ class Home extends CI_Controller
 		$data['userdata'] = $this->db->where('status', 'true')->order_by('id', 'desc')->limit(8)->get('projects')->result();
 		$this->load->view('Home/GorakhpurBranch', $data);
 	}
+	public function QatarBranch()
+	{
+		$data['userdata'] = $this->db->where('status', 'true')->order_by('id', 'desc')->limit(8)->get('projects')->result();
+		$this->load->view('Home/QatarBranch', $data);
+	}
 	public function ITServices()
 	{
 		$this->load->view('Home/ITServices');
@@ -619,6 +763,10 @@ class Home extends CI_Controller
 	public function WebsiteDevelopment()
 	{
 		$this->load->view('Home/WebsiteDevelopment');
+	}
+	public function PharmacyWebsiteDevelopment()
+	{
+		$this->load->view('Home/PharmacyWebsiteDevelopment');
 	}
 	public function MobileApplicationDevelopment()
 	{
@@ -663,6 +811,61 @@ class Home extends CI_Controller
 	{
 		$data['product'] = $this->db->order_by('id', 'asc')->get('productcost')->result();
 		$this->load->view('Home/Products', $data);
+	}
+	public function ProductDetails($slug_or_id = NULL)
+	{
+		if (empty($slug_or_id)) {
+			redirect(base_url('Home/Products'));
+			return;
+		}
+
+		$all_products = $this->db->order_by('id', 'asc')->get('productcost')->result();
+		$product = null;
+
+		// 1. Direct numeric ID match
+		if (is_numeric($slug_or_id)) {
+			foreach ($all_products as $p) {
+				if ((int) $p->id === (int) $slug_or_id) {
+					$product = $p;
+					break;
+				}
+			}
+		}
+
+		// 2. Slug ending with "-{id}" (e.g. school-management-software-2)
+		if (!$product && preg_match('/-(\d+)$/', $slug_or_id, $matches)) {
+			$target_id = (int) $matches[1];
+			foreach ($all_products as $p) {
+				if ((int) $p->id === $target_id) {
+					$product = $p;
+					break;
+				}
+			}
+		}
+
+		// 3. Fallback: match slugified title
+		if (!$product) {
+			$target_slug = strtolower(trim($slug_or_id));
+			foreach ($all_products as $p) {
+				if (url_title(trim($p->title), '-', TRUE) === $target_slug) {
+					$product = $p;
+					break;
+				}
+			}
+		}
+
+		if (!$product) {
+			show_404();
+			return;
+		}
+
+		$related = array_values(array_filter($all_products, function ($p) use ($product) {
+			return (int) $p->id !== (int) $product->id;
+		}));
+
+		$data['item'] = $product;
+		$data['related_products'] = array_slice($related, 0, 6);
+		$this->load->view('Home/ProductDetails', $data);
 	}
 	public function Cricket_fantasy_in_digicoder_in_lucknow()
 	{

@@ -23,7 +23,7 @@ $(document).ready(function() {
             success: function(response) {
                 var jsonres = JSON.parse(response);
                 if (jsonres.status == "success") {
-                    $form.modal('hide');
+                    $('#exampleModal').modal('hide');
                     iziToast.success({
                         title: jsonres.title,
                         message: jsonres.msg,

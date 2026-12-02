@@ -5,11 +5,11 @@
     <title>Our History| Best IT Company in Lucknow - DigiCoders</title>
     <meta name="description"
         content="Digicoders, who major in information technology, discussed starting a company to provide technological and digital services for business growth.">
-    <?php include ('include/headerlinks.php') ?>
+    <?php include('include/headerlinks.php') ?>
 </head>
 
 <body>
-    <?php include ('include/header.php') ?>
+    <?php include('include/header.php') ?>
 
 
 
@@ -66,6 +66,42 @@
                                             <div class="col-md-6 timeline-col left timeline-feature">
                                                 <div class="inner">
                                                     <div class="date-wrap">
+                                                        <h2 class="year">2026</h2>
+                                                    </div>
+                                                    <div class="photo">
+
+                                                        <img data-src="<?= base_url('public') ?>/assets/images/other/team-2025.jpg"
+                                                            src="<?= base_url('public') ?>/assets/images/loader2.jpg"
+                                                            alt="digicoders-history" class="lazy img-fluid">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6 timeline-col right timeline-info">
+                                                <div class="inner">
+                                                    <div class="content-wrap">
+                                                        <div class="content-body">
+                                                            <h6 class="heading">DigiCoders 8+ Year Journey</h6>
+                                                            <div class="text">
+                                                                Entering its 8+ year as a company with a team bringing
+                                                                11+ year of industry experience, DigiCoders has served
+                                                                1200+ clients and delivered 1300+ projects while
+                                                                expanding globally with its Qatar Branch.
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="item animate">
+                                        <div class="dots">
+                                            <div class="middle-dot"></div>
+                                        </div>
+
+                                        <div class="row">
+                                            <div class="col-md-6 timeline-col left timeline-feature">
+                                                <div class="inner">
+                                                    <div class="date-wrap">
                                                         <h2 class="year">2025</h2>
                                                     </div>
                                                     <div class="photo">
@@ -82,13 +118,13 @@
                                                         <div class="content-body">
                                                             <h6 class="heading">DigiCoders 7th Year Journey</h6>
                                                             <div class="text">
-                                                                As DigiCoders enters its 7th year, it continues to push
+                                                                During its 7th year, DigiCoders continued to push
                                                                 boundaries in technology and innovation, delivering
-                                                                top-tier digital solutions to businesses worldwide. Over
-                                                                the past year, the company has expanded its expertise in
+                                                                top-tier digital solutions to businesses worldwide. The
+                                                                company expanded its expertise in
                                                                 AI, blockchain, and cloud computing while strengthening
                                                                 client relationships and achieving industry recognition.
-                                                               
+
                                                             </div>
                                                         </div>
                                                     </div>
@@ -329,8 +365,8 @@
 
 
 
-    <?php include ('include/footer.php') ?>
-    <?php include ('include/jslinks.php') ?>
+    <?php include('include/footer.php') ?>
+    <?php include('include/jslinks.php') ?>
 </body>
 
 </html>

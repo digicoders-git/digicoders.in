@@ -94,6 +94,16 @@
             </div>
 
             <div class="row g-4">
+                <!-- Featured Pharmacy Product -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="product-card-item" style="border-color: #10b981;">
+                        <div class="product-icon-wrap" style="background: rgba(4, 106, 56, 0.1); color: #046a38;"><i class="fa fa-laptop-medical"></i></div>
+                        <h4 class="product-title">Pharmacy &amp; Medical Store Website</h4>
+                        <p class="product-desc">Dedicated medical store &amp; chemist portal across UP with drug licence details, pharmacist profile, medicine catalogue, weekly stock panel &amp; counter QR code.</p>
+                        <a href="<?= base_url('pharmacy-website-development-uttar-pradesh') ?>" class="product-btn" style="color: #046a38;">Explore Details <i class="fa fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
                 <!-- Product 1 -->
                 <div class="col-lg-4 col-md-6 mb-4">
                     <div class="product-card-item">

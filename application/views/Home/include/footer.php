@@ -119,28 +119,40 @@
                     </div>
                     <!-- Lucknow Office -->
                     <div class="dg-office-block">
-                        <h6 style="color: #fff; font-size: 14px; font-weight: 700; text-transform: uppercase;">LUCKNOW Head OFFICE</h6>
+                        <h3 style="color: #0f172a; text-transform: uppercase;">LUCKNOW HEAD OFFICE</h3>
                         <p>2nd Floor, B-36, Sector O, Near Ram Ram Bank Chauraha, Aliganj, Lucknow, Uttar Pradesh,
                             226021</p>
+                        <div class="dg-office-phones">
+                            <a href="tel:+919198483820" class="dg-office-phone-link"><i class="fas fa-phone-alt"></i> 9198483820</a>
+                            <a href="tel:+919140967607" class="dg-office-phone-link"><i class="fas fa-phone-alt"></i> 9140967607</a>
+                        </div>
                     </div>
 
                     <!-- Kanpur Office -->
                     <div class="dg-office-block">
-                        <h6 style="color: #fff; font-size: 14px; font-weight: 700; text-transform: uppercase;">KANPUR OFFICE</h6>
+                        <h3 style="color: #0f172a; text-transform: uppercase;">KANPUR OFFICE</h3>
                         <p>340, S-BLOCK, NEAR ANNAPOORNA HOSPITAL, SHEHNAI CHAURAHA, YASHODA NAGAR, KANPUR, 208011</p>
+                        <div class="dg-office-phones">
+                            <a href="tel:+919198483820" class="dg-office-phone-link"><i class="fas fa-phone-alt"></i> 9198483820</a>
+                            <a href="tel:+916394296293" class="dg-office-phone-link"><i class="fas fa-phone-alt"></i> 6394296293</a>
+                        </div>
                     </div>
 
                     <!-- Gorakhpur Office -->
                     <div class="dg-office-block">
-                        <h6 style="color: #fff; font-size: 14px; font-weight: 700; text-transform: uppercase;">GORAKHPUR OFFICE</h6>
+                        <h3 style="color: #0f172a; text-transform: uppercase;">GORAKHPUR OFFICE</h3>
                         <p>INSIDE MAIN BUILDING, BUDDHA INSTITUTE OF TECHNOLOGY, CL-1, SECTOR-7, GIDA, GORAKHPUR, UP,
                             273209</p>
+                        <div class="dg-office-phones">
+                            <a href="tel:+919198483820" class="dg-office-phone-link"><i class="fas fa-phone-alt"></i> 9198483820</a>
+                            <a href="tel:+919801017529" class="dg-office-phone-link"><i class="fas fa-phone-alt"></i> 9801017529</a>
+                        </div>
                     </div>
                 </div>
             </section>
 
-            <div class="row footer-widget-wrapper pt-4">
-                <div class="col-lg-3 col-md-6 col-sm-6 footer-widget mb-30">
+            <div class="row footer-widget-wrapper pt-4 justify-content-center">
+                <div class="col-lg col-md-4 col-sm-6 footer-widget mb-30">
                     <h6 class="footer-widget__title mb-20">Contact US</h6>
                     <ul class="footer-widget__list">
                         <li><a href="tel:<?= $this->data['telephone_no'] ?>"
@@ -159,12 +171,15 @@
                                     class="fas fa-envelope mr-2 text-success"></i>digicoderstech@gmail.com</a></li>
                     </ul>
                 </div>
-                <div class="col-lg-3 col-md-6 col-sm-6 footer-widget mb-30">
+                <div class="col-lg col-md-4 col-sm-6 footer-widget mb-30">
                     <h6 class="footer-widget__title mb-20">IT Services</h6>
                     <ul class="footer-widget__list">
                         <li><a class="hover-style-link" href="<?= base_url() ?>Home/SoftwareDevelopment">Software
                                 Development</a></li>
                         <li><a class="hover-style-link" href="<?= base_url() ?>Home/WebsiteDevelopment">Website
+                                Development</a></li>
+                        <li><a class="hover-style-link"
+                                href="<?= base_url('pharmacy-website-development-uttar-pradesh') ?>">Pharmacy Website
                                 Development</a></li>
                         <li><a class="hover-style-link" href="<?= base_url() ?>Home/MobileApplicationDevelopment">Mobile
                                 App Development</a></li>
@@ -174,42 +189,52 @@
                                 Designing</a></li>
                         <li><a class="hover-style-link" href="<?= base_url() ?>Home/DomainAndHosting">Domain &amp;
                                 Hosting</a></li>
-                        <li><a class="hover-style-link" href="<?= base_url() ?>Home/PrivacyPolicies">Privacy Policy</a>
-                        </li>
-                        <li><a class="hover-style-link" href="<?= base_url() ?>Home/ShippingPolicy">Shipping &amp;
-                                Delivery Policy</a></li>
+                        <li><a class="hover-style-link" href="<?= base_url() ?>Home/ERPandCRMDevelopment">ERP &amp; CRM
+                                Development</a></li>
+                        <li><a class="hover-style-link" href="<?= base_url() ?>Home/MaintenanceServices">Maintenance
+                                Services</a></li>
                     </ul>
                 </div>
-                <div class="col-lg-3 col-md-6 col-sm-6 footer-widget mb-30">
+                <div class="col-lg col-md-4 col-sm-6 footer-widget mb-30">
                     <h6 class="footer-widget__title mb-20">Quick Links</h6>
                     <ul class="footer-widget__list">
-                        <li><a href="https://rzp.io/l/pa3Rlt0qI" target="_blank" rel="noopener noreferrer" class="hover-style-link">Pay Online</a>
-                        </li>
                         <li><a href="<?= base_url() ?>Home/OurProjects" class="hover-style-link">Our Projects</a></li>
                         <li><a href="<?= base_url() ?>Home/OurGallery" class="hover-style-link">Photo Gallery</a></li>
                         <li><a href="<?= base_url() ?>Home/OurVideo" class="hover-style-link">Video Gallery</a></li>
-                        <li><a href="<?= base_url() ?>Home/TermOfPayment" class="hover-style-link">Terms of Payment</a>
-                        </li>
-                        <li><a href="<?= base_url() ?>Home/TermsAndConditions" class="hover-style-link">Terms &amp;
-                                Condition</a></li>
-                        <li><a href="<?= base_url() ?>Home/RefundAndCancellation" class="hover-style-link">Refund &amp;
-                                Cancellation</a></li>
-                        <li><a href="<?= base_url() ?>Home/ReturnPolicy" class="hover-style-link">Return Policy</a></li>
-                    </ul>
-                </div>
-                <div class="col-lg-3 col-md-6 col-sm-6 footer-widget mb-30">
-                    <h6 class="footer-widget__title mb-20">Support</h6>
-                    <ul class="footer-widget__list">
-                        <li><a href="<?= base_url() ?>Home/RequestProposal" class="hover-style-link">Request a
-                                Proposal</a></li>
-                        <li><a href="tel:9198483820" class="hover-style-link">Talk to Expert</a></li>
-                        <li><a href="<?= base_url() ?>Home/FAQs">Help &amp; FAQ</a></li>
-                        <li><a href="<?= base_url() ?>Home/ContactUs" class="hover-style-link">Contact Us</a></li>
                         <li><a href="<?= base_url() ?>Home/Packages" class="hover-style-link">Pricing &amp; Packages</a>
                         </li>
                         <li><a href="<?= base_url('blogs') ?>" class="hover-style-link">Blogs</a></li>
                         <li><a href="<?= base_url() ?>Home/DigiCodersInNews" class="hover-style-link">DigiCoders In
                                 News</a></li>
+                        <li><a href="<?= base_url() ?>Home/QatarBranch" class="hover-style-link">Qatar Branch</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg col-md-4 col-sm-6 footer-widget mb-30">
+                    <h6 class="footer-widget__title mb-20">Support</h6>
+                    <ul class="footer-widget__list">
+                        <li><a href="https://rzp.io/l/pa3Rlt0qI" target="_blank" rel="noopener noreferrer"
+                                class="hover-style-link">Pay Online</a></li>
+                        <li><a href="<?= base_url() ?>Home/RequestProposal" class="hover-style-link">Request a
+                                Proposal</a></li>
+                        <li><a href="tel:+919198483820" class="hover-style-link">Talk to Expert</a></li>
+                        <li><a href="<?= base_url() ?>Home/FAQs" class="hover-style-link">Help &amp; FAQ</a></li>
+                        <li><a href="<?= base_url() ?>Home/ContactUs" class="hover-style-link">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg col-md-4 col-sm-6 footer-widget mb-30">
+                    <h6 class="footer-widget__title mb-20">Policies</h6>
+                    <ul class="footer-widget__list">
+                        <li><a href="<?= base_url() ?>Home/TermOfPayment" class="hover-style-link">Terms of Payment</a>
+                        </li>
+                        <li><a href="<?= base_url() ?>Home/TermsAndConditions" class="hover-style-link">Terms &amp;
+                                Conditions</a></li>
+                        <li><a href="<?= base_url() ?>Home/PrivacyPolicies" class="hover-style-link">Privacy Policy</a>
+                        </li>
+                        <li><a href="<?= base_url() ?>Home/RefundAndCancellation" class="hover-style-link">Refund &amp;
+                                Cancellation</a></li>
+                        <li><a href="<?= base_url() ?>Home/ReturnPolicy" class="hover-style-link">Return Policy</a></li>
+                        <li><a href="<?= base_url() ?>Home/ShippingPolicy" class="hover-style-link">Shipping &amp;
+                                Delivery Policy</a></li>
                     </ul>
                 </div>
             </div>
@@ -456,6 +481,8 @@
                             </li>
                             <li><a href="<?= base_url() ?>Home/WebsiteDevelopment"><span>Website Development</span></a>
                             </li>
+                            <li><a href="<?= base_url('pharmacy-website-development-uttar-pradesh') ?>"><span>Pharmacy &amp; Medical Store Website</span></a>
+                            </li>
                             <li><a href="<?= base_url() ?>Home/MobileApplicationDevelopment"><span>Mobile App
                                         Development</span></a></li>
                             <li><a href="<?= base_url() ?>Home/DigitalMarketing"><span>Digital Marketing</span></a></li>
@@ -486,6 +513,7 @@
                             </li>
                             <li><a href="<?= base_url() ?>Home/KanpurBranch"><span>Kanpur Office</span></a></li>
                             <li><a href="<?= base_url() ?>Home/GorakhpurBranch"><span>Gorakhpur Office</span></a></li>
+                            <li><a href="<?= base_url() ?>Home/QatarBranch"><span>Qatar Branch</span></a></li>
                         </ul>
                     </li>
 
@@ -622,8 +650,8 @@
     } -->
 
 <div class="modal fade" id="exampleModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
-    aria-hidden="true">
-    <div class="modal-dialog" role="document">
+    aria-hidden="true" style="z-index: 100050 !important;">
+    <div class="modal-dialog modal-dialog-centered" role="document">
         <div class="modal-content">
             <div class="modal-header">
                 <h6 class="modal-title font-weight-bold" id="exampleModalLabel">Request Call Back</h6>
@@ -641,27 +669,13 @@
                             </div>
                             <div class="contact-inner">
                                 <span>Mobile</span>
-                                <input name="Mobile" type="number" placeholder="Mobile *" required maxlength="10"
-                                    min="10">
+                                <input name="Mobile" type="tel" placeholder="10-digit Mobile (6/7/8/9) *"
+                                    maxlength="10" minlength="10" pattern="[6-9][0-9]{9}" inputmode="numeric"
+                                    data-parsley-pattern="/^[6-9]\d{9}$/"
+                                    data-parsley-pattern-message="Please enter a valid 10-digit Mobile Number starting with 9, 8, 7, or 6."
+                                    oninput="this.value=this.value.replace(/[^0-9]/g,'').slice(0,10);" required>
                             </div>
                         </div>
-                        <div class="contact-input">
-                            <div class="contact-inner">
-                                <span>Date</span>
-                                <input name="Date1" type="date" required>
-                            </div>
-                            <div class="contact-inner">
-                                <span>Timing</span>
-                                <select name="Timing" class="select-item">
-                                    <option value="">Timing</option>
-                                    <option>10AM- 12PM</option>
-                                    <option>12PM- 2PM</option>
-                                    <option>2PM- 4PM</option>
-                                    <option>4PM- 7PM</option>
-                                </select><br /><br /><br />
-                            </div>
-                        </div>
-
                     </div>
                     <div class="submit-btn mt-20">
                         <button class="ht-btn ht-btn-md" type="submit" id="btnsa"><i
@@ -674,6 +688,21 @@
         </div>
     </div>
 </div>
+<script>
+    (function () {
+        function mountCallbackModalToBody() {
+            var modalEl = document.getElementById('exampleModal');
+            if (modalEl && modalEl.parentElement !== document.body) {
+                document.body.appendChild(modalEl);
+            }
+        }
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', mountCallbackModalToBody);
+        } else {
+            mountCallbackModalToBody();
+        }
+    })();
+</script>
 
 
 <!-------//request call back modal--->

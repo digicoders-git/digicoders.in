@@ -511,7 +511,7 @@
         .team-role {
             font-size: 11.5px;
             color: #64748b;
-            margin-bottom: 14px;
+            margin-bottom: 0;
             display: -webkit-box;
             -webkit-line-clamp: 1;
             -webkit-box-orient: vertical;
@@ -606,7 +606,7 @@
             border: 1px solid #e2e8f0;
             border-radius: 18px;
             padding: 32px 28px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
             height: 100%;
             display: flex;
             flex-direction: column;
@@ -615,7 +615,7 @@
         }
 
         .contact-info-card:hover {
-            box-shadow: 0 15px 35px rgba(0,0,0,0.07);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.07);
         }
 
         .c-info-item {
@@ -648,7 +648,7 @@
             justify-content: center;
             font-size: 17px;
             flex-shrink: 0;
-            box-shadow: 0 4px 12px rgba(4,106,56,0.25);
+            box-shadow: 0 4px 12px rgba(4, 106, 56, 0.25);
         }
 
         .c-info-lbl {
@@ -684,14 +684,14 @@
             height: 100%;
             min-height: 420px;
             border: 1px solid #e2e8f0;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
             background: #f8fafc;
             position: relative;
             transition: all 0.3s ease;
         }
 
         .contact-map-wrapper:hover {
-            box-shadow: 0 15px 35px rgba(0,0,0,0.07);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.07);
         }
 
         .contact-map-wrapper iframe {
@@ -867,7 +867,9 @@
                     <!-- Sub-brand -->
                     <div
                         style="font-size: 15px; font-weight: 700; margin-bottom: 18px; display: flex; align-items: center; gap: 6px;">
-                        <span style="font-weight: 800;"><span style="color: #0f172a;">Digi</span><span style="color: #ea580c;">{</span><span style="color: #046a38;">Coders</span><span style="color: #ea580c;">}</span></span>
+                        <span style="font-weight: 800;"><span style="color: #0f172a;">Digi</span><span
+                                style="color: #ea580c;">{</span><span style="color: #046a38;">Coders</span><span
+                                style="color: #ea580c;">}</span></span>
                         <span style="color: #046a38; font-weight: 700;">Technologies Pvt. Ltd.</span>
                     </div>
 
@@ -905,6 +907,14 @@
                             </div>
                             <span>info@digicoders.in</span>
                         </li>
+                        <li
+                            style="display: flex; align-items: center; gap: 12px; font-size: 13.5px; color: #1e293b; font-weight: 600;">
+                            <div
+                                style="width: 32px; height: 32px; border-radius: 50%; background: #046a38; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 13px; flex-shrink: 0; box-shadow: 0 4px 10px rgba(4, 106, 56, 0.2);">
+                                <i class="fas fa-calendar-alt"></i>
+                            </div>
+                            <span>Starting Date: 14 Feb 2019</span>
+                        </li>
                     </ul>
 
                     <!-- Bottom Badges Bar (Sleek Horizontal Row) -->
@@ -913,7 +923,8 @@
                         <div style="display: flex; align-items: center; gap: 6px;">
                             <div
                                 style="width: 30px; height: 30px; border-radius: 50%; background: #ecfdf5; color: #046a38; border: 1px solid #a7f3d0; display: flex; align-items: center; justify-content: center; font-size: 12px; flex-shrink: 0;">
-                                <i class="fas fa-shield-alt"></i></div>
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
                             <div>
                                 <h5
                                     style="font-size: 11px; font-weight: 700; color: #0f172a; margin: 0; line-height: 1.2; white-space: nowrap;">
@@ -926,7 +937,8 @@
                         <div style="display: flex; align-items: center; gap: 6px;">
                             <div
                                 style="width: 30px; height: 30px; border-radius: 50%; background: #ecfdf5; color: #046a38; border: 1px solid #a7f3d0; display: flex; align-items: center; justify-content: center; font-size: 12px; flex-shrink: 0;">
-                                <i class="fas fa-user-check"></i></div>
+                                <i class="fas fa-user-check"></i>
+                            </div>
                             <div>
                                 <h5
                                     style="font-size: 11px; font-weight: 700; color: #0f172a; margin: 0; line-height: 1.2; white-space: nowrap;">
@@ -939,7 +951,8 @@
                         <div style="display: flex; align-items: center; gap: 6px;">
                             <div
                                 style="width: 30px; height: 30px; border-radius: 50%; background: #ecfdf5; color: #046a38; border: 1px solid #a7f3d0; display: flex; align-items: center; justify-content: center; font-size: 12px; flex-shrink: 0;">
-                                <i class="fas fa-bullseye"></i></div>
+                                <i class="fas fa-bullseye"></i>
+                            </div>
                             <div>
                                 <h5
                                     style="font-size: 11px; font-weight: 700; color: #0f172a; margin: 0; line-height: 1.2; white-space: nowrap;">
@@ -1137,66 +1150,70 @@
                     <!-- Right Stats Grid with Vertical Borders and Orange Underline -->
                     <div class="col-lg-9 col-md-12">
                         <div class="row g-0">
-                            <!-- 1. 10+ Years Experience -->
+                            <!-- 1. 8+ Year Company Experience -->
                             <div class="col-6 col-md-3"
                                 style="border-right: 1px solid rgba(255, 255, 255, 0.15); padding: 0 20px;">
                                 <div style="position: relative;">
                                     <div
                                         style="font-size: 40px; color: rgba(255,255,255,0.06); position: absolute; top: -10px; left: 0; pointer-events: none;">
-                                        <i class="fas fa-award"></i></div>
+                                        <i class="fas fa-award"></i>
+                                    </div>
                                     <h4
-                                        style="font-size: 36px; font-weight: 800; color: #ffffff; margin-bottom: 6px; line-height: 1; display: inline-block; border-bottom: 2px solid #ea580c; padding-bottom: 4px;">
-                                        10+</h4>
+                                        style="font-size: 32px; font-weight: 800; color: #ffffff; margin-bottom: 6px; line-height: 1; display: inline-block; border-bottom: 2px solid #ea580c; padding-bottom: 4px;">
+                                        8+ Year</h4>
                                     <p
                                         style="font-size: 12px; color: rgba(255, 255, 255, 0.9); font-weight: 600; margin: 0; line-height: 1.3;">
-                                        Years Experience</p>
+                                        Company Experience</p>
                                 </div>
                             </div>
 
-                            <!-- 2. 500+ Projects Delivered -->
+                            <!-- 2. 1300+ Projects Delivered -->
                             <div class="col-6 col-md-3"
                                 style="border-right: 1px solid rgba(255, 255, 255, 0.15); padding: 0 20px;">
                                 <div style="position: relative;">
                                     <div
                                         style="font-size: 40px; color: rgba(255,255,255,0.06); position: absolute; top: -10px; left: 0; pointer-events: none;">
-                                        <i class="fas fa-box-open"></i></div>
+                                        <i class="fas fa-box-open"></i>
+                                    </div>
                                     <h4
-                                        style="font-size: 36px; font-weight: 800; color: #ffffff; margin-bottom: 6px; line-height: 1; display: inline-block; border-bottom: 2px solid #ea580c; padding-bottom: 4px;">
-                                        500+</h4>
+                                        style="font-size: 32px; font-weight: 800; color: #ffffff; margin-bottom: 6px; line-height: 1; display: inline-block; border-bottom: 2px solid #ea580c; padding-bottom: 4px;">
+                                        1300+</h4>
                                     <p
                                         style="font-size: 12px; color: rgba(255, 255, 255, 0.9); font-weight: 600; margin: 0; line-height: 1.3;">
                                         Projects Delivered</p>
                                 </div>
                             </div>
 
-                            <!-- 3. 150+ Happy Clients -->
+                            <!-- 3. 1200+ Happy Clients -->
                             <div class="col-6 col-md-3"
                                 style="border-right: 1px solid rgba(255, 255, 255, 0.15); padding: 0 20px;">
                                 <div style="position: relative;">
                                     <div
                                         style="font-size: 40px; color: rgba(255,255,255,0.06); position: absolute; top: -10px; left: 0; pointer-events: none;">
-                                        <i class="fas fa-smile"></i></div>
+                                        <i class="fas fa-smile"></i>
+                                    </div>
                                     <h4
-                                        style="font-size: 36px; font-weight: 800; color: #ffffff; margin-bottom: 6px; line-height: 1; display: inline-block; border-bottom: 2px solid #ea580c; padding-bottom: 4px;">
-                                        150+</h4>
+                                        style="font-size: 32px; font-weight: 800; color: #ffffff; margin-bottom: 6px; line-height: 1; display: inline-block; border-bottom: 2px solid #ea580c; padding-bottom: 4px;">
+                                        1200+</h4>
                                     <p
                                         style="font-size: 12px; color: rgba(255, 255, 255, 0.9); font-weight: 600; margin: 0; line-height: 1.3;">
                                         Happy Clients</p>
                                 </div>
                             </div>
 
-                            <!-- 4. 50+ Expert Developers -->
+                            <!-- 4. 11+ Year Team Experience -->
                             <div class="col-6 col-md-3" style="padding: 0 0 0 20px;">
                                 <div style="position: relative;">
                                     <div
                                         style="font-size: 40px; color: rgba(255,255,255,0.06); position: absolute; top: -10px; left: 0; pointer-events: none;">
-                                        <i class="fas fa-users-cog"></i></div>
+                                        <i class="fas fa-users-cog"></i>
+                                    </div>
                                     <h4
-                                        style="font-size: 36px; font-weight: 800; color: #ffffff; margin-bottom: 6px; line-height: 1; display: inline-block; border-bottom: 2px solid #ea580c; padding-bottom: 4px;">
-                                        50+</h4>
+                                        style="font-size: 32px; font-weight: 800; color: #ffffff; margin-bottom: 6px; line-height: 1; display: inline-block; border-bottom: 2px solid #ea580c; padding-bottom: 4px;">
+                                        11+ Year</h4>
                                     <p
                                         style="font-size: 12px; color: rgba(255, 255, 255, 0.9); font-weight: 600; margin: 0; line-height: 1.3;">
-                                        Expert Developers</p>
+                                        Team Experience</p>
                                 </div>
                             </div>
                         </div>
@@ -1352,8 +1369,8 @@
                     <p class="sec-sub-p mb-0">Some of our awesome works</p>
                 </div>
                 <a href="<?= base_url('Home/OurProjects') ?>" class="btn btn-outline-dark btn-sm text-nowrap"
-                    style="font-weight: 700; border-radius: 8px; white-space: nowrap; flex-shrink: 0;">View All Projects <i
-                        class="fas fa-arrow-right"></i></a>
+                    style="font-weight: 700; border-radius: 8px; white-space: nowrap; flex-shrink: 0;">View All Projects
+                    <i class="fas fa-arrow-right"></i></a>
             </div>
 
             <div class="swiper project-swiper-container">
@@ -1363,41 +1380,52 @@
                         foreach ($userdata as $projects) {
                             $is_link_active = (!isset($projects->link_status) || $projects->link_status == 'true' || $projects->link_status == '1');
                             ?>
-                                <div class="swiper-slide">
-                                    <div class="project-card-item d-flex flex-column h-100 shadow-sm" style="border-radius: 6px; background: #fff; border: 1px solid #e2e8f0; overflow: hidden; transition: all 0.3s ease; width: 100%;">
-                                        <div class="project-card-img-wrap" style="height: 180px; position: relative; overflow: hidden; background: #f1f5f9;">
-                                            <img src="<?= base_url('public/uploads/projects/') . $projects->image ?>"
-                                                 alt="<?= htmlspecialchars($projects->title, ENT_QUOTES) ?>" 
-                                                 style="width: 100%; height: 100%; object-fit: cover;" loading="lazy" />
+                            <div class="swiper-slide">
+                                <div class="project-card-item d-flex flex-column h-100 shadow-sm"
+                                    style="border-radius: 6px; background: #fff; border: 1px solid #e2e8f0; overflow: hidden; transition: all 0.3s ease; width: 100%;">
+                                    <div class="project-card-img-wrap"
+                                        style="height: 180px; position: relative; overflow: hidden; background: #f1f5f9;">
+                                        <img src="<?= base_url('public/uploads/projects/') . $projects->image ?>"
+                                            alt="<?= htmlspecialchars($projects->title, ENT_QUOTES) ?>"
+                                            style="width: 100%; height: 100%; object-fit: cover;" loading="lazy" />
+                                    </div>
+                                    <div class="project-card-body p-3 d-flex flex-column flex-grow-1">
+                                        <div class="d-flex align-items-center justify-content-between mb-2">
+                                            <span class="project-tag"
+                                                style="font-size: 11px; font-weight: 700; background: #ecfdf5; color: #046a38; padding: 4px 10px; border-radius: 6px; text-transform: uppercase;"><?= htmlspecialchars($projects->type) ?></span>
+                                            <small class="text-muted" style="font-size: 12px; font-weight: 500;">
+                                                <?php
+                                                $date = !empty($projects->add_date) ? strtotime($projects->add_date) : false;
+                                                echo $date ? date('M Y', $date) : '';
+                                                ?>
+                                            </small>
                                         </div>
-                                        <div class="project-card-body p-3 d-flex flex-column flex-grow-1">
-                                            <div class="d-flex align-items-center justify-content-between mb-2">
-                                                <span class="project-tag" style="font-size: 11px; font-weight: 700; background: #ecfdf5; color: #046a38; padding: 4px 10px; border-radius: 6px; text-transform: uppercase;"><?= htmlspecialchars($projects->type) ?></span>
-                                                <small class="text-muted" style="font-size: 12px; font-weight: 500;">
-                                                    <?php
-                                                    $date = !empty($projects->add_date) ? strtotime($projects->add_date) : false;
-                                                    echo $date ? date('M Y', $date) : '';
-                                                    ?>
-                                                </small>
-                                            </div>
-                                            <h5 class="project-title fw-bold text-dark mb-3" style="font-size: 15px; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;" title="<?= htmlspecialchars($projects->title, ENT_QUOTES) ?>">
-                                                <?= htmlspecialchars($projects->title) ?>
-                                            </h5>
-                                    
-                                            <div class="mt-auto pt-2 d-flex align-items-center justify-content-between" style="gap: 6px;">
-                                                <?php if ($is_link_active && !empty($projects->url)): ?>
-                                                        <a href="<?= $projects->url ?>" target="_blank" class="btn btn-sm flex-grow-1 d-inline-flex align-items-center justify-content-center" style="border-radius: 6px; font-size: 11.5px; font-weight: 600; background: #046a38; color: #fff; border: none; padding: 4px 8px; text-decoration: none; gap: 5px; height: 32px; box-shadow: 0 2px 6px rgba(4, 106, 56, 0.15); transition: all 0.2s ease;">
-                                                            <i class="fas fa-external-link-alt" style="font-size: 10px;"></i> Visit
-                                                        </a>
-                                                <?php endif; ?>
-                                                <button onclick="openProjectEnquiryModal('<?= $projects->id ?>', '<?= htmlspecialchars($projects->title, ENT_QUOTES) ?>')" class="btn btn-sm flex-grow-1 d-inline-flex align-items-center justify-content-center" style="border-radius: 6px; font-size: 11.5px; font-weight: 600; background: linear-gradient(135deg, #2563eb, #1d4ed8); color: #fff; border: none; padding: 4px 8px; gap: 5px; height: 32px; box-shadow: 0 2px 6px rgba(37, 99, 235, 0.2); transition: all 0.2s ease;">
-                                                    <i class="fas fa-paper-plane" style="font-size: 10px;"></i> Enquiry
-                                                </button>
-                                            </div>
+                                        <h5 class="project-title fw-bold text-dark mb-3"
+                                            style="font-size: 15px; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;"
+                                            title="<?= htmlspecialchars($projects->title, ENT_QUOTES) ?>">
+                                            <?= htmlspecialchars($projects->title) ?>
+                                        </h5>
+
+                                        <div class="mt-auto pt-2 d-flex align-items-center justify-content-between"
+                                            style="gap: 6px;">
+                                            <?php if ($is_link_active && !empty($projects->url)): ?>
+                                                <a href="<?= $projects->url ?>" target="_blank"
+                                                    class="btn btn-sm flex-grow-1 d-inline-flex align-items-center justify-content-center"
+                                                    style="border-radius: 6px; font-size: 11.5px; font-weight: 600; background: #046a38; color: #fff; border: none; padding: 4px 8px; text-decoration: none; gap: 5px; height: 32px; box-shadow: 0 2px 6px rgba(4, 106, 56, 0.15); transition: all 0.2s ease;">
+                                                    <i class="fas fa-external-link-alt" style="font-size: 10px;"></i> Visit
+                                                </a>
+                                            <?php endif; ?>
+                                            <button
+                                                onclick="openProjectEnquiryModal('<?= $projects->id ?>', '<?= htmlspecialchars($projects->title, ENT_QUOTES) ?>')"
+                                                class="btn btn-sm flex-grow-1 d-inline-flex align-items-center justify-content-center"
+                                                style="border-radius: 6px; font-size: 11.5px; font-weight: 600; background: linear-gradient(135deg, #2563eb, #1d4ed8); color: #fff; border: none; padding: 4px 8px; gap: 5px; height: 32px; box-shadow: 0 2px 6px rgba(37, 99, 235, 0.2); transition: all 0.2s ease;">
+                                                <i class="fas fa-paper-plane" style="font-size: 10px;"></i> Enquiry
+                                            </button>
                                         </div>
                                     </div>
                                 </div>
-                        <?php
+                            </div>
+                            <?php
                         }
                     }
                     ?>
@@ -1412,9 +1440,9 @@
         (function initProjectSwiper() {
             function runSwiper() {
                 if (typeof Swiper !== 'undefined') {
-                    document.querySelectorAll('.project-swiper-container').forEach(function(container) {
+                    document.querySelectorAll('.project-swiper-container').forEach(function (container) {
                         if (container.swiper) {
-                            try { container.swiper.destroy(true, true); } catch(e) {}
+                            try { container.swiper.destroy(true, true); } catch (e) { }
                         }
                         new Swiper(container, {
                             slidesPerView: 4,
@@ -1427,7 +1455,7 @@
                                 pauseOnMouseEnter: true
                             },
                             breakpoints: {
-                              
+
                                 480: { slidesPerView: 1, spaceBetween: 15 },
                                 768: { slidesPerView: 2, spaceBetween: 20 },
                                 992: { slidesPerView: 3, spaceBetween: 20 },
@@ -1459,35 +1487,31 @@
                     <p class="sec-sub-p mb-0">Experienced. Creative. Passionate.</p>
                 </div>
                 <a href="<?= base_url('Home/OurExperts') ?>" class="btn btn-outline-dark btn-sm text-nowrap"
-                    style="font-weight: 700; border-radius: 8px; white-space: nowrap; flex-shrink: 0;">View All Experts <i
-                        class="fas fa-arrow-right"></i></a>
+                    style="font-weight: 700; border-radius: 8px; white-space: nowrap; flex-shrink: 0;">View All Experts
+                    <i class="fas fa-arrow-right"></i></a>
             </div>
 
             <div class="swiper expert-swiper-container">
                 <div class="swiper-wrapper">
-                    <?php 
+                    <?php
                     if (!empty($expertdata)) {
-                        foreach ($expertdata as $expert) { 
-                    ?>
-                        <div class="swiper-slide">
-                            <div class="team-card-box d-flex flex-column h-100 w-100">
-                                <div class="team-avatar-wrap">
-                                    <img src="<?= base_url('public/uploads/expert/') . $expert->image; ?>" 
-                                         alt="<?= htmlspecialchars($expert->name, ENT_QUOTES) ?>" 
-                                         loading="lazy" />
-                                </div>
-                                <h5 class="team-name" title="<?= htmlspecialchars($expert->name, ENT_QUOTES) ?>"><?= htmlspecialchars($expert->name) ?></h5>
-                                <p class="team-role"><?= htmlspecialchars($expert->role) ?></p>
-                                 <div class="team-socials mt-auto">
-                                    <a href="https://api.whatsapp.com/send?phone=91<?= $this->data['mobile_no'] ?? '9198483820' ?>&text=Hello%20<?= urlencode($expert->name) ?>" target="_blank" aria-label="WhatsApp" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-                                    <a href="https://www.facebook.com/DigiCodersTech/" target="_blank" aria-label="Facebook" title="Facebook"><i class="fab fa-facebook-f"></i></a>
-                                    <a href="https://www.instagram.com/digicoderstech" target="_blank" aria-label="Instagram" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        foreach ($expertdata as $expert) {
+                            ?>
+                            <div class="swiper-slide">
+                                <div class="team-card-box d-flex flex-column h-100 w-100">
+                                    <div class="team-avatar-wrap">
+                                        <img src="<?= base_url('public/uploads/expert/') . $expert->image; ?>"
+                                            alt="<?= htmlspecialchars($expert->name, ENT_QUOTES) ?>" loading="lazy" />
+                                    </div>
+                                    <h5 class="team-name" title="<?= htmlspecialchars($expert->name, ENT_QUOTES) ?>">
+                                        <?= htmlspecialchars($expert->name) ?>
+                                    </h5>
+                                    <p class="team-role"><?= htmlspecialchars($expert->role) ?></p>
                                 </div>
                             </div>
-                        </div>
-                    <?php 
-                        } 
-                    } 
+                            <?php
+                        }
+                    }
                     ?>
                 </div>
             </div>
@@ -1613,14 +1637,17 @@
                 <!-- Left Address Info -->
                 <div class="col-lg-5 col-md-12 d-flex">
                     <div class="contact-info-card w-100">
-                        <h3 style="font-size: 26px; font-weight: 800; color: #0f172a; margin-bottom: 6px;">Get In <span style="color: #046a38;">Touch</span></h3>
-                        <p style="font-size: 13.5px; color: #64748b; margin-bottom: 24px;">We'd love to hear from you. Visit our office or reach out to us directly.</p>
+                        <h3 style="font-size: 26px; font-weight: 800; color: #0f172a; margin-bottom: 6px;">Get In <span
+                                style="color: #046a38;">Touch</span></h3>
+                        <p style="font-size: 13.5px; color: #64748b; margin-bottom: 24px;">We'd love to hear from you.
+                            Visit our office or reach out to us directly.</p>
 
                         <div class="c-info-item">
                             <div class="c-info-icon"><i class="fas fa-map-marker-alt"></i></div>
                             <div>
                                 <p class="c-info-lbl">Address</p>
-                                <p class="c-info-val">2nd Floor, B-36, Sector O, Near Ram Ram Bank Chauraha, Aliganj, Lucknow, UP - 226021</p>
+                                <p class="c-info-val">2nd Floor, B-36, Sector O, Near Ram Ram Bank Chauraha, Aliganj,
+                                    Lucknow, UP - 226021</p>
                             </div>
                         </div>
 
@@ -1628,7 +1655,8 @@
                             <div class="c-info-icon"><i class="fas fa-phone-alt"></i></div>
                             <div>
                                 <p class="c-info-lbl">Phone</p>
-                                <p class="c-info-val"><a href="tel:+919198483820">+91 919 848 3820</a> | <a href="tel:05224235604">0522-4235604</a></p>
+                                <p class="c-info-val"><a href="tel:+919198483820">+91 919 848 3820</a> | <a
+                                        href="tel:05224235604">0522-4235604</a></p>
                             </div>
                         </div>
 
@@ -1645,6 +1673,14 @@
                             <div>
                                 <p class="c-info-lbl">Working Hours</p>
                                 <p class="c-info-val">Mon - Sat: 10:00 AM - 7:00 PM</p>
+                            </div>
+                        </div>
+
+                        <div class="c-info-item">
+                            <div class="c-info-icon"><i class="fas fa-calendar-alt"></i></div>
+                            <div>
+                                <p class="c-info-lbl">Starting Date</p>
+                                <p class="c-info-val">14 Feb 2019</p>
                             </div>
                         </div>
                     </div>

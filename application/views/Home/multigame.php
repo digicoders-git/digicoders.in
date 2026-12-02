@@ -161,26 +161,26 @@
             <div class="row">
                 <div class="col-md-3 col-sm-6 wow move-up">
                     <div class="fun-fact--two text-center">
-                        <div class="fun-fact__count"><span class="counter">600</span>+</div>
-                        <h6 class="fun-fact__text">Happy clients</h6>
+                        <div class="fun-fact__count"><span class="counter">1200</span>+</div>
+                        <h6 class="fun-fact__text">Happy Clients</h6>
                     </div>
                 </div>
                 <div class="col-md-3 col-sm-6 wow move-up">
                     <div class="fun-fact--two text-center">
-                        <div class="fun-fact__count"><span class="counter">750</span>+</div>
-                        <h6 class="fun-fact__text">Finished projects</h6>
+                        <div class="fun-fact__count"><span class="counter">1300</span>+</div>
+                        <h6 class="fun-fact__text">Finished Projects</h6>
                     </div>
                 </div>
                 <div class="col-md-3 col-sm-6 wow move-up">
                     <div class="fun-fact--two text-center">
-                        <div class="fun-fact__count"><span class="counter">35</span>+</div>
-                        <h6 class="fun-fact__text">Skilled Experts</h6>
+                        <div class="fun-fact__count"><span class="counter">8</span>th Year</div>
+                        <h6 class="fun-fact__text">Company Experience</h6>
                     </div>
                 </div>
                 <div class="col-md-3 col-sm-6 wow move-up">
                     <div class="fun-fact--two text-center">
-                        <div class="fun-fact__count"><span class="counter">100</span>+</div>
-                        <h6 class="fun-fact__text">Products</h6>
+                        <div class="fun-fact__count"><span class="counter">11</span>th Year</div>
+                        <h6 class="fun-fact__text">Team Experience</h6>
                     </div>
                 </div>
             </div>

@@ -401,7 +401,7 @@
         .team-role {
             font-size: 12.5px !important;
             color: #64748b !important;
-            margin-bottom: 14px !important;
+            margin-bottom: 0 !important;
             font-weight: 500 !important;
         }
 
@@ -751,6 +751,14 @@
                             </div>
                             <span>digicoderstech@gmail.com</span>
                         </li>
+                        <li
+                            style="display: flex; align-items: center; gap: 12px; font-size: 13.5px; color: #1e293b; font-weight: 600;">
+                            <div
+                                style="width: 32px; height: 32px; border-radius: 50%; background: #046a38; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 13px; flex-shrink: 0; box-shadow: 0 4px 10px rgba(4, 106, 56, 0.2);">
+                                <i class="fas fa-calendar-alt"></i>
+                            </div>
+                            <span>Starting Date: 16 Feb 2025</span>
+                        </li>
                     </ul>
 
                     <!-- Bottom Badges Bar (Sleek Horizontal Row) -->
@@ -1063,7 +1071,7 @@
         .team-role {
             font-size: 11.5px;
             color: #64748b;
-            margin-bottom: 14px;
+            margin-bottom: 0;
             display: -webkit-box;
             -webkit-line-clamp: 1;
             -webkit-box-orient: vertical;
@@ -1248,15 +1256,6 @@
                                 <h5 class="team-name" title="<?= htmlspecialchars($member['name'], ENT_QUOTES) ?>">
                                     <?= htmlspecialchars($member['name']) ?></h5>
                                 <p class="team-role"><?= htmlspecialchars($member['role']) ?></p>
-                                <div class="team-socials mt-auto">
-                                    <a href="https://api.whatsapp.com/send?phone=91<?= $this->data['mobile_no'] ?? '9198483820' ?>&text=Hello%20<?= urlencode($member['name']) ?>"
-                                        target="_blank" aria-label="WhatsApp" title="WhatsApp"><i
-                                            class="fab fa-whatsapp"></i></a>
-                                    <a href="https://www.facebook.com/DigiCodersTech/" target="_blank" aria-label="Facebook"
-                                        title="Facebook"><i class="fab fa-facebook-f"></i></a>
-                                    <a href="https://www.instagram.com/digicoderstech" target="_blank"
-                                        aria-label="Instagram" title="Instagram"><i class="fab fa-instagram"></i></a>
-                                </div>
                             </div>
                         </div>
                     <?php } ?>
@@ -1348,6 +1347,14 @@
                             <div>
                                 <p class="touch-label">Working Hours</p>
                                 <p class="touch-val">Mon - Sat: 10:00 AM - 7:00 PM</p>
+                            </div>
+                        </div>
+
+                        <div class="touch-info-item">
+                            <div class="touch-icon-wrap"><i class="fas fa-calendar-alt"></i></div>
+                            <div>
+                                <p class="touch-label">Starting Date</p>
+                                <p class="touch-val">16 Feb 2025</p>
                             </div>
                         </div>
                     </div>
