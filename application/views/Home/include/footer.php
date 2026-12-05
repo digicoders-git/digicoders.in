@@ -185,14 +185,10 @@
                                 App Development</a></li>
                         <li><a class="hover-style-link" href="<?= base_url() ?>Home/DigitalMarketing">Digital
                                 Marketing</a></li>
-                        <li><a class="hover-style-link" href="<?= base_url() ?>Home/GraphicsDesigning">Graphics
-                                Designing</a></li>
                         <li><a class="hover-style-link" href="<?= base_url() ?>Home/DomainAndHosting">Domain &amp;
                                 Hosting</a></li>
                         <li><a class="hover-style-link" href="<?= base_url() ?>Home/ERPandCRMDevelopment">ERP &amp; CRM
                                 Development</a></li>
-                        <li><a class="hover-style-link" href="<?= base_url() ?>Home/MaintenanceServices">Maintenance
-                                Services</a></li>
                     </ul>
                 </div>
                 <div class="col-lg col-md-4 col-sm-6 footer-widget mb-30">
@@ -206,7 +202,6 @@
                         <li><a href="<?= base_url('blogs') ?>" class="hover-style-link">Blogs</a></li>
                         <li><a href="<?= base_url() ?>Home/DigiCodersInNews" class="hover-style-link">DigiCoders In
                                 News</a></li>
-                        <li><a href="<?= base_url() ?>Home/QatarBranch" class="hover-style-link">Qatar Branch</a></li>
                     </ul>
                 </div>
                 <div class="col-lg col-md-4 col-sm-6 footer-widget mb-30">
@@ -219,6 +214,7 @@
                         <li><a href="tel:+919198483820" class="hover-style-link">Talk to Expert</a></li>
                         <li><a href="<?= base_url() ?>Home/FAQs" class="hover-style-link">Help &amp; FAQ</a></li>
                         <li><a href="<?= base_url() ?>Home/ContactUs" class="hover-style-link">Contact Us</a></li>
+                        <li><a href="<?= base_url() ?>Home/QatarBranch" class="hover-style-link">Qatar Branch</a></li>
                     </ul>
                 </div>
                 <div class="col-lg col-md-4 col-sm-6 footer-widget mb-30">
@@ -665,11 +661,11 @@
                         <div class="contact-input">
                             <div class="contact-inner">
                                 <span>Name</span>
-                                <input name="Name" type="text" placeholder="Name *" required>
+                                <input name="Name" type="text" placeholder="Name" required>
                             </div>
                             <div class="contact-inner">
                                 <span>Mobile</span>
-                                <input name="Mobile" type="tel" placeholder="10-digit Mobile (6/7/8/9) *"
+                                <input name="Mobile" type="tel" placeholder="10-digit Mobile"
                                     maxlength="10" minlength="10" pattern="[6-9][0-9]{9}" inputmode="numeric"
                                     data-parsley-pattern="/^[6-9]\d{9}$/"
                                     data-parsley-pattern-message="Please enter a valid 10-digit Mobile Number starting with 9, 8, 7, or 6."
