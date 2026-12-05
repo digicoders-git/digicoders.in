@@ -909,176 +909,259 @@
     </style>
 
     <!-- 1. HERO SECTION WITH EXACT GREEN CURVED RIBBON PARTITION & LIGHT THEME (MATCHING LUCKNOW & KANPUR) -->
-    <section class="gorakhpur-hero-sec"
-        style="position: relative; background: linear-gradient(135deg, #f8fafc 0%, #f0fdf4 45%, #e6f7ec 100%); padding: 50px 0 45px 0; min-height: 540px; overflow: hidden; display: flex; align-items: center;">
+    <style>
+        .branch-hero-v2 {
+            position: relative;
+            background: linear-gradient(135deg, #f8fafc 0%, #ffffff 55%, #ecfdf5 100%);
+            padding: 58px 0 54px 0;
+            border-bottom: 1px solid #e2e8f0;
+            overflow: hidden;
+        }
+        .branch-hero-v2::before {
+            content: '';
+            position: absolute;
+            top: -120px;
+            right: -120px;
+            width: 380px;
+            height: 380px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(4, 106, 56, 0.08) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        .branch-hero-crumb {
+            font-size: 13px;
+            color: #64748b;
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .branch-hero-crumb a { color: #64748b; text-decoration: none; font-weight: 500; }
+        .branch-hero-crumb a:hover { color: #046a38; }
+        .branch-hero-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #fff7ed;
+            border: 1px solid #fed7aa;
+            color: #E76028;
+            padding: 6px 14px;
+            border-radius: 30px;
+            font-size: 12.5px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+        .branch-hero-title {
+            font-size: clamp(30px, 4vw, 44px) !important;
+            font-weight: 800 !important;
+            color: #0f172a !important;
+            line-height: 1.16 !important;
+            letter-spacing: -0.7px;
+            margin-bottom: 8px;
+        }
+        .branch-hero-title span { color: #046a38 !important; }
+        .branch-hero-info-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 16px 18px;
+            box-shadow: 0 8px 26px rgba(15, 23, 42, 0.05);
+            margin-bottom: 22px;
+        }
+        .branch-hero-info-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 11px;
+        }
+        .branch-hero-info-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            font-size: 13.5px;
+            color: #1e293b;
+            font-weight: 600;
+        }
+        .branch-info-ico {
+            width: 30px;
+            height: 30px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            flex-shrink: 0;
+        }
+        .branch-hero-cta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .branch-cta-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 20px;
+            border-radius: 9px;
+            font-size: 13.5px;
+            font-weight: 700;
+            text-decoration: none !important;
+            transition: all 0.25s ease;
+            border: 1px solid transparent;
+            cursor: pointer;
+        }
+        .branch-cta-btn:hover { transform: translateY(-2px); }
+        .branch-cta-blue { background: #006DAB; color: #ffffff !important; box-shadow: 0 6px 18px rgba(0, 109, 171, 0.24); }
+        .branch-cta-green { background: #00964C; color: #ffffff !important; box-shadow: 0 6px 18px rgba(0, 150, 76, 0.24); }
+        .branch-cta-light { background: #ffffff; color: #0f172a !important; border-color: #cbd5e1; }
+        .branch-cta-light:hover { border-color: #046a38; color: #046a38 !important; }
+        .branch-showcase-frame {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 20px;
+            padding: 14px;
+            box-shadow: 0 22px 50px rgba(15, 23, 42, 0.09);
+        }
+        .branch-showcase-media {
+            position: relative;
+            border-radius: 14px;
+            overflow: hidden;
+            background: #f1f5f9;
+        }
+        .branch-showcase-media img {
+            width: 100%;
+            height: 345px;
+            object-fit: cover;
+            display: block;
+        }
+        .branch-iso-pill {
+            position: absolute;
+            top: 14px;
+            right: 14px;
+            background: rgba(15, 23, 42, 0.86);
+            color: #ffffff;
+            padding: 6px 14px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: 700;
+            backdrop-filter: blur(6px);
+        }
+        .branch-mini-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-top: 14px;
+        }
+        .branch-mini-tile {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 10px 8px;
+            text-align: center;
+        }
+        .branch-mini-tile strong { display: block; font-size: 12.5px; font-weight: 800; }
+        .branch-mini-tile span { font-size: 11px; color: #64748b; }
+        @media (max-width: 767px) {
+            .branch-hero-v2 { padding: 36px 0; }
+            .branch-showcase-media img { height: 220px; }
+        }
+        @media (max-width: 480px) {
+            .branch-mini-grid { grid-template-columns: 1fr; }
+            .branch-cta-btn { width: 100%; }
+        }
+    </style>
 
-        <!-- Ambient Background Orbs (Hidden on Mobile/Tablet) -->
-        <div class="d-none d-lg-block"
-            style="position: absolute; top: -40px; left: -40px; width: 280px; height: 280px; background: radial-gradient(circle, rgba(16, 185, 129, 0.25) 0%, rgba(4, 106, 56, 0.08) 50%, rgba(255, 255, 255, 0) 70%); border-radius: 50%; z-index: 2; pointer-events: none;">
-        </div>
-        <div class="d-none d-lg-block"
-            style="position: absolute; bottom: -50px; left: 180px; width: 260px; height: 260px; background: radial-gradient(circle, rgba(249, 115, 22, 0.2) 0%, rgba(234, 88, 12, 0.05) 50%, rgba(255, 255, 255, 0) 70%); border-radius: 50%; z-index: 2; pointer-events: none;">
-        </div>
-
-        <!-- Desktop Right Side Image (Hidden on Mobile/Tablet) -->
-        <div class="d-none d-lg-flex"
-            style="position: absolute; top: 0; right: 0; width: 50%; height: 100%; z-index: 1; align-items: center; justify-content: center; padding: 20px 40px 20px 20px;">
-            <img src="<?= base_url('public/assets/images/gorakhpur_hero_dashboard.png') ?>"
-                alt="DigiCoders Gorakhpur Software Development & IT Services"
-                style="width: 100%; max-height: 90%; object-fit: contain; object-position: center center; filter: drop-shadow(0 15px 35px rgba(0,0,0,0.08));" />
-        </div>
-
-        <!-- Green Curved Ribbon Partition SVG (Hidden on Mobile/Tablet) -->
-        <svg class="d-none d-lg-block"
-            style="position: absolute; top: 0; right: 43%; width: 12%; height: 100%; z-index: 3; pointer-events: none;"
-            viewBox="0 0 200 800" preserveAspectRatio="none">
-            <defs>
-                <linearGradient id="gorakhpurGreenRibbonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#046a38" />
-                    <stop offset="60%" stop-color="#0a884b" />
-                    <stop offset="100%" stop-color="#10b981" />
-                </linearGradient>
-            </defs>
-
-            <!-- Background Swirl Lines -->
-            <path d="M-60,0 Q120,400 -60,800" fill="none" stroke="rgba(4, 106, 56, 0.15)" stroke-width="2" />
-            <path d="M-20,0 Q160,400 -20,800" fill="none" stroke="rgba(4, 106, 56, 0.25)" stroke-width="2" />
-            <circle cx="40" cy="180" r="18" fill="none" stroke="rgba(249, 115, 22, 0.4)" stroke-width="2" />
-            <circle cx="110" cy="550" r="14" fill="none" stroke="rgba(4, 106, 56, 0.25)" stroke-width="2" />
-
-            <!-- Main Curved Ribbon Path -->
-            <path d="M 20,0 Q 180,400 20,800 L 70,800 Q 230,400 70,0 Z" fill="url(#gorakhpurGreenRibbonGrad)" />
-        </svg>
-
+    <section class="branch-hero-v2">
         <div class="container position-relative" style="z-index: 5;">
             <div class="row align-items-center">
-                <!-- Left Side Content (Strictly Restricted to col-lg-5 max-width: 480px) -->
-                <div class="col-lg-5 col-md-12" style="max-width: 480px;">
-                    <!-- Breadcrumb -->
-                    <div
-                        style="font-size: 13px; color: #475569; margin-bottom: 16px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-                        <a href="<?= base_url() ?>" style="color: #475569; text-decoration: none;">Home</a>
+                <!-- Left Column -->
+                <div class="col-lg-6 col-md-12 mb-4 mb-lg-0">
+                    <div class="branch-hero-crumb">
+                        <a href="<?= base_url() ?>">Home</a>
                         <i class="fas fa-chevron-right" style="font-size: 10px;"></i>
                         <span>Our Branches</span>
                         <i class="fas fa-chevron-right" style="font-size: 10px;"></i>
-                        <span style="color: #046a38; font-weight: 600;">Gorakhpur</span>
+                        <span style="color: #046a38; font-weight: 700;">Gorakhpur</span>
                     </div>
 
-                    <!-- Title -->
-                    <h1 style="font-size: 38px; font-weight: 800; color: #0f172a; line-height: 1.2; margin-bottom: 6px; letter-spacing: -0.5px;"
-                        class="hero-branch-h1">
-                        Gorakhpur <span style="color: #046a38;">Branch</span>
+                    <div class="branch-hero-pill">
+                        <i class="fas fa-map-pin"></i> Gorakhpur Office &bull; Established 11 May 2026
+                    </div>
+
+                    <h1 class="branch-hero-title">
+                        Gorakhpur <span>Branch</span>
                     </h1>
 
-                    <!-- Sub-brand -->
-                    <div
-                        style="font-size: 15px; font-weight: 700; margin-bottom: 18px; display: flex; align-items: center; gap: 6px;">
-                        <span style="font-weight: 800;"><span style="color: #0f172a;">Digi</span><span style="color: #ea580c;">{</span><span style="color: #046a38;">Coders</span><span style="color: #ea580c;">}</span></span>
-                        <span style="color: #046a38; font-weight: 700;">Technologies Pvt. Ltd.</span>
+                    <div style="font-size: 15px; font-weight: 700; margin-bottom: 14px; display: flex; align-items: center; gap: 6px; flex-wrap: wrap;">
+                        <span style="font-weight: 800;"><span style="color: #0f172a;">Digi</span><span style="color: #E76028;">{</span><span style="color: #046a38;">Coders</span><span style="color: #E76028;">}</span></span>
+                        <span style="color: #006DAB; font-weight: 700;">Technologies Pvt. Ltd.</span>
                     </div>
 
-                    <!-- Description -->
-                    <p
-                        style="font-size: 14px; color: #475569; line-height: 1.65; max-width: 440px; margin-bottom: 22px;">
-                        Our Gorakhpur branch is committed to delivering innovative digital solutions and exceptional IT
-                        services to businesses across Gorakhpur and nearby regions.
+                    <p style="font-size: 14.5px; color: #475569; line-height: 1.65; margin-bottom: 20px; max-width: 540px;">
+                        Our Gorakhpur branch is committed to delivering innovative digital solutions, custom software, mobile apps, and exceptional IT services across Gorakhpur and nearby regions.
                     </p>
 
-                    <!-- Contact Info List with Solid Green Circular Icons -->
-                    <ul
-                        style="list-style: none; padding: 0; margin: 0 0 24px 0; display: flex; flex-direction: column; gap: 12px;">
-                        <li
-                            style="display: flex; align-items: center; gap: 12px; font-size: 13.5px; color: #1e293b; font-weight: 600;">
-                            <div
-                                style="width: 32px; height: 32px; border-radius: 50%; background: #046a38; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 13px; flex-shrink: 0; box-shadow: 0 4px 10px rgba(4, 106, 56, 0.2);">
-                                <i class="fas fa-map-marker-alt"></i>
-                            </div>
-                            <span>INSIDE MAIN BUILDING, BUDDHA INSTITUTE OF TECHNOLOGY, CL-1, SECTOR-7, GIDA, GORAKHPUR,
-                                UP, 273209</span>
-                        </li>
-                        <li
-                            style="display: flex; align-items: center; gap: 12px; font-size: 13.5px; color: #1e293b; font-weight: 600;">
-                            <div
-                                style="width: 32px; height: 32px; border-radius: 50%; background: #046a38; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 13px; flex-shrink: 0; box-shadow: 0 4px 10px rgba(4, 106, 56, 0.2);">
-                                <i class="fas fa-phone-alt"></i>
-                            </div>
-                            <span>+91 98010 17529</span>
-                        </li>
-                        <li
-                            style="display: flex; align-items: center; gap: 12px; font-size: 13.5px; color: #1e293b; font-weight: 600;">
-                            <div
-                                style="width: 32px; height: 32px; border-radius: 50%; background: #046a38; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 13px; flex-shrink: 0; box-shadow: 0 4px 10px rgba(4, 106, 56, 0.2);">
-                                <i class="fas fa-envelope"></i>
-                            </div>
-                            <span>digicoderstech@gmail.com</span>
-                        </li>
-                        <li
-                            style="display: flex; align-items: center; gap: 12px; font-size: 13.5px; color: #1e293b; font-weight: 600;">
-                            <div
-                                style="width: 32px; height: 32px; border-radius: 50%; background: #046a38; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 13px; flex-shrink: 0; box-shadow: 0 4px 10px rgba(4, 106, 56, 0.2);">
-                                <i class="fas fa-calendar-alt"></i>
-                            </div>
-                            <span>Starting Date: 11 May 2026</span>
-                        </li>
-                    </ul>
+                    <div class="branch-hero-info-card">
+                        <ul class="branch-hero-info-list">
+                            <li>
+                                <div class="branch-info-ico" style="background: #ecfdf5; color: #046a38;"><i class="fas fa-map-marker-alt"></i></div>
+                                <span style="padding-top: 3px;">INSIDE MAIN BUILDING, BUDDHA INSTITUTE OF TECHNOLOGY, CL-1, SECTOR-7, GIDA, GORAKHPUR, UP - 273209</span>
+                            </li>
+                            <li>
+                                <div class="branch-info-ico" style="background: #eff6ff; color: #006DAB;"><i class="fas fa-phone-alt"></i></div>
+                                <span style="padding-top: 3px;"><a href="tel:+919198483820" style="color: #1e293b; text-decoration: none;">+91 91984 83820</a> &nbsp;|&nbsp; <a href="tel:+919801017529" style="color: #1e293b; text-decoration: none;">+91 98010 17529</a></span>
+                            </li>
+                            <li>
+                                <div class="branch-info-ico" style="background: #fff7ed; color: #E76028;"><i class="fas fa-envelope"></i></div>
+                                <span style="padding-top: 3px;"><a href="mailto:digicoderstech@gmail.com" style="color: #1e293b; text-decoration: none;">digicoderstech@gmail.com</a></span>
+                            </li>
+                        </ul>
+                    </div>
 
-                    <!-- Bottom Badges Bar (Sleek Horizontal Row) -->
-                    <div
-                        style="background: #ffffff; border: 1px solid #bbf7d0; box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05); border-radius: 14px; padding: 10px 12px; margin-top: 20px; display: flex; align-items: center; justify-content: space-between; gap: 6px; width: 100%; max-width: 480px;">
-                        <div style="display: flex; align-items: center; gap: 6px;">
-                            <div
-                                style="width: 30px; height: 30px; border-radius: 50%; background: #ecfdf5; color: #046a38; border: 1px solid #a7f3d0; display: flex; align-items: center; justify-content: center; font-size: 12px; flex-shrink: 0;">
-                                <i class="fas fa-shield-alt"></i>
-                            </div>
-                            <div>
-                                <h5
-                                    style="font-size: 11px; font-weight: 700; color: #0f172a; margin: 0; line-height: 1.2; white-space: nowrap;">
-                                    Local Support</h5>
-                                <p style="font-size: 10px; color: #64748b; margin: 0; white-space: nowrap;">Quick
-                                    Response</p>
-                            </div>
+                    <div class="branch-hero-cta">
+                        <a href="tel:+919801017529" class="branch-cta-btn branch-cta-blue">
+                            <i class="fas fa-phone-alt"></i> Call Now
+                        </a>
+                        <a href="https://wa.me/919801017529" target="_blank" class="branch-cta-btn branch-cta-green">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                        <button type="button" data-toggle="modal" data-target="#exampleModal" class="branch-cta-btn branch-cta-light">
+                            <i class="fas fa-paper-plane" style="color: #E76028;"></i> Request Callback
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Column -->
+                <div class="col-lg-6 col-md-12">
+                    <div class="branch-showcase-frame">
+                        <div class="branch-showcase-media">
+                            <img src="<?= base_url('public/assets/images/gorakhpur_hero_dashboard.png') ?>"
+                                alt="DigiCoders Gorakhpur Software Development & IT Services" />
+                            <span class="branch-iso-pill">
+                                <i class="fas fa-award" style="color: #E76028; margin-right: 5px;"></i> ISO 9001:2015 Certified
+                            </span>
                         </div>
-
-                        <div style="display: flex; align-items: center; gap: 6px;">
-                            <div
-                                style="width: 30px; height: 30px; border-radius: 50%; background: #ecfdf5; color: #046a38; border: 1px solid #a7f3d0; display: flex; align-items: center; justify-content: center; font-size: 12px; flex-shrink: 0;">
-                                <i class="fas fa-user-check"></i>
+                        <div class="branch-mini-grid">
+                            <div class="branch-mini-tile">
+                                <strong style="color: #046a38;"><i class="fas fa-shield-alt mr-1"></i> Local Support</strong>
+                                <span>Quick Response</span>
                             </div>
-                            <div>
-                                <h5
-                                    style="font-size: 11px; font-weight: 700; color: #0f172a; margin: 0; line-height: 1.2; white-space: nowrap;">
-                                    Expert Team</h5>
-                                <p style="font-size: 10px; color: #64748b; margin: 0; white-space: nowrap;">Skilled
-                                    Staff</p>
+                            <div class="branch-mini-tile">
+                                <strong style="color: #006DAB;"><i class="fas fa-user-check mr-1"></i> Expert Team</strong>
+                                <span>Skilled Staff</span>
                             </div>
-                        </div>
-
-                        <div style="display: flex; align-items: center; gap: 6px;">
-                            <div
-                                style="width: 30px; height: 30px; border-radius: 50%; background: #ecfdf5; color: #046a38; border: 1px solid #a7f3d0; display: flex; align-items: center; justify-content: center; font-size: 12px; flex-shrink: 0;">
-                                <i class="fas fa-bullseye"></i>
-                            </div>
-                            <div>
-                                <h5
-                                    style="font-size: 11px; font-weight: 700; color: #0f172a; margin: 0; line-height: 1.2; white-space: nowrap;">
-                                    Client Satisfaction</h5>
-                                <p style="font-size: 10px; color: #64748b; margin: 0; white-space: nowrap;">Our Priority
-                                </p>
+                            <div class="branch-mini-tile">
+                                <strong style="color: #E76028;"><i class="fas fa-bullseye mr-1"></i> Satisfaction</strong>
+                                <span>Our Priority</span>
                             </div>
                         </div>
                     </div>
                 </div>
-
-                <!-- Mobile & Tablet Wrapped Image Card (Visually Below Text on Screens < 992px) -->
-                <div class="col-lg-7 col-md-12 d-lg-none mt-4">
-                    <div
-                        style="background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(12px); border: 1px solid #bbf7d0; border-radius: 20px; padding: 18px; box-shadow: 0 12px 30px rgba(4, 106, 56, 0.08); text-align: center;">
-                        <img src="<?= base_url('public/assets/images/gorakhpur_hero_dashboard.png') ?>"
-                            alt="DigiCoders Gorakhpur IT Services"
-                            style="max-height: 280px; width: auto; max-width: 100%; object-fit: contain; border-radius: 12px; filter: drop-shadow(0 10px 25px rgba(0,0,0,0.08));" />
-                    </div>
-                </div>
-
             </div>
         </div>
     </section>
@@ -1557,7 +1640,8 @@
                                         alt="<?= htmlspecialchars($member['name'], ENT_QUOTES) ?>" loading="lazy" />
                                 </div>
                                 <h5 class="team-name" title="<?= htmlspecialchars($member['name'], ENT_QUOTES) ?>">
-                                    <?= htmlspecialchars($member['name']) ?></h5>
+                                    <?= htmlspecialchars($member['name']) ?>
+                                </h5>
                                 <p class="team-role"><?= htmlspecialchars($member['role']) ?></p>
                             </div>
                         </div>
@@ -1666,7 +1750,7 @@
                 <div class="col-lg-6 col-md-12 mb-4">
                     <div class="gorakhpur-map-card">
                         <iframe class="gorakhpur-map-frame"
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3386.8704010846063!2d83.2713807!3d26.7388471!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399147e74ee92b4f%3A0x4fb76c52161857f!2sDigiCoders%20Technologies%20-%20Gorakhpur!5e1!3m2!1sen!2sin!4v1787641348663!5m2!1sen!2sin"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3386.8704010846063!2d83.2713807!3d26.7388471!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399147e74ee92b4f%3A0x4fb76c52161857f!2sDigiCoders%20Technologies%20-%20Gorakhpur!5e0!3m2!1sen!2sin!4v1787641348663!5m2!1sen!2sin"
                             allowfullscreen="" loading="lazy"></iframe>
                     </div>
                 </div>

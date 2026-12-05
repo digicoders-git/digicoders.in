@@ -79,7 +79,7 @@
                 <div class="menu-title">Manage Service Page</div>
                 &nbsp&nbsp<span class="badge badge-secondary"
                     style="background-color:red; border-radius:5px; padding-right:15px">
-                    <center class="menu-title"><?= $data = $this->db->get('seo_pages')->num_rows(); ?></center>
+                    <center class="menu-title"><?= $this->db->count_all('seo_pages'); ?></center>
                 </span>
             </a>
         </li>
@@ -229,14 +229,10 @@
 
         </li>
         <li>
-            <a href="<?= base_url() ?>Admin/ManageGallery">
+            <a href="<?= base_url() ?>Admin/ManageDynamicGallery">
                 <div class="parent-icon"><i class="bi bi-image-fill"></i>
                 </div>
                 <div class="menu-title">Gallery</div>
-                &nbsp&nbsp<span class="badge badge-secondary"
-                    style="background-color:red; border-radius:5px; padding-right:15px">
-                    <center class="menu-title"><?= $data = $this->db->get('gallery')->num_rows(); ?></center>
-                </span>
             </a>
         </li>
 

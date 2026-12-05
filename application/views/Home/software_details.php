@@ -246,6 +246,15 @@
             document.querySelectorAll('.thumb-img').forEach(el => el.classList.remove('active'));
             element.classList.add('active');
         }
+
+        if (typeof jQuery !== 'undefined' && typeof jQuery.fn.fancybox !== 'undefined') {
+            jQuery('[data-fancybox="gallery"]').fancybox({
+                animationDuration: 120,
+                transitionDuration: 120,
+                buttons: ['zoom', 'close'],
+                loop: true
+            });
+        }
     </script>
 
     <!-- Global Book Demo Modal -->

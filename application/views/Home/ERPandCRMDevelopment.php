@@ -6,6 +6,12 @@
     <meta name="description"
         content="We are a leading ERP CRM Development Company in India offering affordable ERP & CRM Software Customization services.">
     <?php include('include/headerlinks.php') ?>
+    <style>
+        .wrap { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 22px; margin-bottom: 24px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04); transition: all 0.25s ease; height: calc(100% - 24px); }
+        .wrap:hover { border-color: #006DAB; box-shadow: 0 10px 26px rgba(0, 109, 171, 0.12); transform: translateY(-3px); }
+        .wrap .mbr-section-title3 { font-size: 18px !important; color: #0f172a; margin-bottom: 8px; }
+        .wrap .mbr-text { font-size: 14px !important; color: #475569; margin-bottom: 0; }
+    </style>
 </head>
 
 <body>
@@ -178,7 +184,7 @@
             <div class="container">
                 <h5 class="post-title p-2 text-center">Features That We Provide In ERP and CRM</h5><br />
                 <div class="row mbr-justify-content-center">
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/integration.png"
@@ -190,10 +196,11 @@
                                 <p class="mbr-fonts-style text1 mbr-text display-6">Software integration is the process
                                     of bringing together various types of software sub-systems so that they create a
                                     unified single system. Software integration can be required.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img src="<?= base_url('public') ?>/assets/images/other/automation.png"
@@ -208,10 +215,11 @@
                                 <p class="mbr-fonts-style text1 mbr-text display-6">Automation, or Labor-saving
                                     technology is the technology by which a process or procedure is performed with
                                     minimal human assistance.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/analytics.png"
@@ -226,10 +234,11 @@
                                 <p class="mbr-fonts-style text1 mbr-text display-6">Data analysis is a process of
                                     inspecting, cleansing, transforming and modeling data with the goal of discovering
                                     useful information, informing conclusions and supporting decision-making. </p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/content.png"
@@ -242,10 +251,11 @@
                                     information in an organized format for a specific audience and purpose. Although
                                     summaries of reports may be delivered orally, complete reports are almost always.
                                 </p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/crm.png"
@@ -258,10 +268,11 @@
                                 <p class="mbr-fonts-style text1 mbr-text display-6">Customer relationship management is
                                     one of many different approaches that allow a company to manage and analyse its own
                                     interactions with its past potential customers.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/accounting.png"
@@ -273,10 +284,11 @@
                                 <p class="mbr-fonts-style text1 mbr-text display-6">Accounting or accountancy is the
                                     measurement, processing, and communication of financial and non financial
                                     information about economic entities such as businesses and corporations.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/tracking.png"
@@ -291,10 +303,11 @@
                                     that purpose. ... When a GPS tracker for a car is capable of broadcasting its
                                     location, it typically uses the exact same technology that your cell phone does to
                                     make calls or connect to the internet.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/contact.png"
@@ -308,10 +321,11 @@
                                     recording contacts’ details and tracking their interactions with a business. Such
                                     systems have gradually evolved into an aspect of customer relationship management
                                     (CRM) systems, which allow businesses to improve sales.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/tracking.png"
@@ -326,10 +340,11 @@
                                     software and/or process of gathering information about customers interactions
                                     against all levels throughout a business. ... Customer privacy laws must be obeyed
                                     at all stages.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/lead.png"
@@ -342,10 +357,11 @@
                                     methodologies, systems, and practices designed to generate new potential business
                                     clientele, generally operated through a variety of marketing campaigns or programs.
                                 </p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/letter.png"
@@ -358,10 +374,11 @@
                                     connect your email service provider to your own platform and your marketing, sales,
                                     or CRM tools. In doing so, you can sync data and create hybrid, customized systems
                                     that empower your workforce and leverage your technology via a single interface.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/document.png"
@@ -376,10 +393,11 @@
                                     system used to receive, track, manage and store documents and reduce paper. Most are
                                     capable of keeping a record of the various versions created and modified by
                                     different users. In the case of the management of digital documents.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/quote.png"
@@ -394,10 +412,11 @@
                                     management tool are to created quotes in a professional manner, get them into your
                                     clients' hands, track them and follow up, and ultimately, get the client to accept
                                     them.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/automation.png"
@@ -412,6 +431,7 @@
                                     orchestrated and repeatable pattern of activity, enabled by the systematic
                                     organization of resources into processes that transform materials, provide services,
                                     or process information.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>

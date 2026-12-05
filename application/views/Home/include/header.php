@@ -114,6 +114,8 @@ img.lazy, img[loading="lazy"] {
         if (!href || href.startsWith("#") || href.startsWith("javascript:") || href.startsWith("tel:") || href.startsWith("mailto:")) return;
         if (target === "_blank") return;
         if (a.hasAttribute("download")) return;
+        if (a.hasAttribute("data-fancybox") || a.closest("#lightgallery, .lightgallery, .gallery-wrapper")) return;
+        if (/\.(jpg|jpeg|png|gif|webp|svg|pdf)(\?.*)?$/i.test(a.getAttribute("href") || "")) return;
         try {
             var url = new URL(a.href, window.location.origin);
             if (url.origin === window.location.origin && (url.pathname !== window.location.pathname || url.search !== window.location.search)) {
@@ -340,21 +342,7 @@ img.lazy, img[loading="lazy"] {
                             <span>About Company</span>
                         </a>
                         <ul class="submenu">
-                            <li class="has-children">
-                                <a href="<?= base_url() ?>Home/AboutDigiCoders"><span>About Us</span></a>
-                                <ul class="submenu">
-                                    <li><a href="<?= base_url() ?>Home/AboutDigiCoders"><span>About
-                                                DigiCoders</span></a></li>
-                                    <li><a href="<?= base_url() ?>Home/AboutTheDigiCoders"><span>About The
-                                                DigiCoders</span></a></li>
-                                    <li><a href="<?= base_url() ?>Home/AboutDigiCodersTechnologies"><span>About
-                                                DigiCoders Technologies</span></a></li>
-                                    <li><a href="<?= base_url() ?>Home/AboutCodersAdda"><span>About
-                                                CodersAdda</span></a></li>
-                                    <li><a href="<?= base_url() ?>Home/AboutDigitalCoders"><span>About
-                                                DigitalCoders</span></a></li>
-                                </ul>
-                            </li>
+                            <li><a href="<?= base_url() ?>Home/AboutDigiCoders"><span>About DigiCoders</span></a></li>
                             <li><a href="<?= base_url() ?>Home/Leadership"><span>Leadership</span></a></li>
                             <li><a href="<?= base_url() ?>Home/OurExperts"><span>Our Experts</span></a></li>
                             <li><a href="<?= base_url() ?>Home/WhyChooseUs"><span>Why Choose Us</span></a></li>

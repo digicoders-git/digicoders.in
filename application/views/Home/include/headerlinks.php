@@ -57,18 +57,102 @@
 <link rel="stylesheet" href="<?= base_url() ?>public/assets/css/plugins/plugins.min.css">
 <!-- Main Style CSS -->
 <link rel="stylesheet" href="<?= base_url() ?>public/assets/css/style.css">
-<link rel="stylesheet" href="<?= base_url() ?>public/assets/css/CustomStyle.css?v=1.0.5" />
+<link rel="stylesheet" href="<?= base_url() ?>public/assets/css/CustomStyle.css?v=1.1.1" />
 <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,700&display=swap" rel="stylesheet" />
 <link href="https://cdnjs.cloudflare.com/ajax/libs/sweetalert/1.1.3/sweetalert.min.css" rel="stylesheet" />
 <link href="<?= base_url('public/assets') ?>/Mycss/ExternalCss.css" rel="stylesheet" />
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/izitoast/1.4.0/css/iziToast.min.css"
     integrity="sha512-O03ntXoVqaGUTAeAmvQ2YSzkCvclZEcPQu1eqloPaHfJ5RuNGiS4l+3duaidD801P50J28EHyonCV06CUlTSag=="
     crossorigin="anonymous" referrerpolicy="no-referrer" />
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
 <style>
     .parsley-required {
         color: red;
+    }
+
+    html, body {
+        overflow-x: hidden !important;
+        max-width: 100% !important;
+    }
+
+    @media (max-width: 767px) {
+        html, body {
+            scrollbar-width: none !important;
+            -ms-overflow-style: none !important;
+        }
+        html::-webkit-scrollbar, body::-webkit-scrollbar {
+            display: none !important;
+            width: 0 !important;
+            height: 0 !important;
+        }
+    }
+
+    .blog-pages-wrapper .col-lg-8 img {
+        max-width: 100%;
+        height: auto !important;
+        object-fit: contain;
+        border-radius: 8px;
+    }
+
+    .wrap .ico-wrap {
+        flex-shrink: 0 !important;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .wrap .ico-wrap img.marketing-icon {
+        width: 64px !important;
+        height: 64px !important;
+        min-width: 64px !important;
+        object-fit: contain !important;
+    }
+
+    .wrap-actions {
+        display: flex;
+        gap: 8px;
+        margin-top: 14px;
+        padding-top: 12px;
+        border-top: 1px dashed #e2e8f0;
+    }
+
+    .wrap-btn-wa, .wrap-btn-call {
+        flex: 1;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        padding: 7px 10px;
+        border-radius: 6px;
+        font-size: 12.5px;
+        font-weight: 600;
+        text-decoration: none !important;
+        transition: all 0.2s ease;
+    }
+
+    .wrap-btn-wa {
+        background: #e8f8f0;
+        color: #00964C;
+        border: 1px solid #b7ebcf;
+    }
+
+    .wrap-btn-wa:hover {
+        background: #00964C;
+        color: #ffffff;
+    }
+
+    .wrap-btn-call {
+        background: #eaf4fc;
+        color: #006DAB;
+        border: 1px solid #bdddf5;
+    }
+
+    .wrap-btn-call:hover {
+        background: #006DAB;
+        color: #ffffff;
     }
 </style>
 

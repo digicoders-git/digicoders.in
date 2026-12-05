@@ -2,11 +2,197 @@
 <html lang="en">
 
 <head>
-    <title>About us | Best IT Company in Lucknow - DigiCoders</title>
-
+    <title>About Us | Best IT Company in Lucknow - DigiCoders</title>
     <meta name="description"
-        content="We provide end-to-end web application solutions. Contact us for web development and internet marketing services in Lucknow, India, UP.">
+        content="We provide end-to-end web, software, and mobile app solutions. Contact DigiCoders Technologies in Lucknow, Kanpur, and Gorakhpur.">
     <?php include('include/headerlinks.php') ?>
+    <style>
+        .ab-section {
+            padding: 64px 0;
+        }
+
+        .ab-section--gray {
+            background: #f8fafc;
+        }
+
+        .ab-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #eff6ff;
+            color: #086AD8;
+            border: 1px solid #bfdbfe;
+            font-size: 12.5px;
+            font-weight: 700;
+            padding: 5px 14px;
+            border-radius: 999px;
+            margin-bottom: 12px;
+        }
+
+        .ab-badge--green {
+            background: #ecfdf5;
+            color: #046a38;
+            border-color: #bbf7d0;
+        }
+
+        .ab-heading {
+            font-size: 32px;
+            font-weight: 800;
+            color: #0f172a;
+            line-height: 1.28;
+            margin-bottom: 12px;
+        }
+
+        .ab-heading span {
+            color: #086AD8;
+        }
+
+        .ab-exp-card {
+            background: linear-gradient(135deg, #f8fafc 0%, #eff6ff 100%);
+            border: 1px solid #dbeafe;
+            border-radius: 20px;
+            padding: 32px;
+            height: 100%;
+            box-shadow: 0 12px 30px rgba(15, 23, 42, 0.05);
+        }
+
+        .ab-exp-num {
+            font-size: 56px;
+            font-weight: 900;
+            color: #086AD8;
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .ab-best-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            overflow: hidden;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+        }
+
+        .ab-best-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 18px 36px rgba(8, 106, 216, 0.12);
+            border-color: #93c5fd;
+        }
+
+        .ab-best-img {
+            height: 200px;
+            background: #f1f5f9;
+            overflow: hidden;
+        }
+
+        .ab-best-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.35s ease;
+        }
+
+        .ab-best-card:hover .ab-best-img img {
+            transform: scale(1.04);
+        }
+
+        .ab-best-body {
+            padding: 18px 20px;
+            text-align: center;
+        }
+
+        .ab-best-body h5 {
+            font-size: 17px;
+            font-weight: 700;
+            color: #0f172a;
+            margin: 0;
+        }
+
+        .ab-strategy-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 26px 24px;
+            height: 100%;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+            transition: transform 0.25s ease, border-color 0.25s ease;
+        }
+
+        .ab-strategy-card:hover {
+            transform: translateY(-4px);
+            border-color: #93c5fd;
+        }
+
+        .ab-strategy-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background: #eff6ff;
+            color: #086AD8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            margin-bottom: 14px;
+        }
+
+        .ab-strategy-icon--green {
+            background: #ecfdf5;
+            color: #046a38;
+        }
+
+        .ab-stats-band {
+            background: linear-gradient(135deg, #086AD8 0%, #0653ad 100%);
+            padding: 48px 0;
+            color: #ffffff;
+        }
+
+        .ab-stat-box {
+            text-align: center;
+            padding: 12px 8px;
+        }
+
+        .ab-stat-num {
+            font-size: 36px;
+            font-weight: 900;
+            color: #ffffff;
+            line-height: 1.15;
+            margin-bottom: 6px;
+        }
+
+        .ab-stat-label {
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.9);
+            margin: 0;
+        }
+
+        .ab-cta-strip {
+            background: #f0fdf4;
+            border-top: 1px solid #bbf7d0;
+            padding: 48px 0;
+            text-align: center;
+        }
+
+        @media (max-width: 767.98px) {
+            .ab-section {
+                padding: 42px 0;
+            }
+
+            .ab-heading {
+                font-size: 24px;
+            }
+
+            .ab-exp-num {
+                font-size: 42px;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -19,355 +205,95 @@
                 <div class="col-12">
                     <div class="breadcrumb_box text-center">
                         <h2 class="breadcrumb-title">About DigiCoders</h2>
-                        <!-- breadcrumb-list start -->
                         <ul class="breadcrumb-list">
                             <li class="breadcrumb-item"><a href="<?= base_url() ?>">Home</a></li>
                             <li class="breadcrumb-item active">About DigiCoders</li>
                         </ul>
-                        <!-- breadcrumb-list end -->
                     </div>
                 </div>
             </div>
         </div>
     </div>
     <!-- breadcrumb-area end -->
-    <!--===========  feature-large-images-wrapper  Start =============-->
-    <div class="feature-large-images-wrapper section-space--ptb_20">
+
+    <!-- Overview & Experience Section -->
+    <section class="ab-section bg-white">
         <div class="container">
-
-            <div class="row">
-                <div class="col-lg-12">
-                    <!-- section-title-wrap Start -->
-                    <div class="section-title-wrap text-center section-space--mb_60">
-
-                        <h3 class="heading">We have been worked so hard to share <br /> the joy of achieving <span
-                                class="text-color-primary"> glorious moments</span> & climbed <br /> up <span
-                                class="text-color-primary">the top</span></h3>
-                    </div>
-                    <!-- section-title-wrap Start -->
-                </div>
+            <div class="text-center mb-5">
+                <span class="ab-badge"><i class="fas fa-building"></i> Who We Are</span>
+                <h1 class="ab-heading">
+                    We have worked hard to share the joy of achieving <span>glorious moments</span> &amp; climbed up <span>the top</span>
+                </h1>
             </div>
 
-            <div class="cybersecurity-about-box">
-                <div class="row">
-                    <div class="col-lg-5 offset-lg-1">
-                        <div class="modern-number-01 number-two">
-                            <h2 class="heading  mr-5"><span class="mark-text">11+</span>Year Team Experience</h2>
-                            <h5 class="heading mt-30">We’ve developed more than 1300+ projects for 1200+ clients in our
-                                <span class="text-color-primary"> 8+ Year. </span> Sacrifices are made up with success.
-                            </h5>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-5 ml-auto">
-                        <div class="faq-wrapper">
-                            <div id="accordion">
-                                <div class="card">
-                                    <div class="card-header" id="headingOne">
-                                        <h5 class="mb-0">
-                                            <button class="btn-link" data-toggle="collapse" data-target="#collapseOne"
-                                                aria-expanded="true" aria-controls="collapseOne">
-                                                How can we help your business? <span>
-                                                    <i class="fas fa-chevron-down"></i>
-                                                    <i class="fas fa-chevron-up"></i>
-                                                </span>
-                                            </button>
-                                        </h5>
-                                    </div>
-
-                                    <div id="collapseOne" class="show" aria-labelledby="headingOne"
-                                        data-parent="#accordion">
-                                        <div class="card-body">
-                                            <p>Through our innovative team and technology expert team, we can put your
-                                                business online and can help you to reach more customers to grow your
-                                                business, we know how to use technology to change people's life. </p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="card">
-                                    <div class="card-header" id="headingTwo">
-                                        <h5 class="mb-0">
-                                            <button class="btn-link collapsed" data-toggle="collapse"
-                                                data-target="#collapseTwo" aria-expanded="false"
-                                                aria-controls="collapseTwo">
-                                                What are the advantages of DigiCoders?<span>
-                                                    <i class="fas fa-chevron-down"></i>
-                                                    <i class="fas fa-chevron-up"></i>
-                                                </span>
-                                            </button>
-                                        </h5>
-                                    </div>
-                                    <div id="collapseTwo" class="collapse" aria-labelledby="headingTwo"
-                                        data-parent="#accordion">
-                                        <div class="card-body">
-                                            <p>We have the young and energetic team with most innovative ideas to
-                                                implement your idea into reality, We at DigiCoders, belieave in that
-                                                client satisfaction is the key to success, we provide 24x7 technical
-                                                support.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="card">
-                                    <div class="card-header" id="headingThree">
-                                        <h5 class="mb-0">
-                                            <button class="btn-link collapsed" data-toggle="collapse"
-                                                data-target="#collapseThree" aria-expanded="false"
-                                                aria-controls="collapseThree">
-                                                How working process is simplified? <span>
-                                                    <i class="fas fa-chevron-down"></i>
-                                                    <i class="fas fa-chevron-up"></i>
-                                                </span>
-                                            </button>
-                                        </h5>
-                                    </div>
-                                    <div id="collapseThree" class="collapse" aria-labelledby="headingThree"
-                                        data-parent="#accordion">
-                                        <div class="card-body">
-                                            <p>We have an experienced team in its 11+ year to help you in implementing
-                                                your idea. We analyse, design, develop, test and deploy your
-                                                requirement. </p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                        </div>
+            <div class="row align-items-stretch">
+                <div class="col-lg-5 mb-4 mb-lg-0">
+                    <div class="ab-exp-card">
+                        <div class="ab-exp-num">11+</div>
+                        <h3 style="font-size: 22px; font-weight: 800; color: #0f172a; margin-bottom: 14px;">Year Team Experience</h3>
+                        <p style="font-size: 15.5px; color: #334155; line-height: 1.7; margin-bottom: 18px;">
+                            We’ve developed more than <strong>1300+ projects</strong> for <strong>1200+ clients</strong> in our <span style="color: #086AD8; font-weight: 700;">8+ Year</span> journey. Sacrifices and dedication are what build lasting success.
+                        </p>
+                        <a href="<?= base_url('Home/ContactUs') ?>" class="ht-btn ht-btn-md">Talk to Our Team</a>
                     </div>
                 </div>
-            </div>
 
-        </div>
-    </div>
-    <!--===========  feature-large-images-wrapper  End =============-->
-    <!--===========  feature-large-images-wrapper  Start =============-->
-    <div class="feature-large-images-wrapper bg-gray section-space--ptb_100">
-        <div class="container">
+                <div class="col-lg-7">
+                    <div class="faq-wrapper">
+                        <div id="accordion">
+                            <div class="card">
+                                <div class="card-header" id="headingOne">
+                                    <h5 class="mb-0">
+                                        <button class="btn-link" data-toggle="collapse" data-target="#collapseOne"
+                                            aria-expanded="true" aria-controls="collapseOne">
+                                            How can we help your business? <span>
+                                                <i class="fas fa-chevron-down"></i>
+                                                <i class="fas fa-chevron-up"></i>
+                                            </span>
+                                        </button>
+                                    </h5>
+                                </div>
+                                <div id="collapseOne" class="show" aria-labelledby="headingOne" data-parent="#accordion">
+                                    <div class="card-body">
+                                        <p>Through our innovative and technology-expert team, we put your business online and help you reach more customers to grow faster using modern web, software, and mobile solutions.</p>
+                                    </div>
+                                </div>
+                            </div>
 
-            <div class="row">
-                <div class="col-lg-12">
-                    <!-- section-title-wrap Start -->
-                    <div class="section-title-wrap text-center section-space--mb_30">
-                        <h6 class="section-sub-title mb-20">Hire us, why not?</h6>
-                        <h3 class="heading">How we claim to<span class="text-color-primary"> best?</span></h3>
-                    </div>
-                    <!-- section-title-wrap Start -->
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <div class="row">
-                        <div class="col-lg-4 col-md-6 wow move-up">
-                            <!-- ht-box-icon Start -->
-                            <div class="ht-large-box-images style-03">
-                                <div class="large-image-box">
-                                    <div class="box-image">
-                                        <div class="default-image">
-                                            <img class="lazy img-fluid aboutdigicoders-img"
-                                                src="<?= base_url('public') ?>/assets/images/loader1.jpg"
-                                                data-src="<?= base_url('public') ?>/assets/images/WhoWeAre.jpg"
-                                                alt="Better Team">
-                                        </div>
-                                    </div>
-                                    <div class="content pb-20">
-                                        <h5 class="heading">Better Team</h5>
+                            <div class="card">
+                                <div class="card-header" id="headingTwo">
+                                    <h5 class="mb-0">
+                                        <button class="btn-link collapsed" data-toggle="collapse" data-target="#collapseTwo"
+                                            aria-expanded="false" aria-controls="collapseTwo">
+                                            What are the advantages of DigiCoders? <span>
+                                                <i class="fas fa-chevron-down"></i>
+                                                <i class="fas fa-chevron-up"></i>
+                                            </span>
+                                        </button>
+                                    </h5>
+                                </div>
+                                <div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#accordion">
+                                    <div class="card-body">
+                                        <p>We have a young, energetic team with innovative ideas to turn your vision into reality. At DigiCoders, client satisfaction is the key to success, backed by responsive 24x7 technical support.</p>
                                     </div>
                                 </div>
                             </div>
-                            <!-- ht-box-icon End -->
-                        </div>
-                        <div class="col-lg-4 col-md-6 wow move-up">
-                            <!-- ht-box-icon Start -->
-                            <div class="ht-large-box-images style-03">
-                                <div class="large-image-box">
-                                    <div class="box-image">
-                                        <div class="default-image">
-                                            <img class="lazy aboutdigicoders-img"
-                                                data-src="<?= base_url('public') ?>/assets/images/other/customer-satisfaction.jpg"
-                                                src="<?= base_url('public') ?>/assets/images/loader1.jpg"
-                                                alt="Client Satisfaction">
-                                        </div>
-                                    </div>
-                                    <div class="content pb-20">
-                                        <h5 class="heading">Client Satisfaction</h5>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- ht-box-icon End -->
-                        </div>
-                        <div class="col-lg-4 col-md-6 wow move-up">
-                            <!-- ht-box-icon Start -->
-                            <div class="ht-large-box-images style-03">
-                                <div class="large-image-box">
-                                    <div class="box-image">
-                                        <div class="default-image">
-                                            <img class="lazy aboutdigicoders-img"
-                                                src="<?= base_url('public') ?>/assets/images/loader1.jpg"
-                                                data-src="<?= base_url('public') ?>/assets/images/other/best-price.jpg"
-                                                alt="Affordable Price">
-                                        </div>
-                                    </div>
-                                    <div class="content pb-20">
-                                        <h5 class="heading">Affordable Price</h5>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- ht-box-icon End -->
-                        </div>
-                        <div class="col-lg-4 col-md-6 wow move-up">
-                            <!-- ht-box-icon Start -->
-                            <div class="ht-large-box-images style-03">
-                                <div class="large-image-box">
-                                    <div class="box-image">
-                                        <div class="default-image">
-                                            <img class="img-fluid lazy aboutdigicoders-img"
-                                                src="<?= base_url('public') ?>/assets/images/loader1.jpg"
-                                                data-src="<?= base_url('public') ?>/assets/images/other/delservice.png"
-                                                alt="Quick Delivery">
-                                        </div>
-                                    </div>
-                                    <div class="content pb-20">
-                                        <h5 class="heading">Quick Delivery</h5>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- ht-box-icon End -->
-                        </div>
-                        <div class="col-lg-4 col-md-6 wow move-up">
-                            <!-- ht-box-icon Start -->
-                            <div class="ht-large-box-images style-03">
-                                <div class="large-image-box">
-                                    <div class="box-image">
-                                        <div class="default-image">
-                                            <img data-src="<?= base_url('public') ?>/assets/images/other/24x7-support.png"
-                                                src="<?= base_url('public') ?>/assets/images/loader1.jpg"
-                                                class="lazy aboutdigicoders-img" alt="Support">
-                                        </div><br /><br />
-                                    </div>
-                                    <div class="content pb-20">
-                                        <h5 class="heading">24*7 Support</h5>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- ht-box-icon End -->
-                        </div>
-                        <div class="col-lg-4 col-md-6 wow move-up">
-                            <!-- ht-box-icon Start -->
-                            <div class="ht-large-box-images style-03">
-                                <div class="large-image-box">
-                                    <div class="box-image">
-                                        <div class="default-image">
-                                            <img data-src="<?= base_url('public') ?>/assets/images/other/budget-services.jpg"
-                                                src="<?= base_url('public') ?>/assets/images/loader1.jpg"
-                                                class="lazy aboutdigicoders-img" alt="Less budget more features">
-                                        </div>
-                                    </div>
-                                    <div class="content pb-20">
-                                        <h5 class="heading">Less budget more features</h5>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- ht-box-icon End -->
-                        </div>
-                    </div>
-                    <div class="section-under-heading text-center section-space--mt_20">Challenges are just
-                        opportunities in disguise <a href="<?= base_url() ?>/Home/ContactUs">Take the challenge!</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
 
-    <!--===========  feature-icon-wrapper  Start =============-->
-    <div class="feature-icon-wrapper section-space--pb_80 section-space--pt_80 border-bottom">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="feature-list__three">
-                        <div class="row">
-                            <div class="col-lg-6">
-                                <div class="grid-item animate">
-                                    <div class="ht-box-icon style-03">
-                                        <div class="icon-box-wrap">
-                                            <div class="content-header">
-                                                <div class="icon">
-                                                    <i class="fal fa-life-ring"></i>
-                                                </div>
-                                                <h5 class="heading">
-                                                    Market & Product Strategy
-                                                </h5>
-                                            </div>
-                                            <div class="content">
-                                                <div class="text text-justify">The product strategy enables you to focus
-                                                    on a specific target market and feature set, instead of trying to be
-                                                    everything to everyone.</div>
-                                            </div>
-                                        </div>
-                                    </div>
+                            <div class="card">
+                                <div class="card-header" id="headingThree">
+                                    <h5 class="mb-0">
+                                        <button class="btn-link collapsed" data-toggle="collapse" data-target="#collapseThree"
+                                            aria-expanded="false" aria-controls="collapseThree">
+                                            How is our working process simplified? <span>
+                                                <i class="fas fa-chevron-down"></i>
+                                                <i class="fas fa-chevron-up"></i>
+                                            </span>
+                                        </button>
+                                    </h5>
                                 </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="grid-item animate">
-                                    <div class="ht-box-icon style-03">
-                                        <div class="icon-box-wrap">
-                                            <div class="content-header">
-                                                <div class="icon">
-                                                    <i class="fal fa-lock-alt"></i>
-                                                </div>
-                                                <h5 class="heading">
-                                                    Outcome-Based Segmentation
-                                                </h5>
-                                            </div>
-                                            <div class="content">
-                                                <div class="text text-justify">Our methodology works because it is
-                                                    focused on understanding the “JOB” the customer is trying to get
-                                                    done and uses the customer’s unmet desired outcomes.</div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="grid-item animate">
-                                    <div class="ht-box-icon style-03">
-                                        <div class="icon-box-wrap">
-                                            <div class="content-header">
-                                                <div class="icon">
-                                                    <i class="fal fa-globe"></i>
-                                                </div>
-                                                <h5 class="heading">
-                                                    Customer Need Discovery
-                                                </h5>
-                                            </div>
-                                            <div class="content">
-                                                <div class="text text-justify">This first step is called “customer
-                                                    discovery,” and its primary objective is to identify your first
-                                                    customers. This is done by taking your main assumptions about who
-                                                    your customer is.</div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="grid-item animate">
-                                    <div class="ht-box-icon style-03">
-                                        <div class="icon-box-wrap">
-                                            <div class="content-header">
-                                                <div class="icon">
-                                                    <i class="fal fa-medal"></i>
-                                                </div>
-                                                <h5 class="heading">
-                                                    Competitive Analysis
-                                                </h5>
-                                            </div>
-                                            <div class="content">
-                                                <div class="text text-justify">Identifying your competitors and
-                                                    evaluating their strategies to determine their strengths and
-                                                    weaknesses relative to those of your own product or service. A
-                                                    competitive analysis is a critical part of your company marketing
-                                                    plan.</div>
-                                            </div>
-                                        </div>
+                                <div id="collapseThree" class="collapse" aria-labelledby="headingThree" data-parent="#accordion">
+                                    <div class="card-body">
+                                        <p>We have an experienced team in its 11+ year to help implement your idea. We analyse, design, develop, test, and deploy your requirement smoothly.</p>
                                     </div>
                                 </div>
                             </div>
@@ -376,127 +302,195 @@
                 </div>
             </div>
         </div>
-    </div>
-    <!--===========  feature-icon-wrapper  End =============-->
-    <!--=========== fun fact Wrapper Start ==========-->
-    <div class="fun-fact-wrapper bg-theme-default section-space--pb_30 section-space--pt_60">
+    </section>
+
+    <!-- How We Claim to Be Best -->
+    <section class="ab-section ab-section--gray">
         <div class="container">
+            <div class="text-center mb-5">
+                <span class="ab-badge ab-badge--green"><i class="fas fa-award"></i> Hire Us, Why Not?</span>
+                <h2 class="ab-heading">How we claim to be <span>best?</span></h2>
+            </div>
+
             <div class="row">
-                <div class="col-md-3 col-sm-6 wow move-up">
-                    <div class="fun-fact--two text-center">
-                        <div class="fun-fact__count"><span class="counter">1200</span>+</div>
-                        <h6 class="fun-fact__text">Happy Clients</h6>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="ab-best-card">
+                        <div class="ab-best-img">
+                            <img class="lazy img-fluid" src="<?= base_url('public') ?>/assets/images/loader1.jpg"
+                                data-src="<?= base_url('public') ?>/assets/images/WhoWeAre.jpg" alt="Better Team">
+                        </div>
+                        <div class="ab-best-body">
+                            <h5>Better Team</h5>
+                        </div>
                     </div>
                 </div>
-                <div class="col-md-3 col-sm-6 wow move-up">
-                    <div class="fun-fact--two text-center">
-                        <div class="fun-fact__count"><span class="counter">1300</span>+</div>
-                        <h6 class="fun-fact__text">Finished Projects</h6>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="ab-best-card">
+                        <div class="ab-best-img">
+                            <img class="lazy img-fluid" src="<?= base_url('public') ?>/assets/images/loader1.jpg"
+                                data-src="<?= base_url('public') ?>/assets/images/other/customer-satisfaction.jpg" alt="Client Satisfaction">
+                        </div>
+                        <div class="ab-best-body">
+                            <h5>Client Satisfaction</h5>
+                        </div>
                     </div>
                 </div>
-                <div class="col-md-3 col-sm-6 wow move-up">
-                    <div class="fun-fact--two text-center">
-                        <div class="fun-fact__count"><span class="counter">8</span>th Year</div>
-                        <h6 class="fun-fact__text">Company Experience</h6>
+
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="ab-best-card">
+                        <div class="ab-best-img">
+                            <img class="lazy img-fluid" src="<?= base_url('public') ?>/assets/images/loader1.jpg"
+                                data-src="<?= base_url('public') ?>/assets/images/other/best-price.jpg" alt="Affordable Price">
+                        </div>
+                        <div class="ab-best-body">
+                            <h5>Affordable Price</h5>
+                        </div>
                     </div>
                 </div>
-                <div class="col-md-3 col-sm-6 wow move-up">
-                    <div class="fun-fact--two text-center">
-                        <div class="fun-fact__count"><span class="counter">11</span>th Year</div>
-                        <h6 class="fun-fact__text">Team Experience</h6>
+
+                <div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+                    <div class="ab-best-card">
+                        <div class="ab-best-img">
+                            <img class="lazy img-fluid" src="<?= base_url('public') ?>/assets/images/loader1.jpg"
+                                data-src="<?= base_url('public') ?>/assets/images/other/delservice.png" alt="Quick Delivery">
+                        </div>
+                        <div class="ab-best-body">
+                            <h5>Quick Delivery</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
+                    <div class="ab-best-card">
+                        <div class="ab-best-img">
+                            <img class="lazy img-fluid" src="<?= base_url('public') ?>/assets/images/loader1.jpg"
+                                data-src="<?= base_url('public') ?>/assets/images/other/24x7-support.png" alt="24*7 Support">
+                        </div>
+                        <div class="ab-best-body">
+                            <h5>24*7 Support</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="ab-best-card">
+                        <div class="ab-best-img">
+                            <img class="lazy img-fluid" src="<?= base_url('public') ?>/assets/images/loader1.jpg"
+                                data-src="<?= base_url('public') ?>/assets/images/other/budget-services.jpg" alt="Less budget more features">
+                        </div>
+                        <div class="ab-best-body">
+                            <h5>Less budget more features</h5>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
-    <!--=========== fun fact Wrapper End ==========-->
-    <!--============ Contact Us Area Start =================-->
-    <div class="contact-us-area appointment-contact-bg section-space--ptb_100">
+    </section>
+
+    <!-- Strategy & Approach Section -->
+    <section class="ab-section bg-white">
         <div class="container">
+            <div class="text-center mb-5">
+                <span class="ab-badge"><i class="fas fa-chess"></i> Our Methodology</span>
+                <h2 class="ab-heading">Our Strategic <span>Approach</span></h2>
+            </div>
+
             <div class="row">
-                <div class="col-lg-12">
-                    <div class="contact-title section-space--mb_50">
-                        <h3 class="mb-20">Need a hand?</h3>
-                        <p class="sub-title">Reach out to the most reliable IT services.</p>
+                <div class="col-lg-6 mb-4">
+                    <div class="ab-strategy-card">
+                        <div class="ab-strategy-icon"><i class="fal fa-life-ring"></i></div>
+                        <h4 style="font-size: 19px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">Market &amp; Product Strategy</h4>
+                        <p style="font-size: 14.5px; color: #475569; line-height: 1.65; margin: 0;">
+                            The product strategy enables you to focus on a specific target market and feature set, instead of trying to be everything to everyone.
+                        </p>
                     </div>
                 </div>
-            </div>
-            <div class="row">
+
+                <div class="col-lg-6 mb-4">
+                    <div class="ab-strategy-card">
+                        <div class="ab-strategy-icon ab-strategy-icon--green"><i class="fal fa-lock-alt"></i></div>
+                        <h4 style="font-size: 19px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">Outcome-Based Segmentation</h4>
+                        <p style="font-size: 14.5px; color: #475569; line-height: 1.65; margin: 0;">
+                            Our methodology works because it is focused on understanding the job the customer is trying to get done and uses the customer’s unmet desired outcomes.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="ab-strategy-card">
+                        <div class="ab-strategy-icon"><i class="fal fa-globe"></i></div>
+                        <h4 style="font-size: 19px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">Customer Need Discovery</h4>
+                        <p style="font-size: 14.5px; color: #475569; line-height: 1.65; margin: 0;">
+                            Its primary objective is to identify your ideal customers by validating core assumptions about who your customer is and what they need most.
+                        </p>
+                    </div>
+                </div>
+
                 <div class="col-lg-6">
-                    <div class="contact-form-wrap">
-                        <form id="contact" action="<?= base_url() ?>Home/SubmitForm/contactForm" method="post">
-                            <?php
-                            $csrf = array(
-                                'name' => $this->security->get_csrf_token_name(),
-                                'hash' => $this->security->get_csrf_hash()
-                            );
-                            ?>
-                            <input type="hidden" name="<?= $csrf['name']; ?>" value="<?= $csrf['hash']; ?>"   />
-
-                            <div class="contact-form">
-                                <div class="contact-input">
-                                    <div class="contact-inner">
-                                        <input name="Name" required="required" type="text" placeholder="Name *">
-                                    </div>
-                                    <div class="contact-inner">
-                                        <input name="Email" required="required" type="email" placeholder="Email *">
-                                    </div>
-                                </div>
-                                <div class="contact-inner contact-message">
-                                    <input name="Mobile" required="required" type="text" placeholder="Mobile Number *">
-                                </div>
-                                <div class="contact-select">
-                                    <div class="form-item contact-inner">
-                                        <span class="inquiry">
-                                            <select name="Enquiry" required="required" class="select-item">
-                                                <option value="">Your Enquiry for</option>
-                                                <option>For Website Development</option>
-                                                <option>For Software Development</option>
-                                                <option>For Mobile Application Development</option>
-                                                <option>For Graphics Designing</option>
-                                                <option>For Digital Marketing</option>
-                                                <option>For Domain &amp; Hosting</option>
-                                                <option>For ERP &amp; CRM</option>
-                                                <option>For Training Programs</option>
-                                                <option>Any Other</option>
-                                            </select>
-                                        </span>
-                                    </div>
-                                </div>
-                                <div class="contact-inner contact-message">
-                                    <textarea name="Message" placeholder="Please describe what you need."></textarea>
-                                </div>
-                                <div class="submit-btn mt-20">
-                                    <button class="ht-btn ht-btn-md" type="submit">Get a free consultation</button>
-                                    <p class="form-messege"></p>
-                                </div>
-                            </div>
-                        </form>
-                    </div>
-                </div>
-                <div class="col-lg-5 ml-auto">
-                    <div class="contact-info-three text-left">
-                        <h6 class="heading font-weight--reguler">Reach out now!</h6>
-                        <h3 class="call-us"><a href="tel:9198483820">(+91) 9198483820</a></h3>
-                        <div class="text">Start the collaboration with us while figuring out the best solution based on
-                            your needs.</div>
-                        <div class="location-button mt-60">
-                            <a href="https://g.page/DigiCodersTech" target="_blank" class="location-text-button"><span
-                                    class="button-icon"></span> <span class="button-text">View on Google map</span></a>
-                        </div>
+                    <div class="ab-strategy-card">
+                        <div class="ab-strategy-icon ab-strategy-icon--green"><i class="fal fa-medal"></i></div>
+                        <h4 style="font-size: 19px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">Competitive Analysis</h4>
+                        <p style="font-size: 14.5px; color: #475569; line-height: 1.65; margin: 0;">
+                            Identifying your competitors and evaluating their strategies to determine strengths and weaknesses relative to your own product or service.
+                        </p>
                     </div>
                 </div>
             </div>
         </div>
-    </div>
-    <!--============ Contact Us Area End =================-->
-    <script src="https://apps.elfsight.com/p/platform.js" defer></script>
-    <div class="elfsight-app-9058f9e3-ce63-4a3b-9c03-8ce7502bec76"></div>
+    </section>
 
+    <!-- Stats Band -->
+    <section class="ab-stats-band">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 col-6">
+                    <div class="ab-stat-box">
+                        <div class="ab-stat-num"><span class="counter">1200</span>+</div>
+                        <p class="ab-stat-label">Happy Clients</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="ab-stat-box">
+                        <div class="ab-stat-num"><span class="counter">1300</span>+</div>
+                        <p class="ab-stat-label">Finished Projects</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="ab-stat-box">
+                        <div class="ab-stat-num"><span class="counter">8</span>th Year</div>
+                        <p class="ab-stat-label">Company Experience</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="ab-stat-box">
+                        <div class="ab-stat-num"><span class="counter">11</span>th Year</div>
+                        <p class="ab-stat-label">Team Experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-
-
-
+    <!-- Clean CTA Strip -->
+    <section class="ab-cta-strip">
+        <div class="container">
+            <h3 style="font-size: 26px; font-weight: 800; color: #0f172a; margin-bottom: 10px;">
+                Ready to Build Your Next Digital Solution?
+            </h3>
+            <p style="font-size: 15px; color: #475569; margin-bottom: 22px;">
+                Challenges are just opportunities in disguise. Let's discuss your project today.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center" style="gap: 12px;">
+                <button type="button" data-toggle="modal" data-target="#exampleModal" class="ht-btn ht-btn-md">
+                    Request Call Back
+                </button>
+                <a href="tel:+919198483820" class="ht-btn ht-btn-md" style="background: #dc2626; border-color: #dc2626; color: #ffffff !important;">
+                    <i class="fas fa-phone-alt mr-2"></i> Call +91 9198483820
+                </a>
+            </div>
+        </div>
+    </section>
 
     <?php include('include/jslinks.php') ?>
     <?php include('include/footer.php') ?>

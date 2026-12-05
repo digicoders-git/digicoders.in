@@ -375,195 +375,91 @@
         </div> -->
         <!--====================  Conact us info End  ====================-->
 
-        <!--====================  Teams Contact Section Start ====================-->
-        <div class="teams-contact-section">
-            <div class="container">
-                <div class="section-title">
-                    <h2>Contact Our Teams Directly</h2>
-                    <p>Connect with our specialized teams for personalized assistance. Each team is dedicated to
-                        providing exceptional support in their respective domains.</p>
+        <!--====================  Branch Locations & Maps Start ====================-->
+        <section class="py-5" style="background: #f8fafc;">
+            <div class="container py-2">
+                <div class="text-center mb-5">
+                    <h2 style="font-size: 32px; font-weight: 800; color: #0f172a; margin-bottom: 10px;">
+                        Our <span style="color: #086AD8;">Branch Offices</span>
+                    </h2>
+                    <p style="font-size: 15.5px; color: #64748b; max-width: 660px; margin: 0 auto;">
+                        Visit our offices or call directly to connect with our Lucknow, Kanpur, and Gorakhpur teams.
+                    </p>
                 </div>
 
-                <div class="row">
-                    <div class="container">
-                        <div class="teams-grid">
-                            <!-- Sales Team Card -->
-                            <div class="team-card">
-                                <div class="team-header">Sales Team</div>
-                                <div class="team-banner">
-                                    <div class="banner-bg sales"></div>
-                                    <div class="banner-content">
-                                        <div class="team-title">DigiCoders</div>
-                                        <div class="team-subtitle sales">Sales Team</div>
-                                    </div>
-                                    <div class="banner-image">
-                                        <i class="fas fa-chart-line"></i>
-                                    </div>
-                                </div>
-                                <div class="team-contact">
-                                    <div class="contact-column">
-                                        <div class="phone-number">9140967607</div>
-                                        <div class="contact-buttons">
-                                            <a href="https://wa.me/9140967607" class="btn-contact btn-whatsapp">
-                                                <i class="fab fa-whatsapp"></i>
-                                            </a>
-                                            <a href="tel:9140967607" class="btn-contact btn-call">
-                                                <i class="fas fa-phone"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-                                    <div class="contact-column">
-                                        <div class="phone-number">6394296293</div>
-                                        <div class="contact-buttons">
-                                            <a href="https://wa.me/916394296293" class="btn-contact btn-whatsapp">
-                                                <i class="fab fa-whatsapp"></i>
-                                            </a>
-                                            <a href="tel:6394296293" class="btn-contact btn-call">
-                                                <i class="fas fa-phone"></i>
-                                            </a>
-                                        </div>
-                                    </div>
+                <div class="row justify-content-center">
+                    <!-- Lucknow Head Office -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="h-100 d-flex flex-column bg-white" style="border: 1px solid #e2e8f0; border-radius: 6px; overflow: hidden; box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);">
+                            <div class="p-4 flex-grow-1 d-flex flex-column">
+                                <span style="display: inline-block; align-self: flex-start; font-size: 11px; font-weight: 700; color: #086AD8; background: #eff6ff; padding: 4px 12px; border-radius: 999px; margin-bottom: 10px;">HEAD OFFICE</span>
+                                <h4 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 10px;">LUCKNOW HEAD OFFICE</h4>
+                                <p style="font-size: 13.5px; color: #475569; line-height: 1.6; margin-bottom: 16px; flex-grow: 1;">
+                                    <i class="fas fa-map-marker-alt text-success mr-1"></i>
+                                    2nd Floor, B-36, Sector O, Near Ram Ram Bank Chauraha, Aliganj, Lucknow, Uttar Pradesh, 226021
+                                </p>
+                                <div class="d-flex flex-wrap" style="gap: 8px;">
+                                    <a href="tel:+919198483820" class="dg-office-phone-link"><i class="fas fa-phone-alt"></i> 9198483820</a>
+                                    <a href="tel:+919140967607" class="dg-office-phone-link"><i class="fas fa-phone-alt"></i> 9140967607</a>
                                 </div>
                             </div>
+                            <div style="border-top: 1px solid #e2e8f0;">
+                                <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d211.37018978878302!2d80.9493697!3d26.9044997!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399bfd90f852511b%3A0xea3004cdf494ecbb!2sDigiCoders%20Technologies%20Private%20Limited%2C%20Best%20Software%2FWebsite%2FMobile%20App%20Development%20Company%20in%20Lucknow!5e0!3m2!1sen!2sin!4v1785160700575!5m2!1sen!2sin"
+                                    width="100%" height="230" style="border:0; display:block;" allowfullscreen="" loading="lazy"></iframe>
+                            </div>
+                        </div>
+                    </div>
 
-                            <!-- HR Team Card -->
-                            <div class="team-card">
-                                <div class="team-header">HR Team</div>
-                                <div class="team-banner">
-                                    <div class="banner-bg hr"></div>
-                                    <div class="banner-content">
-                                        <div class="team-title">DigiCoders</div>
-                                        <div class="team-subtitle hr">HR Team</div>
-
-                                    </div>
-                                    <div class="banner-image">
-                                        <i class="fas fa-users"></i>
-                                    </div>
-                                </div>
-                                <div class="team-contact">
-                                    <div class="contact-column">
-                                        <div class="phone-number">6394296293</div>
-                                        <div class="contact-buttons">
-                                            <a href="https://wa.me/916394296293" class="btn-contact btn-whatsapp">
-                                                <i class="fab fa-whatsapp"></i>
-                                            </a>
-                                            <a href="tel:6394296293" class="btn-contact btn-call">
-                                                <i class="fas fa-phone"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-                                    <div class="contact-column">
-                                        <div class="phone-number">9198483820</div>
-                                        <div class="contact-buttons">
-                                            <a href="https://wa.me/919198483820" class="btn-contact btn-whatsapp">
-                                                <i class="fab fa-whatsapp"></i>
-                                            </a>
-                                            <a href="tel:9198483820" class="btn-contact btn-call">
-                                                <i class="fas fa-phone"></i>
-                                            </a>
-                                        </div>
-                                    </div>
+                    <!-- Kanpur Office -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="h-100 d-flex flex-column bg-white" style="border: 1px solid #e2e8f0; border-radius: 6px; overflow: hidden; box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);">
+                            <div class="p-4 flex-grow-1 d-flex flex-column">
+                                <span style="display: inline-block; align-self: flex-start; font-size: 11px; font-weight: 700; color: #046a38; background: #ecfdf5; padding: 4px 12px; border-radius: 999px; margin-bottom: 10px;">BRANCH OFFICE</span>
+                                <h4 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 10px;">KANPUR OFFICE</h4>
+                                <p style="font-size: 13.5px; color: #475569; line-height: 1.6; margin-bottom: 16px; flex-grow: 1;">
+                                    <i class="fas fa-map-marker-alt text-success mr-1"></i>
+                                    340, S-BLOCK, NEAR ANNAPOORNA HOSPITAL, SHEHNAI CHAURAHA, YASHODA NAGAR, KANPUR, 208011
+                                </p>
+                                <div class="d-flex flex-wrap" style="gap: 8px;">
+                                    <a href="tel:+919198483820" class="dg-office-phone-link"><i class="fas fa-phone-alt"></i> 9198483820</a>
+                                    <a href="tel:+916394296293" class="dg-office-phone-link"><i class="fas fa-phone-alt"></i> 6394296293</a>
                                 </div>
                             </div>
+                            <div style="border-top: 1px solid #e2e8f0;">
+                                <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3396.6310232277656!2d80.3252139!3d26.4092109!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399c47cc6b1e061f%3A0xc3429fe37a9666a7!2sDigiCoders%20Technologies%20-%20Kanpur!5e0!3m2!1sen!2sin!4v1785050550992!5m2!1sen!2sin"
+                                    width="100%" height="230" style="border:0; display:block;" allowfullscreen="" loading="lazy"></iframe>
+                            </div>
+                        </div>
+                    </div>
 
-                            <!-- Support Team Card -->
-                            <div class="team-card">
-                                <div class="team-header">Support Team</div>
-                                <div class="team-banner">
-                                    <div class="banner-bg support"></div>
-                                    <div class="banner-content">
-                                        <div class="team-title">DigiCoders</div>
-                                        <div class="team-subtitle support">Support Team</div>
-
-                                    </div>
-                                    <div class="banner-image">
-                                        <i class="fas fa-headset"></i>
-                                    </div>
-                                </div>
-                                <div class="team-contact">
-                                    <div class="contact-column">
-                                        <div class="phone-number">9140967607</div>
-                                        <div class="contact-buttons">
-                                            <a href="https://wa.me/9140967607" class="btn-contact btn-whatsapp">
-                                                <i class="fab fa-whatsapp"></i>
-                                            </a>
-                                            <a href="tel:9140967607" class="btn-contact btn-call">
-                                                <i class="fas fa-phone"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-                                    <div class="contact-column">
-                                        <div class="phone-number">9140967607</div>
-                                        <div class="contact-buttons">
-                                            <a href="https://wa.me/9140967607" class="btn-contact btn-whatsapp">
-                                                <i class="fab fa-whatsapp"></i>
-                                            </a>
-                                            <a href="tel:9140967607" class="btn-contact btn-call">
-                                                <i class="fas fa-phone"></i>
-                                            </a>
-                                        </div>
-                                    </div>
+                    <!-- Gorakhpur Office -->
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="h-100 d-flex flex-column bg-white" style="border: 1px solid #e2e8f0; border-radius: 6px; overflow: hidden; box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);">
+                            <div class="p-4 flex-grow-1 d-flex flex-column">
+                                <span style="display: inline-block; align-self: flex-start; font-size: 11px; font-weight: 700; color: #086AD8; background: #eff6ff; padding: 4px 12px; border-radius: 999px; margin-bottom: 10px;">BRANCH OFFICE</span>
+                                <h4 style="font-size: 19px; font-weight: 800; color: #0f172a; margin-bottom: 10px;">GORAKHPUR OFFICE</h4>
+                                <p style="font-size: 13.5px; color: #475569; line-height: 1.6; margin-bottom: 16px; flex-grow: 1;">
+                                    <i class="fas fa-map-marker-alt text-success mr-1"></i>
+                                    INSIDE MAIN BUILDING, BUDDHA INSTITUTE OF TECHNOLOGY, CL-1, SECTOR-7, GIDA, GORAKHPUR, UP, 273209
+                                </p>
+                                <div class="d-flex flex-wrap" style="gap: 8px;">
+                                    <a href="tel:+919198483820" class="dg-office-phone-link"><i class="fas fa-phone-alt"></i> 9198483820</a>
+                                    <a href="tel:+919801017529" class="dg-office-phone-link"><i class="fas fa-phone-alt"></i> 9801017529</a>
                                 </div>
                             </div>
-
-                            <!-- Admin Team Card -->
-                            <div class="team-card">
-                                <div class="team-header">Admin Team</div>
-                                <div class="team-banner">
-                                    <div class="banner-bg admin"></div>
-                                    <div class="banner-content">
-                                        <div class="team-title">DigiCoders</div>
-                                        <div class="team-subtitle admin">Admin Team</div>
-                                    </div>
-                                    <div class="banner-image">
-                                        <i class="fas fa-user-cog"></i>
-                                    </div>
-                                </div>
-                                <div class="team-contact">
-                                    <div class="contact-column">
-                                        <div class="phone-number">6394296293</div>
-                                        <div class="contact-buttons">
-                                            <a href="https://wa.me/916394296293" class="btn-contact btn-whatsapp">
-                                                <i class="fab fa-whatsapp"></i>
-                                            </a>
-                                            <a href="tel:6394296293" class="btn-contact btn-call">
-                                                <i class="fas fa-phone"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-                                    <div class="contact-column">
-                                        <div class="phone-number">9198483820</div>
-                                        <div class="contact-buttons">
-                                            <a href="https://wa.me/9198483820" class="btn-contact btn-whatsapp">
-                                                <i class="fab fa-whatsapp"></i>
-                                            </a>
-                                            <a href="tel:9198483820" class="btn-contact btn-call">
-                                                <i class="fas fa-phone"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-                                </div>
+                            <div style="border-top: 1px solid #e2e8f0;">
+                                <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3386.8704010846063!2d83.2713807!3d26.7388471!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399147e74ee92b4f%3A0x4fb76c52161857f!2sDigiCoders%20Technologies%20-%20Gorakhpur!5e0!3m2!1sen!2sin!4v1787641348663!5m2!1sen!2sin"
+                                    width="100%" height="230" style="border:0; display:block;" allowfullscreen="" loading="lazy"></iframe>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-
-        <br><br>
-        <!--====================  Teams Contact Section End ====================-->
-
-        <!-- Google Maps Embed -->
-        <div class="container-fluid">
-            <div class="row">
-                <div class="col-sm-12">
-                    <iframe
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3558.901356265081!2d80.93581361436486!3d26.87487496818921!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399bfd90f852511b%3A0xea3004cdf494ecbb!2sDigiCoders%20Technologies%20Private%20Limited!5e0!3m2!1sen!2sin!4v1596004752774!5m2!1sen!2sin"
-                        width="100%" height="450" frameborder="0" style="border:0;" allowfullscreen=""
-                        aria-hidden="false" tabindex="0"></iframe>
-                </div>
-            </div>
-        </div>
+        </section>
+        <!--====================  Branch Locations & Maps End ====================-->
     </div>
 
     <?php include('include/jslinks.php') ?>

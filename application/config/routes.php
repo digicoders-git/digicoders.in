@@ -65,4 +65,7 @@ $route['payment'] = 'home/TermOfPayment';
 $route['terms-of-payment'] = 'home/TermOfPayment';
 $route['pharmacy-website-development-uttar-pradesh'] = 'home/PharmacyWebsiteDevelopment';
 $route['product/(:any)'] = 'home/ProductDetails/$1';
+$route['gallery'] = 'home/OurGallery';
+$route['gallery/(:any)'] = 'home/OurGallery/$1';
+$route['software-and-app-development-services'] = 'home/CompanyProfile';
 $route['(:any)'] = 'home/servicepage/$1';

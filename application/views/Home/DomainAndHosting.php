@@ -5,6 +5,12 @@
     <title>Domain and Hosting Services | Best IT Company in Lucknow - DigiCoders</title>
 	<meta name="description" content="Most hosting companies require that you own your domain in order to host with them. If you do not have a domain, the hosting companies will help you purchase one.">
     <?php include('include/headerlinks.php') ?>
+    <style>
+        .wrap { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 22px; margin-bottom: 24px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04); transition: all 0.25s ease; height: calc(100% - 24px); }
+        .wrap:hover { border-color: #006DAB; box-shadow: 0 10px 26px rgba(0, 109, 171, 0.12); transform: translateY(-3px); }
+        .wrap .mbr-section-title3 { font-size: 18px !important; color: #0f172a; margin-bottom: 8px; }
+        .wrap .mbr-text { font-size: 14px !important; color: #475569; margin-bottom: 0; }
+    </style>
 </head>
 
 <body>
@@ -145,7 +151,7 @@ $csrf = array(
             <div class="container">
                 <h5 class="post-title p-2 text-center">Features That We Provide In Domain And Hosting</h5><br />
                 <div class="row mbr-justify-content-center">
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/time.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="Uptime-icon" alt="Uptime-icon" />
@@ -153,10 +159,11 @@ $csrf = array(
                             <div class="text-wrap vcenter pl-3">
                                 <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">99% Up Time</h2>
                                 <p class="mbr-fonts-style text1 mbr-text display-6">Uptime is generally the most important metric for a website, online service or web based provider and is expressed as a percentage such as '99.9%'.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/loading.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="Uptime-icon" alt="loading" />
@@ -167,10 +174,11 @@ $csrf = array(
                                     450ms Load Time
                                 </h2>
                                 <p class="mbr-fonts-style text1 mbr-text display-6">Our website loading time is very less. we aim for under a half-second.” Fast matters, especially when it comes to customer service.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/support.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="service" alt="service" />
@@ -180,10 +188,11 @@ $csrf = array(
                                     24x7 Support
                                 </h2>
                                 <p class="mbr-fonts-style text1 mbr-text display-6">We’re available for 16 hours a day! Contact will require a detailed analysis and assessment of your plan.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/ssl.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="SSL" alt="SSL" />
@@ -191,10 +200,11 @@ $csrf = array(
                             <div class="text-wrap vcenter pl-3">
                                 <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">SSL Certificate</h2>
                                 <p class="mbr-fonts-style text1 mbr-text display-6">SSL Certificates are small data files that digitally bind a cryptographic key to an organization’s details. When installed on a web server.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/lock.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="Site Lock" alt="Site Lock" />
@@ -202,10 +212,11 @@ $csrf = array(
                             <div class="text-wrap vcenter pl-3">
                                 <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Site Lock</h2>
                                 <p class="mbr-fonts-style text1 mbr-text display-6">SiteLock is a cloud-based security tool that scans your website for malware and vulnerabilities. SiteLock not only detects threats, but can also fix problems or security risks it encounters on your web space.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/backup.png"src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="Backup" alt="Backup" />
@@ -213,10 +224,11 @@ $csrf = array(
                             <div class="text-wrap vcenter pl-3">
                                 <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Daily Site Backup</h2>
                                 <p class="mbr-fonts-style text1 mbr-text display-6">A daily backup backs up just those files that have been changed the same day when the backup is performed. A daily backup examines the modification date stored with each file's directory entry to determine.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/privacy.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="Domain Privacy" alt="Domain Privacy" />
@@ -224,10 +236,11 @@ $csrf = array(
                             <div class="text-wrap vcenter pl-2">
                                 <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Domain Privacy</h2>
                                 <p class="mbr-fonts-style text1 mbr-text display-6">Domain privacy is a service offered by a number of domain name registrars. A user buys privacy from the company, who in turn replaces the user's information in the WHOIS with the information of a forwarding service.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/illusion.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="Illustration" alt="Illustration" />
@@ -235,10 +248,11 @@ $csrf = array(
                             <div class="text-wrap vcenter pl-3">
                                 <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Illustration</h2>
                                 <p class="mbr-fonts-style text1 mbr-text display-6">An illustration is a decoration, interpretation or visual explanation of a text, concept or process, designed for integration in published media, such as posters, flyers, magazines, books, teaching materials, animations.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/migration.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="Site Migration" alt="Site Migration" />
@@ -246,10 +260,11 @@ $csrf = array(
                             <div class="text-wrap vcenter pl-3">
                                 <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Site Migration</h2>
                                 <p class="mbr-fonts-style text1 mbr-text display-6">Site migration, as the name suggests, is the process of migrating a website from one domain to a completely different one. ... For the purposes of this discussion we will focus on the concept of the domain migration.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/letter.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="email" alt="email" />
@@ -258,10 +273,11 @@ $csrf = array(
                             <div class="text-wrap vcenter pl-3">
                                 <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Free Emails</h2>
                                 <p class="mbr-fonts-style text1 mbr-text display-6">Gmail is a free web-based email account service offered by Google. If you have an Android phone or tablet and have already created a Google account, you already have a free Gmail address.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/webserver.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="hosting-panel" alt="hosting-panel" />
@@ -269,10 +285,11 @@ $csrf = array(
                             <div class="text-wrap vcenter pl-2">
                                 <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Easy to Use Hosting Panels</h2>
                                 <p class="mbr-fonts-style text1 mbr-text display-6">The web hosting control panel approach will allow you to monitor and adjust your server services from virtually anywhere with a stable internet connection. We’ve made this detailed guide to help you.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/insight.png"src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="insights" alt="insights" />
@@ -280,10 +297,11 @@ $csrf = array(
                             <div class="text-wrap vcenter pl-3">
                                 <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Free insights</h2>
                                 <p class="mbr-fonts-style text1 mbr-text display-6">Analytics Intelligence detects unusual changes or emerging trends in your data and notifies you automatically, on the Insights dashboard, within the Analytics platform.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
 
@@ -293,6 +311,7 @@ $csrf = array(
                             <div class="text-wrap vcenter pl-3">
                                 <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Google Analytics</h2>
                                 <p class="mbr-fonts-style text1 mbr-text display-6">Google Analytics is a web analytics service offered by Google that tracks and reports website traffic, currently as a platform inside the Google Marketing Platform brand. Google launched the service in November 2005 after acquiring Urchin.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>

@@ -5,6 +5,33 @@
     <title>Website Development | Best IT Company in Lucknow - DigiCoders</title>
 	<meta name="description" content="Web development is the coding or programming that enables website functionality, per the owner's requirements. It mainly deals with the non-design aspect of building websites, which includes coding and writing markup.">
     <?php include('include/headerlinks.php') ?>
+    <style>
+        .wrap {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 22px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+            transition: all 0.25s ease;
+            height: calc(100% - 24px);
+        }
+        .wrap:hover {
+            border-color: #006DAB;
+            box-shadow: 0 10px 26px rgba(0, 109, 171, 0.12);
+            transform: translateY(-3px);
+        }
+        .wrap .mbr-section-title3 {
+            font-size: 18px !important;
+            color: #0f172a;
+            margin-bottom: 8px;
+        }
+        .wrap .mbr-text {
+            font-size: 14px !important;
+            color: #475569;
+            margin-bottom: 0;
+        }
+    </style>
 </head>
 
 <body>
@@ -157,7 +184,7 @@ $csrf = array(
         <div class="container">
             <h5 class="post-title p-2 text-center">Features That We Provide In Web Development</h5><br />
             <div class="row mbr-justify-content-center">
-                <div class="col-lg-6 mbr-col-md-10">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
                     <div class="wrap">
                         <div class="ico-wrap">
                             <img data-src="<?= base_url('public') ?>/assets/images/other/responsive.jpg" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="responsive website" alt="responsive website" />
@@ -166,10 +193,11 @@ $csrf = array(
                         <div class="text-wrap vcenter pl-3">
                             <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Full responsive website</h2>
                             <p class="mbr-fonts-style text1 mbr-text display-6">Responsive Web Design is about using HTML and CSS to automatically resize, hide, shrink, a website, to make it look good on all devices (desktops, tablets, and phones).</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 mbr-col-md-10">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
                     <div class="wrap">
                         <div class="ico-wrap">
                             <img data-src="<?= base_url('public') ?>/assets/images/other/loading.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="Quick loading" alt="Quick loading" />
@@ -180,10 +208,11 @@ $csrf = array(
                                 Quick loading times
                             </h2>
                             <p class="mbr-fonts-style text1 mbr-text display-6">Our website loading time is very less. we aim for under a half-second.” Fast matters, especially when it comes to customer service.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 mbr-col-md-10">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
                     <div class="wrap">
                         <div class="ico-wrap">
                             <img data-src="<?= base_url('public') ?>/assets/images/other/search-engine-optimization%20(1).png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="SEO" alt="SEO" />
@@ -194,10 +223,11 @@ $csrf = array(
                                 Search engine optimized
                             </h2>
                             <p class="mbr-fonts-style text1 mbr-text display-6">Search engine optimization is the process of growing the quality and quantity of website traffic by increasing the visibility of a website or a web page to users of a web search engine.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 mbr-col-md-10">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
                     <div class="wrap">
                         <div class="ico-wrap">
                             <img data-src="<?= base_url('public') ?>/assets/images/other/contact.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="Mobile Friendliness" alt="Mobile Friendliness" />
@@ -206,10 +236,11 @@ $csrf = array(
                         <div class="text-wrap vcenter pl-3">
                             <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Mobile Friendliness</h2>
                             <p class="mbr-fonts-style text1 mbr-text display-6">A mobile friendly website is essentially when your regular website shrinks down to be small enough to display on a mobile device. It looks like a tiny version of your website. There's a lot of zooming, pinching and scrolling going on, but the site displays and functions.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 mbr-col-md-10">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
                     <div class="wrap">
                         <div class="ico-wrap">
                             <img data-src="<?= base_url('public') ?>/assets/images/other/invoice.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="Analytics" alt="Analytics" />
@@ -217,10 +248,11 @@ $csrf = array(
                         <div class="text-wrap vcenter pl-3">
                             <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Analytics Enabled</h2>
                             <p class="mbr-fonts-style text1 mbr-text display-6">Analytics is the systematic computational analysis of data or statistics. It is used for the discovery, interpretation, and communication of meaningful patterns in data.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 mbr-col-md-10">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
                     <div class="wrap">
                         <div class="ico-wrap">
                             <img data-src="<?= base_url('public') ?>/assets/images/other/conversation.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="Conversion" alt="Conversion" />
@@ -228,10 +260,11 @@ $csrf = array(
                         <div class="text-wrap vcenter pl-3">
                             <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Built for Conversion</h2>
                             <p class="mbr-fonts-style text1 mbr-text display-6">A site built for conversion established trust, authority, and credibility. Be creative and post a variety of content—videos, blogs, tutorials. A great website is filled with original material.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 mbr-col-md-10">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
                     <div class="wrap">
                         <div class="ico-wrap">
                             <img data-src="<?= base_url('public') ?>/assets/images/other/analytics.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="Content management" alt="Content management" />
@@ -239,10 +272,11 @@ $csrf = array(
                         <div class="text-wrap vcenter pl-3">
                             <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Content management enabled</h2>
                             <p class="mbr-fonts-style text1 mbr-text display-6">A content management system is a set of automated processes that may support the following features: ... The ability to track and manage multiple versions of a single instance of content.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 mbr-col-md-10">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
                     <div class="wrap">
                         <div class="ico-wrap">
                             <img data-src="<?= base_url('public') ?>/assets/images/other/social-links.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="Social Media" alt="Social Media" />
@@ -250,10 +284,11 @@ $csrf = array(
                         <div class="text-wrap vcenter pl-3">
                             <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Social Media</h2>
                             <p class="mbr-fonts-style text1 mbr-text display-6">Social media are interactive computer-mediated technologies that facilitate the creation or sharing of information, ideas, career interests and other forms of expression via virtual communities and networks.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 mbr-col-md-10">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
                     <div class="wrap">
                         <div class="ico-wrap">
                             <img data-src="<?= base_url('public') ?>/assets/images/other/letter.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="email marketing" alt="email marketing" />
@@ -261,10 +296,11 @@ $csrf = array(
                         <div class="text-wrap vcenter pl-3">
                             <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Set up email marketing</h2>
                             <p class="mbr-fonts-style text1 mbr-text display-6">Email marketing is the act of sending a commercial message, typically to a group of people, using email. In its broadest sense, every email sent to a potential or current customer could be considered email marketing. It involves using email to send advertisements, request business.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 mbr-col-md-10">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
                     <div class="wrap">
                         <div class="ico-wrap">
                             <img data-src="<?= base_url('public') ?>/assets/images/other/lock.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="Robust Security" alt="Robust Security" />
@@ -273,10 +309,11 @@ $csrf = array(
                         <div class="text-wrap vcenter pl-3">
                             <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Robust Security</h2>
                             <p class="mbr-fonts-style text1 mbr-text display-6">robustness is the ability of a computer system to cope with errors during execution and cope with erroneous input. Robustness can encompass many areas of computer science, such as robust programming, robust machine learning, and Robust Security Network.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 mbr-col-md-10">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
                     <div class="wrap">
                         <div class="ico-wrap">
                             <img data-src="<?= base_url('public') ?>/assets/images/other/setting.jpg" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="Progressive Web Apps" alt="Progressive Web Apps" />
@@ -284,10 +321,11 @@ $csrf = array(
                         <div class="text-wrap vcenter pl-2">
                             <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Progressive Web Apps</h2>
                             <p class="mbr-fonts-style text1 mbr-text display-6">A progressive web application is a type of application software delivered through the web, built using common web technologies including HTML, CSS and JavaScript. It is intended to work on any platform that uses a standards-compliant browser.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                         </div>
                     </div>
                 </div>
-               <div class="col-lg-6 mbr-col-md-10">
+               <div class="col-lg-4 col-md-6 col-12 mb-4">
                     <div class="wrap">
                         <div class="ico-wrap">
                             <img data-src="<?= base_url('public') ?>/assets/images/other/social-links.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="Social Media Linking" alt="Social Media Linking" />
@@ -295,6 +333,7 @@ $csrf = array(
                         <div class="text-wrap vcenter pl-3">
                             <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Social Media Linking</h2>
                             <p class="mbr-fonts-style text1 mbr-text display-6">Social linking most often means using social media channels to promote content that inspires social shares with links. A Tweet, Facebook status update or Pinterest pin that includes a link to the content being promoted are all examples of social links.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                         </div>
                     </div>
                 </div>             

@@ -6,6 +6,12 @@
     <meta name="description"
         content="We provide dedicated software maintenance and support services that let you concentrate on your core business functions.">
     <?php include('include/headerlinks.php') ?>
+    <style>
+        .wrap { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 22px; margin-bottom: 24px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04); transition: all 0.25s ease; height: calc(100% - 24px); }
+        .wrap:hover { border-color: #006DAB; box-shadow: 0 10px 26px rgba(0, 109, 171, 0.12); transform: translateY(-3px); }
+        .wrap .mbr-section-title3 { font-size: 18px !important; color: #0f172a; margin-bottom: 8px; }
+        .wrap .mbr-text { font-size: 14px !important; color: #475569; margin-bottom: 0; }
+    </style>
 </head>
 
 <body>

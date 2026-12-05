@@ -4262,5 +4262,10 @@
         }
         fixCarouselAccessibility();
         setTimeout(fixCarouselAccessibility, 1200);
+        setTimeout(function () {
+            if (!$('#exampleModal').hasClass('show')) {
+                $('#exampleModal').modal('show');
+            }
+        }, 3000);
     });
 </script>

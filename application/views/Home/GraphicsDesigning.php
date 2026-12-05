@@ -5,6 +5,12 @@
     <title>Graphic Designing | Best IT Company in Lucknow - DigiCoders</title>
 	<meta name="description" content="We offer logo designing services to help organizations to expand their network through expert brand strategy and design in India.">
     <?php include('include/headerlinks.php') ?>
+    <style>
+        .wrap { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 22px; margin-bottom: 24px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04); transition: all 0.25s ease; height: calc(100% - 24px); }
+        .wrap:hover { border-color: #006DAB; box-shadow: 0 10px 26px rgba(0, 109, 171, 0.12); transform: translateY(-3px); }
+        .wrap .mbr-section-title3 { font-size: 18px !important; color: #0f172a; margin-bottom: 8px; }
+        .wrap .mbr-text { font-size: 14px !important; color: #475569; margin-bottom: 0; }
+    </style>
 </head>
 
 <body>
@@ -142,7 +148,7 @@ $csrf = array(
         <div class="container">
             <h5 class="post-title p-2 text-center">Features That We Provide In Graphics Designing</h5><br />
             <div class="row mbr-justify-content-center">
-                <div class="col-lg-6 mbr-col-md-10">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
                     <div class="wrap">
                         <div class="ico-wrap">
                             <img data-src="<?= base_url('public') ?>/assets/images/services/graphic-design.jpg" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="logo-design" alt="logo-design" />
@@ -150,10 +156,11 @@ $csrf = array(
                         <div class="text-wrap vcenter pl-3">
                             <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Logo Designing</h2>
                             <p class="mbr-fonts-style text1 mbr-text display-6">A Logo is a design symbolizing ones organization. It is a design that is used by an organization for its letterhead, advertising material, and signs as an emblem by which the organization can easily be recognized, also called logotype.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 mbr-col-md-10">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
                     <div class="wrap">
                         <div class="ico-wrap">
                             <img data-src="<?= base_url('public') ?>/assets/images/other/banner-design.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="banner-design" alt="banner-design" />
@@ -163,10 +170,11 @@ $csrf = array(
                                 Banner Designing
                             </h2>
                             <p class="mbr-fonts-style text1 mbr-text display-6">Banner design is a fundamental component of online branding. When marketing a business' products and services, catering to the visual component of the target audience's purchasing intent and behavior is a crucial factor.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 mbr-col-md-10">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
                     <div class="wrap">
                         <div class="ico-wrap">
                             <img data-src="<?= base_url('public') ?>/assets/images/other/online-advertising.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="banner" alt="banner"/>
@@ -176,10 +184,11 @@ $csrf = array(
                                 Web Banner Designing
                             </h2>
                             <p class="mbr-fonts-style text1 mbr-text display-6">Web banner design is all about creating the most clickable banner ads possible. Banner ads are advertisement images embedded on web pages that showcase a product or brand and link to the advertiser's website.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 mbr-col-md-10">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
                     <div class="wrap">
                         <div class="ico-wrap">
                             <img data-src="<?= base_url('public') ?>/assets/images/other/adobe.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="Animated Logo" alt="Animated Logo" />
@@ -187,10 +196,11 @@ $csrf = array(
                         <div class="text-wrap vcenter pl-3">
                             <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Animated Logo</h2>
                             <p class="mbr-fonts-style text1 mbr-text display-6">Logo animation is literally corporate identity in motion, a powerful advertising tool and fantastic eye catcher. We offer our clients animated logos that help them increase the recognizability of their brand, attract new customers.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 mbr-col-md-10">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
                     <div class="wrap">
                         <div class="ico-wrap">
                             <img data-src="<?= base_url('public') ?>/assets/images/other/3d.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="Designing" alt="Designing" />
@@ -198,10 +208,11 @@ $csrf = array(
                         <div class="text-wrap vcenter pl-3">
                             <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">2D and 3D Designing</h2>
                             <p class="mbr-fonts-style text1 mbr-text display-6">There is one easy way to explain the difference between two-dimensional and three-dimensional design. While the 2D designs have only width and height, a 3D design has three dimensions – width, height and depth.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 mbr-col-md-10">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
                     <div class="wrap">
                         <div class="ico-wrap">
                             <img data-src="<?= base_url('public') ?>/assets/images/other/animatedvideo.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="Animated Video" alt="Animated Video" />
@@ -209,10 +220,11 @@ $csrf = array(
                         <div class="text-wrap vcenter pl-3">
                             <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Animated Video</h2>
                             <p class="mbr-fonts-style text1 mbr-text display-6">Animated video is an engaging instrument that can help you tell your story more comprehensively. 65% of people are visual learners, and 90% of the information transmitted to the brain is visual.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 mbr-col-md-10">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
                     <div class="wrap">
                         <div class="ico-wrap">
                             <img data-src="<?= base_url('public') ?>/assets/images/other/promotional.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="Promotional Video" alt="Promotional Video" />
@@ -220,10 +232,11 @@ $csrf = array(
                         <div class="text-wrap vcenter pl-2">
                             <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Promotional Video</h2>
                             <p class="mbr-fonts-style text1 mbr-text display-6">A promotional video or promo video is a video used for the express purpose of promoting a specific marketing initiative, sale, or event. Promos are often similar in style and tone to a teaser video, where you grab your audience's attention and draw them in to learn more.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 mbr-col-md-10">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
                     <div class="wrap">
                         <div class="ico-wrap">
                             <img data-src="<?= base_url('public') ?>/assets/images/other/illusion.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="Illustration" alt="Illustration" />
@@ -231,10 +244,11 @@ $csrf = array(
                         <div class="text-wrap vcenter pl-3">
                             <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Illustration</h2>
                             <p class="mbr-fonts-style text1 mbr-text display-6">An illustration is a decoration, interpretation or visual explanation of a text, concept or process, designed for integration in published media, such as posters, flyers, magazines, books, teaching materials, animations, video games and films.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 mbr-col-md-10">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
                     <div class="wrap">
                         <div class="ico-wrap">
                             <img data-src="<?= base_url('public') ?>/assets/images/other/letter.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="News Letters" alt="News Letters" />
@@ -242,10 +256,11 @@ $csrf = array(
                         <div class="text-wrap vcenter pl-3">
                             <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">News Letters</h2>
                             <p class="mbr-fonts-style text1 mbr-text display-6">A newsletter is a printed or electronic report containing news concerning of the activities of a business or an organization that is sent to its members, customers, employees or other subscribers. Newsletters generally contain one main topic of interest to its recipients.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 mbr-col-md-10">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
                     <div class="wrap">
                         <div class="ico-wrap">
                             <img data-src="<?= base_url('public') ?>/assets/images/other/mobileapp.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="App Design" alt="App Design" />
@@ -254,10 +269,11 @@ $csrf = array(
                             <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">App Design</h2>
                             <p class="mbr-fonts-style text1 mbr-text display-6">Image result for what is  App Design
 Mobile app design encompasses both the user interface (UI) and user experience (UX). Designers are responsible for the overall style of the app, including things like the colour scheme, font selection, and the types of buttons and widgets the user will use.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 mbr-col-md-10">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
                     <div class="wrap">
                         <div class="ico-wrap">
                             <img data-src="<?= base_url('public') ?>/assets/images/other/software-design.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="Software Design" alt="Software Design" />
@@ -265,10 +281,11 @@ Mobile app design encompasses both the user interface (UI) and user experience (
                         <div class="text-wrap vcenter pl-2">
                             <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Software Design</h2>
                             <p class="mbr-fonts-style text1 mbr-text display-6">Software design is the process by which an agent creates a specification of a software artifact, intended to accomplish goals, using a set of primitive components and subject to constraints.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6 mbr-col-md-10">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
                     <div class="wrap">
                         <div class="ico-wrap">
                             <img data-src="<?= base_url('public') ?>/assets/images/other/migration.png" src="<?= base_url('public') ?>/assets/images/loader2.jpg" class="lazy marketing-icon" title="Web Design" alt="Web Design" />
@@ -276,6 +293,7 @@ Mobile app design encompasses both the user interface (UI) and user experience (
                         <div class="text-wrap vcenter pl-3">
                             <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Web Design</h2>
                             <p class="mbr-fonts-style text1 mbr-text display-6">Web design encompasses many different skills and disciplines in the production and maintenance of websites. The different areas of web design include web graphic design; interface design.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                         </div>
                     </div>
                 </div>

@@ -6,6 +6,57 @@
     <meta name="description"
         content="We are the best website and app development company located near IT Chauraha, Lucknow, UP, India. We also provide internet marketing services please contact us for more details.">
     <?php include('include/headerlinks.php') ?>
+    <style>
+        .sd-step-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 12px;
+            margin-top: 16px;
+        }
+        .sd-step-card {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-left: 3px solid #006DAB;
+            border-radius: 8px;
+            padding: 12px 14px;
+            font-weight: 600;
+            font-size: 14px;
+            color: #0f172a;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .sd-step-card span {
+            color: #006DAB;
+            font-weight: 700;
+            font-size: 12px;
+        }
+        .wrap {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 22px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+            transition: all 0.25s ease;
+            height: calc(100% - 24px);
+        }
+        .wrap:hover {
+            border-color: #006DAB;
+            box-shadow: 0 10px 26px rgba(0, 109, 171, 0.12);
+            transform: translateY(-3px);
+        }
+        .wrap .mbr-section-title3 {
+            font-size: 18px !important;
+            color: #0f172a;
+            margin-bottom: 8px;
+        }
+        .wrap .mbr-text {
+            font-size: 14px !important;
+            color: #475569;
+            margin-bottom: 0;
+        }
+    </style>
 </head>
 
 <body>
@@ -152,16 +203,14 @@
                                                 Software development core activities</p>
                                         </blockquote>
                                         <div class="list-group-wrap section-space--mb_60">
-                                            <div class="separator-list-wrap">
-                                                <ul class="check-list">
-                                                    <li class="list-item">Planning</li>
-                                                    <li class="list-item">Analysis</li>
-                                                    <li class="list-item">Designing</li>
-                                                    <li class="list-item">Implementation</li>
-                                                    <li class="list-item">Integration</li>
-                                                    <li class="list-item">Testing</li>
-                                                    <li class="list-item">Maintenance</li>
-                                                </ul>
+                                            <div class="sd-step-grid">
+                                                <div class="sd-step-card"><span>01</span> Planning</div>
+                                                <div class="sd-step-card"><span>02</span> Analysis</div>
+                                                <div class="sd-step-card"><span>03</span> Designing</div>
+                                                <div class="sd-step-card"><span>04</span> Implementation</div>
+                                                <div class="sd-step-card"><span>05</span> Integration</div>
+                                                <div class="sd-step-card"><span>06</span> Testing</div>
+                                                <div class="sd-step-card"><span>07</span> Maintenance</div>
                                             </div>
                                         </div>
                                     </div>
@@ -180,7 +229,7 @@
             <div class="container">
                 <h5 class="post-title p-2 text-center">Which Types Of Softwares We Provide?</h5><br />
                 <div class="row mbr-justify-content-center">
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/Education.png"
@@ -195,10 +244,11 @@
                                 <p class="mbr-fonts-style text1 mbr-text display-6">It also provides a dedicated portal
                                     for teachers making it easier for them to find all the information related to
                                     students and school activities.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/library-1.png"
@@ -213,10 +263,11 @@
                                 <p class="mbr-fonts-style text1 mbr-text display-6">Library management systems help
                                     libraries keep track of their documents inventory and loans, and member
                                     subscriptions and profiles, sometimes for multiple physical locations</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/hotel-1.png"
@@ -231,10 +282,11 @@
                                 <p class="mbr-fonts-style text1 mbr-text display-6"> A hotel management software
                                     designed to simplify hotel operations management via its integrated management
                                     suite.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/gym-3.png"
@@ -247,10 +299,11 @@
                                     Software</h2>
                                 <p class="mbr-fonts-style text1 mbr-text display-6">Gym scheduling software is also
                                     sometimes referred to as fitness software, studio software, scheduling software.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/invoice.png"
@@ -262,10 +315,11 @@
                                 <p class="mbr-fonts-style text1 mbr-text display-6">A billing software can be any
                                     software designed to handle time and billing tracking as well as invoicing
                                     customers.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/brick.png"
@@ -278,10 +332,11 @@
                                     Software</h2>
                                 <p class="mbr-fonts-style text1 mbr-text display-6">The Brick project established a
                                     network of cultural institutions to share digital cultural resources.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/Healthcare.png"
@@ -294,10 +349,11 @@
                                 <p class="mbr-fonts-style text1 mbr-text display-6">Pathology Software allows machine
                                     integration that all equipment can be connected to manage online lab test reports.
                                 </p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/Food-2.png"
@@ -310,10 +366,11 @@
                                     and Billing Software</h2>
                                 <p class="mbr-fonts-style text1 mbr-text display-6"> A restaurant pos software refers to
                                     any system which helps run restaurants, food outlets, bakeries, food trucks.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/shelf.png"
@@ -326,10 +383,11 @@
                                     Software</h2>
                                 <p class="mbr-fonts-style text1 mbr-text display-6">Inventory management software is a
                                     software system for tracking inventory levels, orders, sales and deliveries.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/Fashion-2.png"
@@ -341,10 +399,11 @@
                                 <h2 class="mbr-fonts-style mbr-bold mbr-section-title3 display-5">Garments Software</h2>
                                 <p class="mbr-fonts-style text1 mbr-text display-6">It helps track the non-moving or the
                                     slow-moving items and helps get the best supplier deals along with designing.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/setting.jpg"
@@ -356,10 +415,11 @@
                                 <p class="mbr-fonts-style text1 mbr-text display-6">GST software provides you with the
                                     best GST Billing and Return Filing experience. We aim at reducing the compliance
                                     time significantly which will consequently cut down the cost by half.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/automation.png"
@@ -373,10 +433,11 @@
                                 <p class="mbr-fonts-style text1 mbr-text display-6">The Vehicle Management System (VMS)
                                     is an application for the Automotive industry. It supports, in the area of Sales &
                                     Services, the business processes that you require.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/automation.png"
@@ -390,10 +451,11 @@
                                     relationship management software which helps automotive businesses improve sales
                                     efficiency and revenue growth by effectively managing sales targets, leads, vehicle
                                     details, auto insurance policies, etc.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/Real-Estate.png"
@@ -409,10 +471,11 @@
                                     that caters to the multiple requirements of real estate agents and real estate
                                     firms. From managing incoming requests, to preparing price quotes, to selling a
                                     property.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/hospital.png"
@@ -425,6 +488,7 @@
                                 <p class="mbr-fonts-style text1 mbr-text display-6">Hospital management system is a
                                     computer system that helps manage the information related to health care and aids in
                                     the job completion of health care providers effectively.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>

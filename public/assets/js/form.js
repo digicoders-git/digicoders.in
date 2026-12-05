@@ -29,9 +29,6 @@ $(document).ready(function() {
                         message: jsonres.msg,
                         position: 'topRight'
                     });
-                    setTimeout(function() {
-                        window.location.reload();
-                    }, 1000)
                 } else {
                     $btn.attr("disabled", false);
                     $icon.addClass('d-none');
@@ -269,4 +266,4 @@ $(document).ready(function() {
         });
     });
 
-})
+})

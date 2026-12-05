@@ -75,5 +75,25 @@
 
 <?php include('include/jslinks.php') ?>
 <?php include('include/footer.php') ?>
+<script>
+    $(document).ready(function () {
+        if (typeof $.fn.lightGallery === 'function') {
+            var $gw = $('.gallery-wrapper');
+            if ($gw.data('lightGallery')) {
+                $gw.data('lightGallery').destroy(true);
+            }
+            $('.popup-images').each(function () {
+                if ($(this).data('lightGallery')) {
+                    $(this).data('lightGallery').destroy(true);
+                }
+            });
+            $gw.lightGallery({
+                selector: 'a.single-gallery',
+                download: false,
+                share: false
+            });
+        }
+    });
+</script>
 </body>
 </html>

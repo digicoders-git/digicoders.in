@@ -6,6 +6,12 @@
     <meta name="description"
         content="We are DigiCoders mobile app development company in Lucknow, India. We provide Modern User Interface, Flexible Design for Phone or Tablet, App Hosting and more.">
     <?php include('include/headerlinks.php') ?>
+    <style>
+        .wrap { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 22px; margin-bottom: 24px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04); transition: all 0.25s ease; height: calc(100% - 24px); }
+        .wrap:hover { border-color: #006DAB; box-shadow: 0 10px 26px rgba(0, 109, 171, 0.12); transform: translateY(-3px); }
+        .wrap .mbr-section-title3 { font-size: 18px !important; color: #0f172a; margin-bottom: 8px; }
+        .wrap .mbr-text { font-size: 14px !important; color: #475569; margin-bottom: 0; }
+    </style>
 </head>
 
 <body>
@@ -179,7 +185,7 @@
             <div class="container">
                 <h5 class="post-title p-2 text-center">Which Types Of Softwares We Provide?</h5><br />
                 <div class="row mbr-justify-content-center">
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/contact.png"
@@ -194,10 +200,11 @@
                                     or GUI. ... The computer draws interface components on the screen. The components
                                     include things like windows, scroll bars, menus, buttons, and icons. Usually, a
                                     mouse is used to manipulate such components.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/system.png"
@@ -214,10 +221,11 @@
                                     necessary assets specific to each device. For example, if you view an adaptive
                                     website on a high quality display, the images will adjust to load faster based on
                                     the display.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/lock.png"
@@ -232,10 +240,11 @@
                                 <p class="mbr-fonts-style text1 mbr-text display-6">There is a bug which allows
                                     unauthorized access to private data. ... So, an Android security update is an
                                     accumulative group of bug fixes.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/secure.png"
@@ -248,10 +257,11 @@
                                 <p class="mbr-fonts-style text1 mbr-text display-6">The Fast Adaptive and Secure
                                     Protocol is a proprietary data transfer protocol. FASP is a network-optimized
                                     network protocol developed by Aspera, owned by IBM.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/invoice.png"
@@ -264,10 +274,11 @@
                                     service provided by an e-commerce application service provider that authorizes
                                     credit card or direct payments processing for e-businesses, online retailers, bricks
                                     and clicks, or traditional brick and mortar.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/brick.png"
@@ -280,10 +291,11 @@
                                     that allows two applications to talk to each other. In other words, an API is the
                                     messenger that delivers your request to the provider that you're requesting it from
                                     and then delivers the response back to you.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/content.png"
@@ -296,10 +308,11 @@
                                 <p class="mbr-fonts-style text1 mbr-text display-6">A content management system is a set
                                     of automated processes that may support the following features: ... The ability to
                                     track and manage multiple versions of a single instance of content.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/social-links.png"
@@ -312,10 +325,11 @@
                                 <p class="mbr-fonts-style text1 mbr-text display-6">Social linking most often means
                                     using social media channels to promote content that inspires social shares with
                                     links. A Tweet, Facebook status update or Pinterest pin.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/shelf.png"
@@ -329,10 +343,11 @@
                                     almost every industry, especially eCommerce; whether they are an established
                                     organization or a startup. Irrespective of the demographics of consumers/ audiences
                                     they are targeting, lightweight apps are a boom.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/hsoting.png"
@@ -346,10 +361,11 @@
                                     helps you leverage whichever device and client-type most suitable to your target
                                     user. Produce and release a enterprise class app, while entire lifecycle of your
                                     application is managed & hosted with High performance API infrastructure.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/setting.jpg"
@@ -362,10 +378,11 @@
                                     platform developed by Google, where advertisers pay to display brief advertisements,
                                     service offerings, product listings, video content, and generate mobile application
                                     installs within the Google ad network to web users.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 mbr-col-md-10">
+                    <div class="col-lg-4 col-md-6 col-12 mb-4">
                         <div class="wrap">
                             <div class="ico-wrap">
                                 <img data-src="<?= base_url('public') ?>/assets/images/other/webserver.png"
@@ -381,6 +398,7 @@
                                     World Wide Web. A web server can, in general, contain one or more websites. A web
                                     server processes incoming network requests over HTTP and several other related
                                     protocols.</p>
+                                <div class="wrap-actions"><a href="https://wa.me/919198483820" target="_blank" class="wrap-btn-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a><a href="tel:+919198483820" class="wrap-btn-call"><i class="fas fa-phone-alt"></i> Call Now</a></div>
                             </div>
                         </div>
                     </div>

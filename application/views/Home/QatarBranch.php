@@ -42,16 +42,16 @@
         }
 
         .qatar-hero-title {
-            font-size: 40px;
-            font-weight: 800;
-            color: #0f172a;
-            line-height: 1.2;
+            font-size: 40px !important;
+            font-weight: 800 !important;
+            color: #0f172a !important;
+            line-height: 1.2 !important;
             letter-spacing: -0.6px;
             margin-bottom: 10px;
         }
 
         .qatar-hero-title span {
-            color: #046a38;
+            color: #046a38 !important;
         }
 
         .qatar-hero-desc {

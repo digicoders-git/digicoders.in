@@ -2157,4 +2157,351 @@ class Admin extends MY_Controller
 		$views = $this->db->order_by('id', 'desc')->get_where('blog_views', array('blog_id' => $blog_id))->result();
 		echo json_encode(array('status' => 'success', 'views' => $views));
 	}
+
+	private function _ensure_gallery_tables()
+	{
+		$this->db->query("CREATE TABLE IF NOT EXISTS `tbl_gallery_categories` (
+			`id` int(11) NOT NULL AUTO_INCREMENT,
+			`category_name` varchar(255) NOT NULL,
+			`slug` varchar(255) NOT NULL,
+			`h1_title` varchar(255) DEFAULT NULL,
+			`description_text` text DEFAULT NULL,
+			`thumbnail` varchar(255) DEFAULT NULL,
+			`status` tinyint(1) NOT NULL DEFAULT 1,
+			`created_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
+			PRIMARY KEY (`id`),
+			UNIQUE KEY `slug` (`slug`)
+		) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4");
+
+		$this->db->query("CREATE TABLE IF NOT EXISTS `tbl_gallery_items` (
+			`id` int(11) NOT NULL AUTO_INCREMENT,
+			`category_id` int(11) NOT NULL,
+			`media_type` enum('image','video') NOT NULL DEFAULT 'image',
+			`media_url` varchar(500) NOT NULL,
+			`title` varchar(255) DEFAULT NULL,
+			`alt_text` varchar(255) DEFAULT NULL,
+			`status` tinyint(1) NOT NULL DEFAULT 1,
+			`created_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
+			PRIMARY KEY (`id`),
+			KEY `category_id` (`category_id`)
+		) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4");
+
+		if ($this->db->count_all('tbl_gallery_categories') == 0 && $this->db->table_exists('gallery')) {
+			$old_photos = $this->db->order_by('id', 'desc')->get('gallery')->result();
+			if (!empty($old_photos)) {
+				$this->db->insert('tbl_gallery_categories', [
+					'category_name' => 'Events',
+					'slug' => 'events',
+					'h1_title' => 'Events & Memories',
+					'description_text' => 'Explore moments from DigiCoders events, celebrations, and team activities.',
+					'thumbnail' => '',
+					'status' => 1
+				]);
+				$cat_id = $this->db->insert_id();
+				if ($cat_id) {
+					$batch = [];
+					foreach ($old_photos as $p) {
+						if (!empty($p->image)) {
+							$batch[] = [
+								'category_id' => $cat_id,
+								'media_type' => 'image',
+								'media_url' => 'uploads/gallery/' . $p->image,
+								'title' => '',
+								'alt_text' => 'DigiCoders Event Photo',
+								'status' => 1
+							];
+						}
+					}
+					if (!empty($batch)) {
+						$this->db->insert_batch('tbl_gallery_items', $batch);
+					}
+				}
+			}
+		}
+	}
+
+	public function ManageDynamicGallery()
+	{
+		$this->_ensure_gallery_tables();
+		$data['categories'] = $this->db->order_by('id', 'desc')->get('tbl_gallery_categories')->result();
+		$this->load->view('Admin/ManageDynamicGallery', $data);
+	}
+
+	public function AddDynamicGalleryCategory()
+	{
+		$this->_ensure_gallery_tables();
+		$name = $this->input->post('category_name');
+		$slug = $this->input->post('slug');
+		if (empty($slug)) {
+			$slug = url_title($name, '-', TRUE);
+		}
+		$slug = $this->_make_unique_gallery_slug($slug);
+
+		$thumbnail = '';
+		if (!empty($_FILES['thumbnail']['name'])) {
+			$config['upload_path'] = './public/uploads/category_thumbnails/';
+			$config['allowed_types'] = 'gif|jpg|png|jpeg|webp';
+			$config['encrypt_name'] = TRUE;
+			if (!is_dir($config['upload_path'])) {
+				mkdir($config['upload_path'], 0777, true);
+			}
+			$this->load->library('upload');
+			$this->upload->initialize($config);
+			if ($this->upload->do_upload('thumbnail')) {
+				$upload_data = $this->upload->data();
+				$thumbnail = $upload_data['file_name'];
+			}
+		}
+
+		$data = [
+			'category_name' => $name,
+			'slug' => $slug,
+			'h1_title' => $this->input->post('h1_title'),
+			'description_text' => $this->input->post('description_text'),
+			'thumbnail' => $thumbnail,
+			'status' => $this->input->post('status') ?? 1
+		];
+
+		if ($this->db->insert('tbl_gallery_categories', $data)) {
+			$path = './public/uploads/category_images/' . $slug;
+			if (!is_dir($path)) {
+				mkdir($path, 0777, true);
+			}
+			$this->session->set_flashdata('success', 'Category Added Successfully');
+		} else {
+			$this->session->set_flashdata('error', 'Failed to add category');
+		}
+		redirect('Admin/ManageDynamicGallery');
+	}
+
+	public function UpdateDynamicGalleryCategory()
+	{
+		$this->_ensure_gallery_tables();
+		$id = $this->input->post('id');
+		$name = $this->input->post('category_name');
+		$slug = $this->input->post('slug');
+		if (empty($slug)) {
+			$slug = url_title($name, '-', TRUE);
+		}
+		$slug = $this->_make_unique_gallery_slug($slug, $id);
+
+		$data = [
+			'category_name' => $name,
+			'slug' => $slug,
+			'h1_title' => $this->input->post('h1_title'),
+			'description_text' => $this->input->post('description_text'),
+			'status' => $this->input->post('status')
+		];
+
+		if (!empty($_FILES['thumbnail']['name'])) {
+			$config['upload_path'] = './public/uploads/category_thumbnails/';
+			$config['allowed_types'] = 'gif|jpg|png|jpeg|webp';
+			$config['encrypt_name'] = TRUE;
+			if (!is_dir($config['upload_path'])) {
+				mkdir($config['upload_path'], 0777, true);
+			}
+			$this->load->library('upload');
+			$this->upload->initialize($config);
+			if ($this->upload->do_upload('thumbnail')) {
+				$upload_data = $this->upload->data();
+				$data['thumbnail'] = $upload_data['file_name'];
+				$old_cat = $this->db->get_where('tbl_gallery_categories', ['id' => $id])->row();
+				if ($old_cat && $old_cat->thumbnail && file_exists('./public/uploads/category_thumbnails/' . $old_cat->thumbnail)) {
+					unlink('./public/uploads/category_thumbnails/' . $old_cat->thumbnail);
+				}
+			}
+		}
+
+		if ($this->db->where('id', $id)->update('tbl_gallery_categories', $data)) {
+			$this->session->set_flashdata('success', 'Category Updated Successfully');
+		} else {
+			$this->session->set_flashdata('error', 'Failed to update category');
+		}
+		redirect('Admin/ManageDynamicGallery');
+	}
+
+	private function _make_unique_gallery_slug($slug, $id = NULL)
+	{
+		$original_slug = $slug;
+		$i = 1;
+		while (true) {
+			$this->db->where('slug', $slug);
+			if ($id) {
+				$this->db->where('id !=', $id);
+			}
+			$count = $this->db->count_all_results('tbl_gallery_categories');
+			if ($count == 0) {
+				break;
+			}
+			$slug = $original_slug . '-' . $i;
+			$i++;
+		}
+		return $slug;
+	}
+
+	public function DeleteDynamicGalleryCategory()
+	{
+		$id = $this->input->post('id');
+		$items = $this->db->get_where('tbl_gallery_items', ['category_id' => $id])->result();
+		foreach ($items as $item) {
+			if ($item->media_type == 'image' && file_exists('./public/' . $item->media_url)) {
+				unlink('./public/' . $item->media_url);
+			}
+		}
+		$this->db->where('category_id', $id)->delete('tbl_gallery_items');
+		if ($this->db->where('id', $id)->delete('tbl_gallery_categories')) {
+			$this->session->set_flashdata('success', 'Category and items deleted');
+		} else {
+			$this->session->set_flashdata('error', 'Failed to delete category');
+		}
+		redirect('Admin/ManageDynamicGallery');
+	}
+
+	public function ManageDynamicGalleryItems($cat_id)
+	{
+		$this->_ensure_gallery_tables();
+		$data['category'] = $this->db->get_where('tbl_gallery_categories', ['id' => $cat_id])->row();
+		if (!$data['category']) {
+			redirect('Admin/ManageDynamicGallery');
+			return;
+		}
+		$data['items'] = $this->db->order_by('id', 'desc')->get_where('tbl_gallery_items', ['category_id' => $cat_id])->result();
+		$this->load->view('Admin/ManageGalleryItems', $data);
+	}
+
+	public function AddDynamicGalleryItem()
+	{
+		$cat_id = $this->input->post('category_id');
+		$category = $this->db->get_where('tbl_gallery_categories', ['id' => $cat_id])->row();
+		$slug = $category ? $category->slug : 'general';
+		$upload_path = './public/uploads/category_images/' . $slug . '/';
+		if (!is_dir($upload_path)) {
+			mkdir($upload_path, 0777, true);
+		}
+
+		$alt_text = $this->input->post('alt_text');
+		$alt_slug = url_title($alt_text, '-', TRUE);
+		if (empty($alt_slug)) {
+			$alt_slug = 'photo';
+		}
+		$new_file_name = $slug . '-' . $alt_slug . '-digicoders';
+
+		$config['upload_path'] = $upload_path;
+		$config['allowed_types'] = 'gif|jpg|png|jpeg|webp';
+		$config['file_name'] = $new_file_name;
+		$config['overwrite'] = FALSE;
+
+		$this->load->library('upload', $config);
+		$this->upload->initialize($config);
+
+		$media_url = $this->input->post('media_url');
+		$media_type = $this->input->post('media_type');
+
+		if ($media_type == 'image') {
+			if (!$this->upload->do_upload('media_file')) {
+				$this->session->set_flashdata('status', 'error');
+				$this->session->set_flashdata('msg', $this->upload->display_errors());
+				redirect($_SERVER['HTTP_REFERER']);
+				return;
+			} else {
+				$upload_data = $this->upload->data();
+				$media_url = 'uploads/category_images/' . $slug . '/' . $upload_data['file_name'];
+			}
+		}
+
+		$data = [
+			'category_id' => $cat_id,
+			'media_type' => $media_type,
+			'media_url' => $media_url,
+			'title' => $this->input->post('title'),
+			'alt_text' => $this->input->post('alt_text')
+		];
+
+		if ($this->db->insert('tbl_gallery_items', $data)) {
+			$this->session->set_flashdata('status', 'success');
+			$this->session->set_flashdata('msg', 'Item Added Successfully');
+		} else {
+			$this->session->set_flashdata('status', 'error');
+			$this->session->set_flashdata('msg', 'Failed to add item');
+		}
+		redirect($_SERVER['HTTP_REFERER']);
+	}
+
+	public function UpdateDynamicGalleryItem()
+	{
+		$id = $this->input->post('id');
+		$item = $this->db->get_where('tbl_gallery_items', ['id' => $id])->row();
+
+		$cat_id = $item ? $item->category_id : $this->input->post('category_id');
+		$category = $this->db->get_where('tbl_gallery_categories', ['id' => $cat_id])->row();
+		$slug = $category ? $category->slug : 'general';
+		$upload_path = './public/uploads/category_images/' . $slug . '/';
+		if (!is_dir($upload_path)) {
+			mkdir($upload_path, 0777, true);
+		}
+
+		$alt_text = $this->input->post('alt_text');
+		$alt_slug = url_title($alt_text, '-', TRUE);
+		if (empty($alt_slug)) {
+			$alt_slug = 'photo';
+		}
+		$new_file_name = $slug . '-' . $alt_slug . '-digicoders';
+
+		$media_url = $this->input->post('media_url');
+		$media_type = $this->input->post('media_type');
+
+		if ($media_type == 'image' && !empty($_FILES['media_file']['name'])) {
+			$config['upload_path'] = $upload_path;
+			$config['allowed_types'] = 'gif|jpg|png|jpeg|webp';
+			$config['file_name'] = $new_file_name;
+			$config['overwrite'] = FALSE;
+			$this->load->library('upload', $config);
+			$this->upload->initialize($config);
+
+			if (!$this->upload->do_upload('media_file')) {
+				$this->session->set_flashdata('status', 'error');
+				$this->session->set_flashdata('msg', $this->upload->display_errors());
+				redirect($_SERVER['HTTP_REFERER']);
+				return;
+			} else {
+				$upload_data = $this->upload->data();
+				$media_url = 'uploads/category_images/' . $slug . '/' . $upload_data['file_name'];
+				if ($item && file_exists('./public/' . $item->media_url)) {
+					unlink('./public/' . $item->media_url);
+				}
+			}
+		} elseif ($media_type == 'image') {
+			$media_url = $item ? $item->media_url : '';
+		}
+
+		$data = [
+			'media_type' => $media_type,
+			'media_url' => $media_url,
+			'title' => $this->input->post('title'),
+			'alt_text' => $this->input->post('alt_text')
+		];
+
+		if ($this->db->where('id', $id)->update('tbl_gallery_items', $data)) {
+			$this->session->set_flashdata('status', 'success');
+			$this->session->set_flashdata('msg', 'Item Updated Successfully');
+		} else {
+			$this->session->set_flashdata('status', 'error');
+			$this->session->set_flashdata('msg', 'Failed to update item');
+		}
+		redirect($_SERVER['HTTP_REFERER']);
+	}
+
+	public function DeleteDynamicGalleryItem()
+	{
+		$id = $this->input->post('id');
+		$item = $this->db->get_where('tbl_gallery_items', ['id' => $id])->row();
+		if ($item && $item->media_type == 'image' && file_exists('./public/' . $item->media_url)) {
+			unlink('./public/' . $item->media_url);
+		}
+		if ($this->db->where('id', $id)->delete('tbl_gallery_items')) {
+			echo json_encode(['status' => 'success', 'msg' => 'Item deleted', 'title' => 'Success']);
+		} else {
+			echo json_encode(['status' => 'error', 'msg' => 'Failed to delete item', 'title' => 'Error']);
+		}
+	}
 }

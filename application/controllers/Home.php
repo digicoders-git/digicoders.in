@@ -571,6 +571,74 @@ class Home extends CI_Controller
 				return;
 			}
 
+			## Company Profile Ad Campaign Landing Page Enquiry (Name + 10-digit Mobile)
+			if ($this->uri->segment(3) == 'companyProfileEnquiry') {
+				$name = trim(strip_tags($this->input->post('Name') ?? ''));
+				$mobile = preg_replace('/\D+/', '', trim($this->input->post('Mobile') ?? ''));
+
+				if (empty($name) || !preg_match('/^[6-9]\d{9}$/', $mobile)) {
+					$response = array(
+						"status" => "error",
+						"msg" => "Please enter your Full Name and a valid 10-digit Mobile Number starting with 6, 7, 8, or 9.",
+						"title" => "Validation Error"
+					);
+					$this->output->set_content_type('application/json')->set_output(json_encode($response));
+					return;
+				}
+
+				$now_date = date('Y-m-d');
+				$now_time = date('h:i:s A');
+
+				// Prevent accidental duplicate submission on same date with identical mobile
+				$recent_dup = $this->db->where([
+					'mobile' => $mobile,
+					'type' => 'Company Profile Landing',
+					'date' => $now_date
+				])->order_by('id', 'desc')->limit(1)->get('contact')->row();
+
+				if ($recent_dup && strtotime($recent_dup->date . ' ' . $recent_dup->time) >= (time() - 120)) {
+					$response = array(
+						"status" => "success",
+						"msg" => "Your enquiry has already been received! Our team will contact you shortly.",
+						"title" => "Already Received"
+					);
+					$this->output->set_content_type('application/json')->set_output(json_encode($response));
+					return;
+				}
+
+				$data_arr = array(
+					"name" => $name,
+					"email" => "N/A",
+					"mobile" => $mobile,
+					"enquiry" => "Quick Inquiry - Company Profile",
+					"message" => "Quick Inquiry submitted from Company Profile Landing Page (Name: " . $name . ", Mobile: " . $mobile . ")",
+					"company" => "",
+					"type" => "Company Profile Landing",
+					"request_date" => "",
+					"timing" => "",
+					"status" => 'true',
+					"date" => $now_date,
+					"time" => $now_time
+				);
+
+				if ($this->db->insert('contact', $data_arr)) {
+					@send_form_email('New Quick Inquiry - Company Profile', $data_arr);
+					$response = array(
+						"status" => "success",
+						"msg" => "Thank you, " . htmlspecialchars($name) . "! Your enquiry has been submitted successfully. Our team will call you shortly.",
+						"title" => "Enquiry Submitted!"
+					);
+				} else {
+					$response = array(
+						"status" => "error",
+						"msg" => "Unable to save your enquiry right now. Please call or WhatsApp +91 9198483820.",
+						"title" => "Error"
+					);
+				}
+				$this->output->set_content_type('application/json')->set_output(json_encode($response));
+				return;
+			}
+
 		}
 	}
 	public function index()
@@ -796,6 +864,64 @@ class Home extends CI_Controller
 	{
 		$this->load->view('Home/OurPortfolio');
 	}
+	public function CompanyProfile()
+	{
+		$best_projects = [];
+		$used_ids = [];
+		$used_urls = [];
+
+		// Select 3 Software, 3 Website, and 3 Mobile App real active projects with valid image files
+		foreach (['Software', 'Website', 'Mobile App'] as $cat_type) {
+			$candidates = $this->db->where('status', 'true')
+				->where('type', $cat_type)
+				->where("image !=", '')
+				->order_by('id', 'desc')
+				->limit(12)
+				->get('projects')
+				->result();
+
+			$picked = 0;
+			foreach ($candidates as $cand) {
+				if ($picked >= 3) break;
+				$img_path = FCPATH . 'public/uploads/projects/' . $cand->image;
+				$norm_url = !empty($cand->url) ? rtrim(strtolower(trim($cand->url)), '/') : '';
+				if (!empty($norm_url) && in_array($norm_url, $used_urls, true)) {
+					continue;
+				}
+				if (file_exists($img_path)) {
+					$best_projects[] = $cand;
+					$used_ids[] = $cand->id;
+					if (!empty($norm_url)) {
+						$used_urls[] = $norm_url;
+					}
+					$picked++;
+				}
+			}
+		}
+
+		// Top up to 9 if any category had fewer than 3 valid images
+		if (count($best_projects) < 9) {
+			$needed = 9 - count($best_projects);
+			if (!empty($used_ids)) {
+				$this->db->where_not_in('id', $used_ids);
+			}
+			$extra = $this->db->where('status', 'true')
+				->where("image !=", '')
+				->order_by('id', 'desc')
+				->limit(20)
+				->get('projects')
+				->result();
+			foreach ($extra as $cand) {
+				if (count($best_projects) >= 9) break;
+				if (file_exists(FCPATH . 'public/uploads/projects/' . $cand->image)) {
+					$best_projects[] = $cand;
+				}
+			}
+		}
+
+		$data['best_projects'] = array_slice($best_projects, 0, 9);
+		$this->load->view('Home/CompanyProfile', $data);
+	}
 	public function OurProjects()
 	{
 		$data['userdata'] = $this->db->where('status', 'true')->order_by('id', 'desc')->get('projects')->result();
@@ -971,10 +1097,97 @@ class Home extends CI_Controller
 	{
 		$this->load->view('Home/ShippingPolicy');
 	}
-	public function OurGallery()
+	private function _ensure_gallery_tables()
 	{
-		$data['userdata'] = $this->db->order_by('id', 'desc')->get('gallery')->result();
-		$this->load->view('Home/OurGallery', $data);
+		$this->db->query("CREATE TABLE IF NOT EXISTS `tbl_gallery_categories` (
+			`id` int(11) NOT NULL AUTO_INCREMENT,
+			`category_name` varchar(255) NOT NULL,
+			`slug` varchar(255) NOT NULL,
+			`h1_title` varchar(255) DEFAULT NULL,
+			`description_text` text DEFAULT NULL,
+			`thumbnail` varchar(255) DEFAULT NULL,
+			`status` tinyint(1) NOT NULL DEFAULT 1,
+			`created_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
+			PRIMARY KEY (`id`),
+			UNIQUE KEY `slug` (`slug`)
+		) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4");
+
+		$this->db->query("CREATE TABLE IF NOT EXISTS `tbl_gallery_items` (
+			`id` int(11) NOT NULL AUTO_INCREMENT,
+			`category_id` int(11) NOT NULL,
+			`media_type` enum('image','video') NOT NULL DEFAULT 'image',
+			`media_url` varchar(500) NOT NULL,
+			`title` varchar(255) DEFAULT NULL,
+			`alt_text` varchar(255) DEFAULT NULL,
+			`status` tinyint(1) NOT NULL DEFAULT 1,
+			`created_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
+			PRIMARY KEY (`id`),
+			KEY `category_id` (`category_id`)
+		) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4");
+
+		// Auto-migrate legacy `gallery` images into "Events" category once
+		$events_cat = $this->db->get_where('tbl_gallery_categories', ['slug' => 'events'])->row();
+		if (!$events_cat) {
+			$this->db->insert('tbl_gallery_categories', [
+				'category_name' => 'Events',
+				'slug' => 'events',
+				'h1_title' => 'Events Gallery',
+				'description_text' => 'Memorable moments from DigiCoders events, seminars, and celebrations.',
+				'thumbnail' => '',
+				'status' => 1
+			]);
+			$events_cat_id = $this->db->insert_id();
+		} else {
+			$events_cat_id = $events_cat->id;
+		}
+
+		if ($events_cat_id && $this->db->where('category_id', $events_cat_id)->count_all_results('tbl_gallery_items') == 0) {
+			$legacy_photos = $this->db->order_by('id', 'desc')->get('gallery')->result();
+			if (!empty($legacy_photos)) {
+				$batch = [];
+				foreach ($legacy_photos as $photo) {
+					if (!empty($photo->image)) {
+						$batch[] = [
+							'category_id' => $events_cat_id,
+							'media_type' => 'image',
+							'media_url' => 'uploads/gallery/' . $photo->image,
+							'title' => 'DigiCoders Event',
+							'alt_text' => 'DigiCoders Event Photo',
+							'status' => 1
+						];
+					}
+				}
+				if (!empty($batch)) {
+					$this->db->insert_batch('tbl_gallery_items', $batch);
+				}
+			}
+		}
+	}
+
+	public function OurGallery($slug = NULL)
+	{
+		$this->_ensure_gallery_tables();
+		if ($slug === NULL) {
+			$data['categories'] = $this->db->where('status', 1)->order_by('id', 'desc')->get('tbl_gallery_categories')->result();
+			$this->load->view('Home/GalleryCategories', $data);
+			return;
+		}
+
+		$category = $this->db->get_where('tbl_gallery_categories', ['slug' => $slug, 'status' => 1])->row();
+		if (!$category) {
+			show_404();
+			return;
+		}
+
+		$data['category'] = $category;
+		$data['categories'] = $this->db->where('status', 1)->order_by('id', 'desc')->get('tbl_gallery_categories')->result();
+		$data['items'] = $this->db->where('category_id', $category->id)->where('status', 1)->order_by('id', 'desc')->get('tbl_gallery_items')->result();
+		$this->load->view('Home/Photos', $data);
+	}
+
+	public function Gallery($slug = NULL)
+	{
+		$this->OurGallery($slug);
 	}
 
 	public function OurVideo()

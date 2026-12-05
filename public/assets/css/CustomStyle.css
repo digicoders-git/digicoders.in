@@ -2355,3 +2355,165 @@ textarea.branch-form-control {
 .dg-office-phone-link:hover i {
     color: #ffffff;
 }
+
+/* Mobile Single-Line Scrolling Hiring Ticker */
+@keyframes hiringTickerScroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+@media (max-width: 767.98px) {
+    .hiring-ticker-wrapper {
+        overflow: hidden !important;
+        padding: 6px 0 !important;
+        text-align: left !important;
+    }
+
+    .hiring-ticker-container {
+        justify-content: flex-start !important;
+        overflow: hidden !important;
+        width: 100% !important;
+    }
+
+    .hiring-ticker-text {
+        flex-wrap: nowrap !important;
+        white-space: nowrap !important;
+        width: max-content !important;
+        padding-left: 100% !important;
+        font-size: 12.5px !important;
+        gap: 8px !important;
+        animation: hiringTickerScroll 18s linear infinite;
+        will-change: transform;
+    }
+
+    .hiring-ticker-wrapper:hover .hiring-ticker-text,
+    .hiring-ticker-wrapper:active .hiring-ticker-text {
+        animation-play-state: paused;
+    }
+}
+
+/* Fancybox Full-Image Lightbox Above Header & Visible Close Button */
+.fancybox-container {
+    z-index: 100060 !important;
+}
+
+.fancybox-toolbar {
+    z-index: 100065 !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    top: 12px !important;
+    right: 12px !important;
+}
+
+.fancybox-button--close {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    background: rgba(15, 23, 42, 0.88) !important;
+    color: #ffffff !important;
+    border-radius: 50% !important;
+    width: 42px !important;
+    height: 42px !important;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+.fancybox-button--close:hover {
+    background: #dc2626 !important;
+    color: #ffffff !important;
+}
+
+/* LightGallery Above Header & Visible Close Button (OurGallery / DigiCodersInNews) */
+.lg-backdrop {
+    z-index: 100055 !important;
+}
+
+.lg-outer {
+    z-index: 100060 !important;
+}
+
+.lg-toolbar {
+    z-index: 100065 !important;
+    background: rgba(15, 23, 42, 0.72) !important;
+    padding-right: 10px !important;
+}
+
+.lg-toolbar .lg-close {
+    color: #ffffff !important;
+    background: rgba(220, 38, 38, 0.9) !important;
+    border-radius: 50% !important;
+    width: 38px !important;
+    height: 38px !important;
+    line-height: 38px !important;
+    margin-top: 6px !important;
+    text-align: center !important;
+    opacity: 1 !important;
+}
+
+.lg-toolbar .lg-close:hover {
+    background: #b91c1c !important;
+}
+
+/* Gallery & News: Remove Blue Hover Overlay & Search Icon, Show Clean Border on Hover */
+.single-gallery__item {
+    border: 2px solid transparent !important;
+    border-radius: 10px !important;
+    overflow: hidden !important;
+    transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease !important;
+}
+
+.single-gallery__item .ht-overlay,
+.single-gallery__item .overlay-icon {
+    display: none !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+}
+
+.single-gallery:hover .single-gallery__item,
+.single-gallery__item:hover {
+    border-color: #086AD8 !important;
+    box-shadow: 0 10px 24px rgba(8, 106, 216, 0.16) !important;
+}
+
+/* Branch Pages Premium Polish & Responsive Map/Cards */
+.contact-info-card,
+.kanpur-map-card,
+.gorakhpur-map-card,
+.contact-map-wrapper {
+    border-radius: 18px !important;
+    box-shadow: 0 14px 34px rgba(15, 23, 42, 0.08) !important;
+    border: 1px solid #e2e8f0 !important;
+    overflow: hidden;
+}
+
+.kanpur-map-frame,
+.gorakhpur-map-frame,
+.contact-map-wrapper iframe {
+    border-radius: 14px !important;
+    min-height: 360px !important;
+    width: 100% !important;
+    border: 0 !important;
+}
+
+.c-info-item,
+.touch-info-item {
+    border-radius: 12px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.c-info-item:hover,
+.touch-info-item:hover {
+    background-color: #f8fafc;
+    transform: translateX(3px);
+}
+
+@media (max-width: 767.98px) {
+    .kanpur-map-frame,
+    .gorakhpur-map-frame,
+    .contact-map-wrapper iframe {
+        min-height: 270px !important;
+    }
+}

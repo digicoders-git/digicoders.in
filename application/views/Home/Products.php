@@ -192,6 +192,39 @@
             border-radius: 999px;
         }
 
+        .dg-prod-actions {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .dg-prod-action-btn {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            color: #ffffff !important;
+            text-decoration: none !important;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .dg-prod-action-btn--wa {
+            background: #16a34a;
+            box-shadow: 0 4px 10px rgba(22, 163, 74, 0.25);
+        }
+
+        .dg-prod-action-btn--call {
+            background: #dc2626;
+            box-shadow: 0 4px 10px rgba(220, 38, 38, 0.25);
+        }
+
+        .dg-prod-action-btn:hover {
+            transform: translateY(-2px) scale(1.06);
+        }
+
         .dg-products-help {
             background: #ffffff;
             border: 1px solid #e2e8f0;
@@ -253,8 +286,8 @@
                 <div class="row">
                     <!-- Pharmacy / Medical Store Website Card -->
                     <div class="col-lg-4 col-md-6 mb-4 wow move-up">
-                        <a href="<?= base_url('pharmacy-website-development-uttar-pradesh') ?>" class="dg-prod-card">
-                            <div class="dg-prod-thumb">
+                        <div class="dg-prod-card">
+                            <a href="<?= base_url('pharmacy-website-development-uttar-pradesh') ?>" class="dg-prod-thumb" style="text-decoration: none;">
                                 <!-- Upload your product image at: public/uploads/product/pharmacy-website.jpg -->
                                 <img data-src="<?= base_url('public/uploads/product/pharmacy-website.jpg') ?>"
                                     src="<?= base_url('public') ?>/assets/images/loader2.jpg"
@@ -262,43 +295,68 @@
                                     class="lazy img-fluid"
                                     title="Pharmacy &amp; Medical Store Website Development"
                                     alt="Pharmacy &amp; Medical Store Website Development" />
-                            </div>
+                            </a>
                             <div class="dg-prod-body">
-                                <h3 class="dg-prod-title">Pharmacy &amp; Medical Store Website Development</h3>
+                                <a href="<?= base_url('pharmacy-website-development-uttar-pradesh') ?>" style="text-decoration: none;">
+                                    <h3 class="dg-prod-title">Pharmacy &amp; Medical Store Website Development</h3>
+                                </a>
                                 <p class="dg-prod-sub">
                                     Complete customizable Pharmacy &amp; Medical Store Website Development with modern responsive interface, admin dashboard, and DigiCoders technical support.
                                 </p>
                                 <div class="dg-prod-footer">
-                                    <span class="dg-prod-cta">View Full Details <i class="fas fa-arrow-right"></i></span>
+                                    <a href="<?= base_url('pharmacy-website-development-uttar-pradesh') ?>" class="dg-prod-cta">View Full Details <i class="fas fa-arrow-right"></i></a>
+                                    <div class="dg-prod-actions">
+                                        <a href="https://api.whatsapp.com/send?phone=919198483820&text=<?= urlencode('Hello DigiCoders Technologies, I want details for Pharmacy & Medical Store Website Development.') ?>"
+                                            target="_blank" rel="noopener noreferrer" class="dg-prod-action-btn dg-prod-action-btn--wa" title="WhatsApp Inquiry" aria-label="WhatsApp Inquiry">
+                                            <i class="fab fa-whatsapp"></i>
+                                        </a>
+                                        <a href="tel:+919198483820" class="dg-prod-action-btn dg-prod-action-btn--call" title="Call Now" aria-label="Call Now">
+                                            <i class="fas fa-phone-alt"></i>
+                                        </a>
+                                    </div>
                                     <span class="dg-prod-pill-mini">Customizable</span>
                                 </div>
                             </div>
-                        </a>
+                        </div>
                     </div>
 
                     <?php foreach ($product as $data):
-                        $product_slug = url_title(trim($data->title), '-', TRUE) . '-' . $data->id;
+                        $product_title = trim($data->title);
+                        $product_slug = url_title($product_title, '-', TRUE) . '-' . $data->id;
+                        $product_url = base_url('product/' . $product_slug);
+                        $product_wa = urlencode('Hello DigiCoders Technologies, I want details for ' . $product_title . '.');
                     ?>
                         <div class="col-lg-4 col-md-6 mb-4 wow move-up">
-                            <a href="<?= base_url('product/' . $product_slug) ?>" class="dg-prod-card">
-                                <div class="dg-prod-thumb">
+                            <div class="dg-prod-card">
+                                <a href="<?= $product_url ?>" class="dg-prod-thumb" style="text-decoration: none;">
                                     <img data-src="<?= base_url('public/uploads/product/') . $data->img ?>"
                                         src="<?= base_url('public') ?>/assets/images/loader2.jpg"
                                         class="lazy img-fluid"
-                                        title="<?= htmlspecialchars(trim($data->title)) ?>"
-                                        alt="<?= htmlspecialchars(trim($data->title)) ?>" />
-                                </div>
+                                        title="<?= htmlspecialchars($product_title) ?>"
+                                        alt="<?= htmlspecialchars($product_title) ?>" />
+                                </a>
                                 <div class="dg-prod-body">
-                                    <h3 class="dg-prod-title"><?= htmlspecialchars(trim($data->title)) ?></h3>
+                                    <a href="<?= $product_url ?>" style="text-decoration: none;">
+                                        <h3 class="dg-prod-title"><?= htmlspecialchars($product_title) ?></h3>
+                                    </a>
                                     <p class="dg-prod-sub">
-                                        Complete customizable <?= htmlspecialchars(trim($data->title)) ?> with modern responsive interface, admin dashboard, and DigiCoders technical support.
+                                        Complete customizable <?= htmlspecialchars($product_title) ?> with modern responsive interface, admin dashboard, and DigiCoders technical support.
                                     </p>
                                     <div class="dg-prod-footer">
-                                        <span class="dg-prod-cta">View Full Details <i class="fas fa-arrow-right"></i></span>
+                                        <a href="<?= $product_url ?>" class="dg-prod-cta">View Full Details <i class="fas fa-arrow-right"></i></a>
+                                        <div class="dg-prod-actions">
+                                            <a href="https://api.whatsapp.com/send?phone=919198483820&text=<?= $product_wa ?>"
+                                                target="_blank" rel="noopener noreferrer" class="dg-prod-action-btn dg-prod-action-btn--wa" title="WhatsApp Inquiry" aria-label="WhatsApp Inquiry">
+                                                <i class="fab fa-whatsapp"></i>
+                                            </a>
+                                            <a href="tel:+919198483820" class="dg-prod-action-btn dg-prod-action-btn--call" title="Call Now" aria-label="Call Now">
+                                                <i class="fas fa-phone-alt"></i>
+                                            </a>
+                                        </div>
                                         <span class="dg-prod-pill-mini">Customizable</span>
                                     </div>
                                 </div>
-                            </a>
+                            </div>
                         </div>
                     <?php endforeach; ?>
                 </div>
