@@ -24,6 +24,49 @@ defined('BASEPATH') OR exit('No direct script access allowed');
 //     }
 // }
 
+if (!function_exists('send_via_digicoders_email_api')) {
+    /**
+     * Send HTML email via centralized DigiCoders Email API (no local SMTP)
+     */
+    function send_via_digicoders_email_api($to, $subject, $html_content, $from_name = 'DigiCoders')
+    {
+        try {
+            $payload = json_encode(array(
+                'to' => $to,
+                'subject' => $subject,
+                'from_name' => $from_name,
+                'html_content' => $html_content
+            ));
+
+            $ch = curl_init('https://thedigicoders.com/Apis/V1/send_html_email');
+            curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+            curl_setopt($ch, CURLOPT_POST, true);
+            curl_setopt($ch, CURLOPT_POSTFIELDS, $payload);
+            curl_setopt($ch, CURLOPT_HTTPHEADER, array('Content-Type: application/json'));
+            curl_setopt($ch, CURLOPT_TIMEOUT, 20);
+            $response = curl_exec($ch);
+            $curl_err = curl_error($ch);
+            curl_close($ch);
+
+            if ($curl_err) {
+                log_message('error', 'Email API cURL error: ' . $curl_err);
+                return false;
+            }
+
+            $res_data = json_decode($response, true);
+            if (!empty($res_data['res']) && $res_data['res'] === 'success') {
+                return true;
+            }
+
+            log_message('error', 'Email API error response: ' . $response);
+            return false;
+        } catch (Throwable $t) {
+            log_message('error', 'Email API exception: ' . $t->getMessage());
+            return false;
+        }
+    }
+}
+
 if (!function_exists('send_form_email')) {
     /**
      * Send email for website form submissions (Career, Contact Us, Demo, Proposal, etc.)
@@ -35,17 +78,8 @@ if (!function_exists('send_form_email')) {
     function send_form_email($subject, $data)
     {
         try {
-            $CI = &get_instance();
-            $CI->load->library('email');
-            $CI->config->load('smtp_config');
-            $config = $CI->config->item('smtp_noreply');
-            $CI->email->initialize($config);
-            $CI->email->set_newline("\r\n");
-            $from_email = !empty($config['smtp_user']) ? $config['smtp_user'] : 'noreply@digicoders.in';
-            $CI->email->from($from_email, 'digicoders.in Website');
-            // $to_email = "saurabhkumarssp@gmail.com";
             $to_email = "digicoderstech@gmail.com";
-            $CI->email->to($to_email);
+            // $to_email = "saurabhkumarssp@gmail.com";
 
             $applicant_name = !empty($data['name']) ? $data['name'] : (!empty($data['Name']) ? $data['Name'] : '');
             $apply_for = !empty($data['appaly_for']) ? $data['appaly_for'] : (!empty($data['apply_for']) ? $data['apply_for'] : '');
@@ -63,7 +97,6 @@ if (!function_exists('send_form_email')) {
             } else {
                 $full_subject = "[New Enquiry] " . $subject . (!empty($applicant_name) ? " from " . $applicant_name : "") . " | digicoders.in Website";
             }
-            $CI->email->subject($full_subject);
 
             $message = "<!DOCTYPE html>
             <html xmlns='http://www.w3.org/1999/xhtml'>
@@ -183,12 +216,7 @@ if (!function_exists('send_form_email')) {
             </body>
             </html>";
 
-            $CI->email->message($message);
-            if (!$CI->email->send()) {
-                log_message('error', 'Email sending failed: ' . $CI->email->print_debugger(array('headers', 'subject')));
-                return false;
-            }
-            return true;
+            return send_via_digicoders_email_api($to_email, $full_subject, $message, 'digicoders.in Website');
         } catch (Throwable $t) {
             log_message('error', 'Email sending exception: ' . $t->getMessage());
             return false;
@@ -211,19 +239,10 @@ if (!function_exists('send_admin_login_otp_email')) {
     function send_admin_login_otp_email($email, $otp, $logindetails_data, $latitude = 'N/A', $longitude = 'N/A', $address = '')
     {
         try {
-
-            $CI = &get_instance();
-            $CI->load->library('email');
-            $CI->config->load('smtp_config');
-            $config = $CI->config->item('smtp_noreply');
-            $CI->email->initialize($config);
-            $from_email = !empty($config['smtp_user']) ? $config['smtp_user'] : 'noreply@digicoders.in';
-            $CI->email->from($from_email, 'digicoders.in Admin');
-            // $to_email = "saurabhkumarssp@gmail.com";
             $to_email = "digicoderstech@gmail.com";
-            $CI->email->to($to_email);
+            // $to_email = "saurabhkumarssp@gmail.com";
 
-            $CI->email->subject("[$otp] Admin Login OTP Verification Code | digicoders.in Admin Panel");
+            $otp_subject = "[$otp] Admin Login OTP Verification Code | digicoders.in Admin Panel";
 
             $maps_url = (!empty($latitude) && !empty($longitude) && $latitude !== 'N/A' && $longitude !== 'N/A')
                 ? "https://www.google.com/maps?q=" . urlencode($latitude . ',' . $longitude)
@@ -331,12 +350,7 @@ if (!function_exists('send_admin_login_otp_email')) {
 
             $message .= "</div></div></body></html>";
 
-            $CI->email->message($message);
-            if (!$CI->email->send()) {
-                log_message('error', 'Admin OTP email sending failed: ' . $CI->email->print_debugger(array('headers', 'subject')));
-                return false;
-            }
-            return true;
+            return send_via_digicoders_email_api($to_email, $otp_subject, $message, 'digicoders.in Admin');
         } catch (Throwable $t) {
             log_message('error', 'Admin OTP email sending exception: ' . $t->getMessage());
             return false;

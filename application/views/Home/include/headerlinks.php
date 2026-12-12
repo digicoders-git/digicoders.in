@@ -90,6 +90,15 @@
         }
     }
 
+    .lg-toolbar .lg-close {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        padding: 0 !important;
+        line-height: 1 !important;
+        text-align: center !important;
+    }
+
     .blog-pages-wrapper .col-lg-8 img {
         max-width: 100%;
         height: auto !important;
