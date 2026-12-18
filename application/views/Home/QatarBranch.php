@@ -778,7 +778,7 @@
                             <div>
                                 <div style="font-size: 12px; font-weight: 800; color: #0f172a; line-height: 1.2;">8+
                                     Year</div>
-                                <div style="font-size: 10.5px; color: #64748b;">8+ Year of Team Exp.</div>
+                                <div style="font-size: 10.5px; color: #64748b;">8+ Year of Company Exp.</div>
                             </div>
                         </div>
                     </div>
