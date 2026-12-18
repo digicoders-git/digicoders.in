@@ -776,9 +776,9 @@
                         <div class="qatar-trust-item">
                             <div class="qatar-trust-icon"><i class="fas fa-award"></i></div>
                             <div>
-                                <div style="font-size: 12px; font-weight: 800; color: #0f172a; line-height: 1.2;">8th
+                                <div style="font-size: 12px; font-weight: 800; color: #0f172a; line-height: 1.2;">8+
                                     Year</div>
-                                <div style="font-size: 10.5px; color: #64748b;">11+ Year Team Exp.</div>
+                                <div style="font-size: 10.5px; color: #64748b;">8+ Year of Team Exp.</div>
                             </div>
                         </div>
                     </div>
@@ -944,15 +944,15 @@
                         <div class="col-lg-3 col-md-6 col-6">
                             <div class="stat-card-box">
                                 <div class="stat-circle-icon"><i class="fas fa-award"></i></div>
-                                <h3 class="stat-num-val">8th Year</h3>
-                                <p class="stat-label-text">Company Experience</p>
+                                <h3 class="stat-num-val">8+ Year</h3>
+                                <p class="stat-label-text">Experienced Company</p>
                             </div>
                         </div>
                         <div class="col-lg-3 col-md-6 col-6">
                             <div class="stat-card-box">
                                 <div class="stat-circle-icon"><i class="fas fa-users-cog"></i></div>
                                 <h3 class="stat-num-val">11+ Year</h3>
-                                <p class="stat-label-text">Team Experience</p>
+                                <p class="stat-label-text">Experienced Team</p>
                             </div>
                         </div>
                     </div>
@@ -1162,8 +1162,8 @@
                 <div class="col-lg-4 col-md-6 mb-4">
                     <div class="qatar-why-card">
                         <div class="qatar-serv-icon"><i class="fas fa-history"></i></div>
-                        <h4 style="font-size: 17px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">8th Year
-                            Company Legacy</h4>
+                        <h4 style="font-size: 17px; font-weight: 700; color: #0f172a; margin-bottom: 8px;">8+ Year
+                            Company Experience</h4>
                         <p style="font-size: 13.5px; color: #64748b; line-height: 1.6; margin: 0;">An ISO 9001:2015
                             certified organization with a strong track record of delivering dependable digital systems.
                         </p>

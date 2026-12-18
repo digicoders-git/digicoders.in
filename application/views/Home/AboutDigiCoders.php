@@ -230,9 +230,9 @@
                 <div class="col-lg-5 mb-4 mb-lg-0">
                     <div class="ab-exp-card">
                         <div class="ab-exp-num">11+</div>
-                        <h3 style="font-size: 22px; font-weight: 800; color: #0f172a; margin-bottom: 14px;">Year Team Experience</h3>
+                        <h3 style="font-size: 22px; font-weight: 800; color: #0f172a; margin-bottom: 14px;">Years of Experienced Team</h3>
                         <p style="font-size: 15.5px; color: #334155; line-height: 1.7; margin-bottom: 18px;">
-                            We’ve developed more than <strong>1300+ projects</strong> for <strong>1200+ clients</strong> in our <span style="color: #086AD8; font-weight: 700;">8+ Year</span> journey. Sacrifices and dedication are what build lasting success.
+                            We’ve developed more than <strong>1300+ projects</strong> for <strong>1200+ clients</strong> in our <span style="color: #086AD8; font-weight: 700;">8+ Years</span> journey. Sacrifices and dedication are what build lasting success.
                         </p>
                         <a href="<?= base_url('Home/ContactUs') ?>" class="ht-btn ht-btn-md">Talk to Our Team</a>
                     </div>
@@ -458,14 +458,14 @@
                 </div>
                 <div class="col-md-3 col-6">
                     <div class="ab-stat-box">
-                        <div class="ab-stat-num"><span class="counter">8</span>th Year</div>
-                        <p class="ab-stat-label">Company Experience</p>
+                        <div class="ab-stat-num"><span class="counter">8</span>+ Years</div>
+                        <p class="ab-stat-label">Experienced Company</p>
                     </div>
                 </div>
                 <div class="col-md-3 col-6">
                     <div class="ab-stat-box">
-                        <div class="ab-stat-num"><span class="counter">11</span>th Year</div>
-                        <p class="ab-stat-label">Team Experience</p>
+                        <div class="ab-stat-num"><span class="counter">11</span>+ Years</div>
+                        <p class="ab-stat-label">Experienced Team</p>
                     </div>
                 </div>
             </div>

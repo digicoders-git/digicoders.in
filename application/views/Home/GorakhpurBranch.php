@@ -1194,11 +1194,11 @@
                 <!-- Right 4 Stat Cards in 1 Row -->
                 <div class="col-lg-7 col-md-12">
                     <div class="row g-3">
-                        <!-- 1. 4+ Years -->
+                        <!-- 1. 1+ Years -->
                         <div class="col-lg-3 col-md-6 col-6 mb-3 mb-lg-0">
                             <div class="stat-card-box">
                                 <div class="stat-circle-icon"><i class="fas fa-history"></i></div>
-                                <h3 class="stat-num-val">4+</h3>
+                                <h3 class="stat-num-val">1+</h3>
                                 <p class="stat-label-text">Years in Gorakhpur</p>
                             </div>
                         </div>
@@ -1207,7 +1207,7 @@
                         <div class="col-lg-3 col-md-6 col-6 mb-3 mb-lg-0">
                             <div class="stat-card-box">
                                 <div class="stat-circle-icon"><i class="fas fa-project-diagram"></i></div>
-                                <h3 class="stat-num-val">150+</h3>
+                                <h3 class="stat-num-val">1300+</h3>
                                 <p class="stat-label-text">Projects Delivered</p>
                             </div>
                         </div>
@@ -1216,7 +1216,7 @@
                         <div class="col-lg-3 col-md-6 col-6 mb-3 mb-lg-0">
                             <div class="stat-card-box">
                                 <div class="stat-circle-icon"><i class="fas fa-smile"></i></div>
-                                <h3 class="stat-num-val">90+</h3>
+                                <h3 class="stat-num-val">1200+</h3>
                                 <p class="stat-label-text">Happy Clients</p>
                             </div>
                         </div>
@@ -1225,8 +1225,8 @@
                         <div class="col-lg-3 col-md-6 col-6 mb-3 mb-lg-0">
                             <div class="stat-card-box">
                                 <div class="stat-circle-icon"><i class="fas fa-laptop-code"></i></div>
-                                <h3 class="stat-num-val">20+</h3>
-                                <p class="stat-label-text">Expert Developers</p>
+                                <h3 class="stat-num-val">50+</h3>
+                                <p class="stat-label-text">Expert Team</p>
                             </div>
                         </div>
                     </div>

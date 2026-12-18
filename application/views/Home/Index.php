@@ -2238,7 +2238,7 @@
                                 <i class="fas fa-trophy mr-1"></i> #1 IT Company in UP
                             </span>
                             <h5 class="achievement-banner-text mb-0">
-                                <strong>Developed &amp; Launched 1300+ Projects</strong> — Entering Our 8+ Year
+                                <strong>Developed &amp; Launched 1300+ Projects</strong> — 8+ Years of Experienced Company
                                 &nbsp;•&nbsp;
                                 <span class="text-secondary-highlight">Led by Young Engineers &amp; Innovative
                                     Entrepreneurs</span>
@@ -2736,26 +2736,26 @@
                         <div class="d-flex align-items-center mb-3">
                             <div class="exp-number-wrap">
                                 <span class="exp-big-num"
-                                    style="font-size: 56px !important; line-height: 1.05 !important;">8+ Year</span>
+                                    style="font-size: 56px !important; line-height: 1.05 !important;">8+ Years</span>
                             </div>
                             <div class="exp-text-wrap pl-3">
                                 <p class="exp-main-title mb-1 font-weight-bold"
-                                    style="font-size: 18px; color: #0b132b;">Company Experience</p>
+                                    style="font-size: 18px; color: #0b132b;">of Experienced Company</p>
                                 <p class="exp-sub-title mb-0">Delivering Cutting-Edge Tech Solutions</p>
                             </div>
                         </div>
 
                         <p class="exp-body-text mb-4">
                             DigiCoders Technologies is a trusted leader in custom software development, mobile app
-                            innovation, and web engineering. Now in our 8+ year of excellence with a team in its 11+
-                            year
-                            of industry experience, we empower businesses to scale faster with robust digital products.
+                            innovation, and web engineering. With 8+ years of company excellence and a team bringing
+                            11+ years of team experience, we empower businesses to scale faster with robust digital
+                            products.
                         </p>
 
                         <div class="exp-features-row">
                             <div class="exp-feature-chip">
                                 <i class="fa fa-check-circle text-primary-blue mr-1"></i>
-                                <span>11+ Year Team Experience</span>
+                                <span>11+ Years of Experienced Team</span>
                             </div>
                             <div class="exp-feature-chip">
                                 <i class="fa fa-check-circle text-primary-blue mr-1"></i>
@@ -3189,8 +3189,8 @@
                     </div>
                     <h3 class="service-box-title">Explore More Services</h3>
                     <p class="service-box-text">
-                        We provide many more IT servies like training programs, internships, mlm software and many more,
-                        discover to know more.
+                        We provide many more IT services like training programs, internships, MLM software and many more.
+                        Discover to know more.
                     </p>
                     <div class="service-box-footer">
                         <a href="<?= base_url() ?>Home/ITServices" class="service-discover-link">

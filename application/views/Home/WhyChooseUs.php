@@ -38,8 +38,8 @@
                     <div class="row">
                         <div class="col-lg-4">
                             <div class="modern-number-01  mt-30">
-                                <h2 class="heading  mr-5"><span class="mark-text text-primary">8th</span>Year Company
-                                    &amp; 11+ Year Team Experience</h2>
+                                <h2 class="heading  mr-5"><span class="mark-text text-primary">8+</span>Years of Experienced Company
+                                    &amp; 11+ Years of Experienced Team</h2>
                                 <h3 class="heading mt-30">Learn More About Our <span class="text-color-primary"> Success
                                         Stories </span> </h3>
                             </div>

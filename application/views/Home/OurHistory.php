@@ -80,10 +80,10 @@
                                                 <div class="inner">
                                                     <div class="content-wrap">
                                                         <div class="content-body">
-                                                            <h6 class="heading">DigiCoders 8+ Year Journey</h6>
+                                                            <h6 class="heading">DigiCoders 8+ Years Journey</h6>
                                                             <div class="text">
-                                                                Entering its 8+ year as a company with a team bringing
-                                                                11+ year of industry experience, DigiCoders has served
+                                                                With 8+ years of company excellence and a team bringing
+                                                                11+ years of industry experience, DigiCoders has served
                                                                 1200+ clients and delivered 1300+ projects while
                                                                 expanding globally with its Qatar Branch.
                                                             </div>

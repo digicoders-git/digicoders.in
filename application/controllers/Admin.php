@@ -1157,10 +1157,18 @@ class Admin extends MY_Controller
 								@unlink($file_path);
 							}
 						}
+						if ($this->input->is_ajax_request()) {
+							echo json_encode(array("res" => "success", "msg" => "Expert Successfully Updated", "redirect" => base_url('Admin/ManageExpertList')));
+							return;
+						}
 						$this->session->set_flashdata("status", "success");
 						$this->session->set_flashdata("msg", "Expert Successfully Updated");
 						redirect(base_url('Admin/ManageExpertList'));
 					} else {
+						if ($this->input->is_ajax_request()) {
+							echo json_encode(array("res" => "error", "msg" => "Something Went Wrong"));
+							return;
+						}
 						$this->session->set_flashdata("status", "error");
 						$this->session->set_flashdata("msg", "Something Went Wrong");
 						redirect(base_url('Admin/ManageExpertList'));

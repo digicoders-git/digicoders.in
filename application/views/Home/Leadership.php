@@ -610,13 +610,10 @@
         </div>
     </div>
     <!-- breadcrumb-area end -->
-
     <div class="site-wrapper-reveal">
         <!-- =========== Founders Showcase Start ============= -->
         <div class="section-space--pt_90 section-space--pb_30">
             <div class="container">
-
-
 
                 <!-- Co-Founder 1: Er. Gopal Singh -->
                 <div class="founder-card wow move-up">
@@ -654,8 +651,8 @@
                                     <!-- Quick Stats Grid -->
                                     <div class="founder-stats-grid">
                                         <div class="stat-item">
-                                            <div class="stat-number">11<span>th</span></div>
-                                            <div class="stat-label">Year Team Exp.</div>
+                                            <div class="stat-number">11<span>+</span></div>
+                                            <div class="stat-label">Years of Team Exp.</div>
                                         </div>
                                         <div class="stat-item">
                                             <div class="stat-number">500<span>+</span></div>
@@ -733,8 +730,8 @@
                                     <!-- Quick Stats Grid -->
                                     <div class="founder-stats-grid">
                                         <div class="stat-item">
-                                            <div class="stat-number">11<span>th</span></div>
-                                            <div class="stat-label">Year Team Exp.</div>
+                                            <div class="stat-number">11<span>+</span></div>
+                                            <div class="stat-label">Years Team Exp.</div>
                                         </div>
                                         <div class="stat-item">
                                             <div class="stat-number">700<span>+</span></div>
@@ -782,8 +779,8 @@
                     <div class="row">
                         <div class="col-md-3 col-6">
                             <div class="main-stat-box">
-                                <div class="main-stat-val">8+ Year</div>
-                                <div class="main-stat-lbl">Company Experience</div>
+                                <div class="main-stat-val">8+ Years</div>
+                                <div class="main-stat-lbl">Experienced company</div>
                             </div>
                         </div>
                         <div class="col-md-3 col-6">
@@ -794,8 +791,8 @@
                         </div>
                         <div class="col-md-3 col-6">
                             <div class="main-stat-box">
-                                <div class="main-stat-val">11+ Year</div>
-                                <div class="main-stat-lbl">Team Experience</div>
+                                <div class="main-stat-val">11+ Years</div>
+                                <div class="main-stat-lbl">Experienced Team</div>
                             </div>
                         </div>
                         <div class="col-md-3 col-6">

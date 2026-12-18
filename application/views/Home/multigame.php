@@ -173,14 +173,14 @@
                 </div>
                 <div class="col-md-3 col-sm-6 wow move-up">
                     <div class="fun-fact--two text-center">
-                        <div class="fun-fact__count"><span class="counter">8</span>th Year</div>
-                        <h6 class="fun-fact__text">Company Experience</h6>
+                        <div class="fun-fact__count"><span class="counter">8</span>+ Years</div>
+                        <h6 class="fun-fact__text">Experienced Company</h6>
                     </div>
                 </div>
                 <div class="col-md-3 col-sm-6 wow move-up">
                     <div class="fun-fact--two text-center">
-                        <div class="fun-fact__count"><span class="counter">11</span>th Year</div>
-                        <h6 class="fun-fact__text">Team Experience</h6>
+                        <div class="fun-fact__count"><span class="counter">11</span>+ Years</div>
+                        <h6 class="fun-fact__text">Experienced Team</h6>
                     </div>
                 </div>
             </div>

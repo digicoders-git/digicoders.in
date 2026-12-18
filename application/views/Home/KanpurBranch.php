@@ -947,7 +947,7 @@
                         <div class="col-lg-3 col-md-6 col-6 mb-3 mb-lg-0">
                             <div class="stat-card-box">
                                 <div class="stat-circle-icon"><i class="fas fa-history"></i></div>
-                                <h3 class="stat-num-val orange">5+</h3>
+                                <h3 class="stat-num-val orange">2+</h3>
                                 <p class="stat-label-text">Years in Kanpur</p>
                             </div>
                         </div>
@@ -956,7 +956,7 @@
                         <div class="col-lg-3 col-md-6 col-6 mb-3 mb-lg-0">
                             <div class="stat-card-box">
                                 <div class="stat-circle-icon"><i class="fas fa-project-diagram"></i></div>
-                                <h3 class="stat-num-val orange">200+</h3>
+                                <h3 class="stat-num-val orange">1300+</h3>
                                 <p class="stat-label-text">Projects Delivered</p>
                             </div>
                         </div>
@@ -965,7 +965,7 @@
                         <div class="col-lg-3 col-md-6 col-6 mb-3 mb-lg-0">
                             <div class="stat-card-box">
                                 <div class="stat-circle-icon"><i class="fas fa-smile"></i></div>
-                                <h3 class="stat-num-val orange">100+</h3>
+                                <h3 class="stat-num-val orange">1200+</h3>
                                 <p class="stat-label-text">Happy Clients</p>
                             </div>
                         </div>
@@ -974,7 +974,7 @@
                         <div class="col-lg-3 col-md-6 col-6 mb-3 mb-lg-0">
                             <div class="stat-card-box">
                                 <div class="stat-circle-icon"><i class="fas fa-laptop-code"></i></div>
-                                <h3 class="stat-num-val orange">25+</h3>
+                                <h3 class="stat-num-val orange">50+</h3>
                                 <p class="stat-label-text">Expert Developers</p>
                             </div>
                         </div>

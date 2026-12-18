@@ -1435,7 +1435,7 @@
     <section class="pw-section pw-section--gray" id="how-it-works">
         <div class="container">
             <div class="text-center mb-4">
-                <span class="pw-badge pw-badge--blue"><i class="fas fa-award"></i> 1200+ Clients &bull; 8th Year Excellence</span>
+                <span class="pw-badge pw-badge--blue"><i class="fas fa-award"></i> 1200+ Clients &bull; 8+ Years of Experinced Company</span>
                 <h2 class="pw-heading">How It Works – <span>4 Simple Steps</span></h2>
             </div>
 
